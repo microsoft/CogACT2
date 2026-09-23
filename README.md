@@ -206,6 +206,11 @@ hardware. At minimum:
 The repository does not provide a hosted inference service, remote robot-control
 service, authentication system, analytics, or Microsoft telemetry.
 
+## Privacy
+
+For information about Microsoft's privacy practices, see
+[Privacy & Cookies](https://go.microsoft.com/fwlink/?LinkId=521839).
+
 ## Contributing and security
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidance and

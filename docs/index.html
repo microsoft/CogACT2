@@ -26,6 +26,7 @@
     .card h3 { margin-top: 0; }
     .notice { padding: 1.25rem 1.5rem; border-left: .4rem solid var(--accent); background: var(--surface); }
     footer { padding: 2rem 1.5rem; border-top: 1px solid #d9d9e3; font-size: .95rem; color: var(--muted); }
+    .footer-links { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin: 0 0 1rem; padding: 0; list-style: none; }
     @media (prefers-color-scheme: dark) {
       :root { --accent: #8f8fff; --surface: #242436; --text: #f5f5f7; --muted: #c2c2cc; }
       body { background: #15151d; }
@@ -80,7 +81,16 @@
   </main>
   <footer>
     <div>
-      <p>&copy; Microsoft Corporation. Released under the Apache License 2.0 when the public release is approved.</p>
+      <nav aria-label="Legal and privacy">
+        <ul class="footer-links">
+          <li><a href="https://go.microsoft.com/fwlink/?LinkId=521839">Privacy &amp; Cookies</a></li>
+          <li><a href="https://go.microsoft.com/fwlink/?linkid=2259814">Consumer Health Privacy</a></li>
+          <li><a href="https://www.microsoft.com/trademarks">Trademarks</a></li>
+          <li><a href="https://go.microsoft.com/fwlink/?LinkID=206977">Terms of Use</a></li>
+        </ul>
+      </nav>
+      <p>&copy; 2026 Microsoft Corporation.</p>
+      <p>Released under the Apache License 2.0 when the public release is approved.</p>
     </div>
   </footer>
 </body>
