@@ -1,0 +1,317 @@
+data_mount_dir: ???
+output_root: ???
+
+wandb_project: null
+wandb_entity: null
+
+task_name: ???
+
+resume: true
+save_steps: 10000
+epoch_save_interval: 100
+freeze_vision: false
+freeze_vlm: false
+seed: 42
+
+total_batch_size: 512
+batch_size: 64
+use_bf16: true
+num_workers: 8
+prefetch_factor: 2
+pretrain_model_load_path: ""
+pretrain_model_load_strict: false
+
+action_chunk_size: 30
+vla_prepend_rows: 0
+robot_action_chunk_size: ${action_chunk_size}
+rotation_type: 6d
+vla_name: CogACTv2
+
+# Attention backend: auto | sdpa | fa2 | fa4
+# Resolved at runtime in cogact/models/utils/attn_backend.py
+attn_backend: auto
+
+model:
+  action_chunk_size: ${action_chunk_size}
+  rotation_type: ${rotation_type}
+  
+  # Numerical inputs configurations
+  learnable_token_count: 0
+
+  use_cognition_token: false
+  cognition_token_random_std: 0.04
+  cognition_token_number: 1
+
+  state_encoder:
+    use_state_in_llm: false
+    use_state_in_act_head: true
+    state_norm: false
+    set_state_to_zero: false
+
+  act_head:
+    type: flow_matching
+    position_embedding:
+      pe_type: typed
+    action_feature_length: 1000
+    only_use_cognition_token_as_input: false
+    use_attn_mask: true
+    cfg_type: attn_mask
+
+    flow_matching_config:
+      net:
+        model_type: DiT-L
+        max_sequence_length: 64
+        ln_elementwise_affine: false
+        attn_backend: ${attn_backend}
+        qk_norm: false
+        input_x_norm: false
+        input_z_norm: false
+        time_injection: add_to_z
+      predict_x0: true
+      predict_x0_v: false
+      time_sample_method: logit
+      sample_mean: -1.0
+      class_dropout_prob: 0.1
+      random_chunk:
+        enabled: false
+        min_len: 8
+        sample_method: uniform
+      loss_config:
+        loss_calculator_type: SimpleLossCalculator
+        trans_weight: 1
+        rot_weight: 1
+        gripper_weight: 1
+        joint_weight: 1
+        progress_weight: 0.0
+  repeated_diffusion_steps: 4
+
+  vl_encoders:
+    - name: Qwen35VLEncoder
+      model_name_or_path: Qwen/Qwen3-VL-2B-Instruct
+      enable: true
+      attn_backend: ${attn_backend}
+  vlm_feature_layer: -1
+  use_prenorm_feature: false
+
+  typed_position_embedding:
+    init_std: 0.02
+
+  freeze:
+    vision_encoder: false
+    vision_language_projector: false
+    word_embedding: false
+    llm_before_layer: -1
+    action_transformer: false
+    act_head: false
+
+  lora:
+    enabled: false
+    r: 64
+    alpha: 128
+    dropout: 0.05
+    module_strategy:
+      vision: lora
+      language: lora
+      vl_projector: train
+      word_embedding: freeze
+
+  loss_action_weight: 1.0
+
+trainer:
+  precision: "32"
+  logger:
+    - jsonl
+  scheme:
+    max_epochs: 1000000
+    max_steps: 100000
+    global_batch_size: ${total_batch_size}
+    per_device_batch_size: ${batch_size}
+    learning_rate: 1e-5
+    weight_decay: 0.0
+    max_grad_norm: 1.0
+    action_max_grad_norm: null
+    lr_scheduler_type: cosine_with_min_lr_and_freeze_warmup
+    action_lr_scheduler_type: cosine_with_min_lr_and_warmup
+    warmup_step: 1000
+    action_warmup_step: 1000
+    enable_gradient_checkpointing: true
+    grad_checkpointing_targets:
+      vision: true
+      language: true
+      action_head: true
+    enable_mixed_precision_training: ${use_bf16}
+    reduce_in_full_precision: true
+    action_learning_rate: 1e-4
+    action_weight_decay: 0.01
+    action_transformer_learning_rate: null
+    action_transformer_lr_scheduler_type: null
+    action_transformer_warmup_step: null
+    decay_step_ratio: 0.1
+    action_decay_step_ratio: 0.1
+    sharding_strategy: shard-grad-op
+    skip_save_optimizer: False
+    beta1: 0.9
+    beta2: 0.999
+    ema_enabled: true
+    ema_type: edm2
+    ema_decay: 0.9999
+    ema_s: 0.01
+    ema_scope: action
+
+train_dataset:
+  data_root_dir: ${data_mount_dir}
+  data_mix: libero
+  seed: 42
+
+  collator:
+    class: PaddedCollatorForVLADataV2
+  frame_dataset:
+    action_chunk_size: ${robot_action_chunk_size}
+    use_episode_frame_index: false
+    post_processor: LightPostProcessor
+    validate_camera_calibration: true
+    max_invalid_calibration_retries: 10
+
+  post_processor:
+    instruction_lower: true
+
+  datasets_params:
+    common:
+      action_chunk_size: ${robot_action_chunk_size}
+      stride: 1
+      action_space: robot
+      state_space: robot
+      rotation_type: ${rotation_type}
+      state_rotation_type: null
+      translation_action_from_state_type: abs
+      rotation_action_from_state_type: abs
+      joint_action_from_state_type: abs
+      use_action_norm: true
+      use_state_norm: true
+      view_number: 3
+      norm_type: gaussian
+      norm_clip_value: 1000.0
+      video_backend: decord
+      video_index_dir: null
+      video_index_path: null
+      video_decode_workers: 0
+      video_decode_threads: 1
+      h5_read_mode: file
+    LiberoEpisodicDataset:
+      min_action_length: 10
+      action_chunk_fill_mode: padding
+      resize: false
+      instruction_prefix: ""
+      crop_mode: none
+      random_drop_state_rate: 0.0
+      random_drop_gripper_image_rate: 0.0
+      random_drop_any_image_rate: 0.0
+      use_lmdb: true
+      image_aug: true
+      data_version: old
+      action_source: state
+      state_include_gripper: false
+      mask_padding_action: false
+      augment_3d: false
+      augment_3d_gripper: false
+      augment_3d_params:
+        margin_ratio: 0.05
+        center_augmentation: 0.5
+        fov_range_absolute: [30, 150]
+        fov_range_relative: [0.05, 1.0]
+        inplane_range: [-0.523, 0.523]
+        min_overlap: 1.0
+        flip_augmentation: 0.0
+      augment_3d_gripper_params:
+        margin_ratio: 0.05
+        center_augmentation: 0.5
+        fov_range_absolute: [30, 150]
+        fov_range_relative: [0.5, 1.0]
+        inplane_range: [-0.35, 0.35]
+        min_overlap: 1.0
+        flip_augmentation: 0.0
+      image_augmentation_params:
+        brightness: 0.2
+        contrast: 0.2
+        saturation: 0.2
+        hue: 0
+        apply_jitter_prob: 0.8
+        do_random_crop: false
+        random_rotate_crop_prob: 0.5
+        random_rotate_degrees: 5
+        random_rotate_crop_size: 224
+        random_rotate_crop_scale: [0.9, 0.95]
+    RobotwinEpisodicDataset:
+      data_format: unified
+      use_lmdb: true
+      use_action_norm: true
+      use_state_norm: true
+      unified_end_frame: false
+      view_number: 3
+      min_action_length: 10
+      action_chunk_fill_mode: interpolation
+      resize: false
+      use_episode_json_instruction: true
+      instruction_prefix: ""
+      crop_mode: none
+      random_drop_state_rate: 0.0
+      random_drop_one_view_rate: 0.0
+      clean_only: false
+      skip_loop_episodes: true
+      mirror_aug: false
+      mirror_aug_tasks:
+        - put_object_cabinet
+        - scan_object
+        - turn_switch
+      image_aug: true
+      image_augmentation_params:
+        brightness: 0.2
+        contrast: 0.2
+        saturation: 0.2
+        hue: 0
+        apply_jitter_prob: 0.8
+        do_random_crop: false
+        random_rotate_crop_prob: 0.5
+        random_rotate_degrees: 5
+        random_rotate_crop_size: 224
+        random_rotate_crop_scale: [0.9, 0.95]
+    UnifiedV2EpisodicDataset:
+      pose_source: unified
+      action_space: camera
+      view_number: 3
+      rotation_type: ${rotation_type}
+      translation_action_from_state_type: global_init
+      rotation_action_from_state_type: global_init
+      action_chunk_fill_mode: interpolation
+      min_action_length: 10
+      target_fps: 30
+      add_state_gripper: false
+      on_missing_video: retry
+      max_retry: 8
+      spec_overrides:
+        action_source: null
+        clean_only: false
+        instruction_pick: null
+        fps: null
+      use_lmdb: false
+      lmdb_path: null
+      use_episode_json_instruction: true
+      instruction_prefix: ""
+      resize_short_edge: 256
+      random_drop_state_rate: 0.0
+      use_action_norm: true
+      use_state_norm: true
+      norm_statistics_file: unified_v2_statistics/dataset_statistics.json
+      norm_base_name: overall
+      norm_variant: null
+      image_aug: true
+      image_augmentation_params:
+        brightness: 0.2
+        contrast: 0.2
+        saturation: 0.2
+        hue: 0
+        apply_jitter_prob: 0.8
+        do_random_crop: false
+        random_rotate_crop_prob: 0.5
+        random_rotate_degrees: 5
+        random_rotate_crop_size: 224

@@ -12,3 +12,11 @@ please review the latest guidance for Microsoft repositories at
 [https://aka.ms/SECURITY.md](https://aka.ms/SECURITY.md).
 
 <!-- END MICROSOFT SECURITY.MD BLOCK -->
+
+## Scope
+
+ManifoldVLA is research software intended for controlled laboratory use. The
+repository does not provide a Microsoft-hosted inference service or remote
+robot-control service. Security issues in the source code, model-loading path,
+inference server, dependency handling, or documentation are still in scope for
+responsible disclosure.
