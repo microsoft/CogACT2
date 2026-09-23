@@ -17,6 +17,9 @@ This repository is being prepared for public release. Model weights, the model
 card, paper, and citation information will be linked here when available.
 Training datasets are not distributed with this repository.
 
+See [TRANSPARENCY.md](TRANSPARENCY.md) for the draft model transparency note,
+including intended uses, limitations, risks, and mitigations.
+
 ## Installation
 
 Python 3.10 or newer and a CUDA-compatible PyTorch installation are required.
