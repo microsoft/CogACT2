@@ -62,18 +62,30 @@ The baseline configuration is `configs/cogact_v4.yaml`. Required
 machine-specific values are supplied as Hydra overrides:
 
 ```bash
+CUDA_VISIBLE_DEVICES=0 bash scripts/run_yaml.sh "$PWD/configs" cogact_v4.yaml \
+  data_mount_dir=/path/to/datasets \
+  output_root=/path/to/outputs \
+  task_name=libero_finetune
+```
+
+Training writes local JSONL metrics by default. Weights & Biases is an optional
+third-party service used only when a user explicitly selects, configures, and
+authenticates it:
+
+```bash
 wandb login
 CUDA_VISIBLE_DEVICES=0 bash scripts/run_yaml.sh "$PWD/configs" cogact_v4.yaml \
   data_mount_dir=/path/to/datasets \
   output_root=/path/to/outputs \
   task_name=libero_finetune \
+  trainer.logger=[wandb] \
   wandb_project=manifoldvla \
   wandb_entity=YOUR_WANDB_ENTITY
 ```
 
-Weights & Biases is an optional third-party service used only when a user
-explicitly configures and authenticates it. ManifoldVLA does not include
-Microsoft telemetry.
+Local filesystem paths and credential-like configuration values are redacted
+before hyperparameters are sent to W&B. ManifoldVLA does not include Microsoft
+telemetry.
 
 For RoboTwin, add:
 
@@ -153,6 +165,10 @@ Use `--dataset_class RobotwinEpisodicDataset` for RoboTwin. If a checkpoint
 contains multiple normalization blocks, pass the exact block with
 `--unnorm_key`. The server provides inference, health, reset, and config
 endpoints and accepts concurrent requests as GPU batches.
+
+Request logging is disabled by default. If `--write_log` is explicitly enabled,
+the server records only field types, array shapes, and image dimensions. It
+does not save images, instructions, robot state values, or predicted actions.
 
 For robot/vision cotrain checkpoints, the server honors `vla_prepend_rows`: it
 masks auxiliary rows during sampling and removes them before returning the

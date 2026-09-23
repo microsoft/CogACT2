@@ -83,7 +83,7 @@ parser.add_argument("--max_batch_size", type=int, default=8,
                     help="Maximum number of requests to batch together")
 parser.add_argument("--write_log", "--log_requests",
                     dest="write_log", action="store_true",
-                    help="Enable logging of request/response to disk")
+                    help="Log request/response structure to disk without raw inputs or action values")
 # Startup sanity check
 parser.add_argument("--num_tests", type=int, default=3,
                     help="Number of dummy inference runs before starting Flask. "
@@ -120,6 +120,22 @@ def parse_image_size(values):
     if any(size == (0, 0) for size in sizes):
         raise ValueError("image_size cannot mix disabled and enabled views")
     return sizes
+
+
+def summarize_log_payload(value):
+    """Return structural metadata without retaining request or response values."""
+    if isinstance(value, np.ndarray):
+        return {"type": "ndarray", "shape": list(value.shape), "dtype": str(value.dtype)}
+    if isinstance(value, Image.Image):
+        return {"type": "image", "size": list(value.size), "mode": value.mode}
+    if isinstance(value, dict):
+        return {str(key): summarize_log_payload(item) for key, item in value.items()}
+    if isinstance(value, (list, tuple)):
+        summary = {"type": type(value).__name__, "length": len(value)}
+        if value:
+            summary["item_type"] = type(value[0]).__name__
+        return summary
+    return {"type": type(value).__name__}
 
 
 args = parser.parse_args()
@@ -383,14 +399,10 @@ def inference():
             log_folder = os.path.join("api_logs", exp_name, ckpt_name)
         os.makedirs(log_folder, exist_ok=True)
         name = time.strftime("%Y-%m-%d_%H-%M-%S", time.localtime())
-        name += "_" + input_query.get("task_description", "").replace(" ", "_")[:20]
-        
-        for i, image in enumerate(image_list):
-            if isinstance(image, Image.Image):
-                image.save(os.path.join(log_folder, f"{name}_{i}.jpg"), format="JPEG")
         query_log = {
-            "saved_model_path": args.saved_model_path,
-            **input_query
+            "model": os.path.basename(os.path.normpath(args.saved_model_path)),
+            "image_count": len(image_list),
+            "request": summarize_log_payload(input_query),
         }
         with open(os.path.join(log_folder, f"{name}_query.json"), "w") as f:
             json.dump(query_log, f, indent=4)
@@ -470,8 +482,8 @@ def inference():
     # ---- Log answer ----
     if write_log:
         answer_log = {
-            "saved_model_path": args.saved_model_path,
-            **answer
+            "model": os.path.basename(os.path.normpath(args.saved_model_path)),
+            "response": summarize_log_payload(answer),
         }
         with open(os.path.join(log_folder, f"{name}_answer.json"), "w") as f:
             json.dump(answer_log, f, indent=4)

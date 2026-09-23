@@ -7,6 +7,7 @@ endpoints (e.g., JSONL local logs, Weights & Biases).
 
 import time
 from collections import defaultdict, deque
+from os import path
 from pathlib import Path
 from typing import Any, Dict, Optional, Protocol, Tuple, Union
 
@@ -19,6 +20,21 @@ from cogact.overwatch import initialize_overwatch
 
 # Initialize Overwatch =>> Wraps `logging.Logger`
 overwatch = initialize_overwatch(__name__)
+
+
+def _sanitize_remote_hparams(value: Any, key: str = "") -> Any:
+    """Remove credentials and local filesystem paths before remote logging."""
+    normalized_key = key.lower()
+    if any(fragment in normalized_key for fragment in ("password", "secret", "token", "credential", "api_key")):
+        return "<redacted>"
+    if isinstance(value, dict):
+        return {item_key: _sanitize_remote_hparams(item_value, item_key) for item_key, item_value in value.items()}
+    if isinstance(value, (list, tuple)):
+        return [_sanitize_remote_hparams(item, key) for item in value]
+    if isinstance(value, str) and any(fragment in normalized_key for fragment in ("path", "dir", "root", "mount")):
+        if path.isabs(path.expanduser(value)):
+            return "<local-path-redacted>"
+    return value
 
 
 # === Define Tracker Interface ===
@@ -59,7 +75,8 @@ class WeightsBiasesTracker:
         entity: Optional[str] = None,
         group: str = "align",
     ) -> None:
-        self.run_id, self.run_dir, self.hparams = run_id, run_dir, hparams
+        self.run_id, self.run_dir = run_id, run_dir
+        self.hparams = _sanitize_remote_hparams(hparams)
 
         # Get W&B-Specific Initialization Parameters
         self.project, self.entity, self.group, self.wandb_dir = project, entity, group, self.run_dir

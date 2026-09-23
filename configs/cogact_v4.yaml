@@ -1,8 +1,8 @@
 data_mount_dir: ???
 output_root: ???
 
-wandb_project: ???
-wandb_entity: ???
+wandb_project: null
+wandb_entity: null
 
 task_name: ???
 
@@ -120,7 +120,7 @@ model:
 trainer:
   precision: "32"
   logger:
-    - wandb
+    - jsonl
   scheme:
     max_epochs: 1000000
     max_steps: 100000

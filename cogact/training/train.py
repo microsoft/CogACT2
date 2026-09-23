@@ -255,7 +255,7 @@ def main(configs: DictConfig):
         training_strategy.load_optimizer_and_scheduler(checkpoint_load_path, resume_step=resume_step)
         training_strategy.load_ema(checkpoint_load_path)
     
-    trackers = ["wandb"]
+    trackers = list(configs["trainer"].get("logger", ["jsonl"]))
     overwatch.info(f"Creating Metrics with Active Trackers => `{trackers}`")
     metrics = VLAMetrics(
         trackers,
