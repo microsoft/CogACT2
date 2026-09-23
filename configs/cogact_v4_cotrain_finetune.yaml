@@ -1,0 +1,32 @@
+# Robot-only fine-tuning of the 51-row hwt_rope+raype cotrain checkpoint.
+# Dataset-specific paths, mixture, statistics and action representation remain
+# overrides: the architecture preset does not select a different robot dataset.
+defaults:
+  - cogact_v4
+  - _self_
+
+pretrain_model_load_strict: true
+action_chunk_size: 51
+vla_prepend_rows: 21
+robot_action_chunk_size: 30
+
+model:
+  use_cognition_token: true
+  cognition_token_number: 64
+  act_head:
+    position_embedding:
+      pe_type: hwt_rope+raype
+      rope:
+        base: 10000.0
+        action_start: 512
+      raype:
+        gate_hidden: 32
+        log_scale_aug:
+          enabled: false
+          prob: 0.3
+          range: [-1.2, 1.6]
+
+train_dataset:
+  collator:
+    class: PaddedCollatorForCotrainV2
+    vla_prepend_rows: ${vla_prepend_rows}
