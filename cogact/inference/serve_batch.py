@@ -23,8 +23,8 @@ import json
 import time
 import threading
 import queue
-import traceback
 from concurrent.futures import Future
+from uuid import uuid4
 
 import yaml
 from flask import Flask, request, jsonify
@@ -318,7 +318,7 @@ def _inference_worker():
             for i, (_, future) in enumerate(batch):
                 future.set_result(results[i])
         except Exception as e:
-            traceback.print_exc()
+            print(f"[BatchWorker] inference failed: {type(e).__name__}", flush=True)
             for _, future in batch:
                 if not future.done():
                     future.set_exception(e)
@@ -346,7 +346,14 @@ def inference():
                 image.load()
                 image_list.append((index, image))
             except Exception as e:
-                return jsonify({'error': f'Failed to load image_{index}', 'details': str(e)}), 400
+                error_id = uuid4().hex
+                app.logger.warning(
+                    "Failed to load image_%s (error_id=%s, error_type=%s)",
+                    index,
+                    error_id,
+                    type(e).__name__,
+                )
+                return jsonify({'error': f'Failed to load image_{index}', 'error_id': error_id}), 400
     image_list.sort(key=lambda x: x[0])
     image_list = [img[1] for img in image_list]
 
@@ -365,7 +372,13 @@ def inference():
     try:
         input_query = json.load(query_file)
     except Exception as e:
-        return jsonify({'error': 'Failed to parse json', 'details': str(e)}), 400
+        error_id = uuid4().hex
+        app.logger.warning(
+            "Failed to parse request JSON (error_id=%s, error_type=%s)",
+            error_id,
+            type(e).__name__,
+        )
+        return jsonify({'error': 'Failed to parse json', 'error_id': error_id}), 400
 
     removed_camera_fields = {
         "head_intrinsic", "head_extrinsic", "gripper_intrinsic", "gripper_extrinsic"
@@ -463,20 +476,15 @@ def inference():
     try:
         answer = future.result(timeout=300)
     except Exception as e:
-        # str(TimeoutError()) is empty in Python 3.10, which produces
-        # `{"details":""}` and hides the real cause. Surface the exception
-        # type + repr + traceback so server-side logs (and the client-visible
-        # 500 body) actually explain what happened.
-        import traceback
-        tb = traceback.format_exc()
-        err_type = type(e).__name__
-        err_detail = f"{err_type}: {e!r}"
-        print(f"[Inference] FAILED after future.result: {err_detail}\n{tb}", flush=True)
+        error_id = uuid4().hex
+        app.logger.error(
+            "Inference failed (error_id=%s, error_type=%s)",
+            error_id,
+            type(e).__name__,
+        )
         return jsonify({
             'error': 'Inference failed',
-            'error_type': err_type,
-            'details': err_detail,
-            'traceback': tb,
+            'error_id': error_id,
         }), 500
 
     # ---- Log answer ----
