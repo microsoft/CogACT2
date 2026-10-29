@@ -33,12 +33,15 @@ PyTorch SDPA when Flash Attention is unavailable.
 
 ## Base models
 
-The current implementation supports Qwen3-VL and Qwen3.5 model families through
-the `Qwen35VLEncoder`. The default configuration uses:
+The released configurations and planned ManifoldVLA checkpoints use
+Qwen3-VL through the `Qwen35VLEncoder`, with this base model:
 
 ```text
 Qwen/Qwen3-VL-2B-Instruct
 ```
+
+The encoder also includes experimental support for dense Qwen3.5 models.
+Qwen3.5 is not the base model for the planned released checkpoints.
 
 Base models are downloaded separately and remain subject to their own license,
 acceptable-use terms, and model-card limitations. They are not redistributed in
@@ -226,4 +229,6 @@ separately and remain subject to their respective licenses.
 
 Copyright (c) Microsoft Corporation.
 
-Licensed under the [Apache License 2.0](LICENSE).
+Licensed under the [MIT License](LICENSE). Portions derived from third-party
+projects remain subject to their applicable licenses; see
+[NOTICE](NOTICE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

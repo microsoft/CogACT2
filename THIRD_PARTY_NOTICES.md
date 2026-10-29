@@ -1,7 +1,9 @@
 # Third-Party Notices
 
-ManifoldVLA depends on and interoperates with third-party software and models.
-Those components remain subject to their own licenses and terms.
+Microsoft-authored portions of ManifoldVLA are licensed under the MIT License.
+ManifoldVLA also depends on, derives from, or interoperates with the third-party
+software and models identified below. Those components and derived portions
+remain subject to their own licenses and terms.
 
 ## CogACT
 
@@ -9,8 +11,10 @@ Portions of this repository are derived from the CogACT research codebase:
 
 https://github.com/Eureka6174/CogACT
 
-The upstream codebase is distributed under the Apache License 2.0. Existing
-copyright and attribution notices are retained in derived source files.
+The upstream codebase is distributed under the Apache License 2.0. Derived
+portions remain subject to that license, and existing copyright and attribution
+notices are retained in the relevant source files. The full Apache License 2.0
+text is reproduced in `NOTICE`.
 
 ## Meta Platforms code
 
@@ -21,12 +25,20 @@ Apache-2.0-licensed CogACT codebase above.
 
 ## Qwen base models
 
-The implementation supports Qwen3-VL and Qwen3.5 model families. Model files are
-downloaded separately and are not redistributed in this source repository.
-Users are responsible for reviewing and complying with the license, model card,
-acceptable-use terms, and limitations for the exact model they select.
+The released configurations and planned ManifoldVLA checkpoints use
+`Qwen/Qwen3-VL-2B-Instruct`, developed by the Qwen Team at Alibaba Cloud. The
+model is licensed under the Apache License 2.0; its attribution and the full
+license text are reproduced in `NOTICE`.
 
-Default model identifier:
+The encoder also contains experimental support for dense Qwen3.5 models, but
+Qwen3.5 is not the base model for the planned released checkpoints. Users who
+select another model must review and comply with the license, model card,
+acceptable-use terms, and limitations for that exact model.
+
+Base-model files are downloaded separately and are not redistributed in this
+source repository.
+
+Released default model identifier:
 
 ```text
 Qwen/Qwen3-VL-2B-Instruct

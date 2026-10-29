@@ -234,9 +234,10 @@ services.
 
 ## 11. Licensing and third-party components
 
-Microsoft-authored source code is planned for release under the Apache License
-2.0. Portions derived from CogACT and retained third-party notices are described
-in `THIRD_PARTY_NOTICES.md`.
+Microsoft-authored source code is planned for release under the MIT License.
+Portions derived from CogACT remain subject to the Apache License 2.0. Retained
+third-party notices and applicable license information are described in
+`NOTICE` and `THIRD_PARTY_NOTICES.md`.
 
 Qwen base-model files are downloaded separately and are not redistributed in
 the source repository. They remain subject to the license, model card,
