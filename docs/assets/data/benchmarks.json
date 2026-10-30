@@ -1,0 +1,1006 @@
+{
+  "source": "Embedded chart caches from slide 12, kept as one snapshot; not replaced by different PDF or slide 11 numbers.",
+  "parameter_note": "Reported model-size accounting follows the presentation. CogACT2 1.8B denotes its two trainable MoT transformers and excludes the frozen VLM; parameter counts are not normalized total-system sizes.",
+  "protocol_note": "Trial counts, seeds, confidence intervals, and full aggregation definitions are not provided. No new evaluation was run.",
+  "benchmarks": [
+    {
+      "id": "libero",
+      "title": "LIBERO",
+      "chart": 6,
+      "metric": "Success rate (%)",
+      "setting": "Presentation aggregate",
+      "kind": "scatter",
+      "xlim": [
+        0,
+        10
+      ],
+      "ylim": [
+        60,
+        105
+      ],
+      "rows": [
+        {
+          "model": "OpenWAM-α",
+          "source_name": "OpenWAM-alpha",
+          "reported_size_b": 6.0,
+          "value": 99.3,
+          "ours": false
+        },
+        {
+          "model": "UniWAM",
+          "source_name": "UniWAM",
+          "reported_size_b": 8.0,
+          "value": 99.2,
+          "ours": false
+        },
+        {
+          "model": "Qwen-RobotManip",
+          "source_name": "Qwen-RobotManip",
+          "reported_size_b": 4.9,
+          "value": 99.1,
+          "ours": false
+        },
+        {
+          "model": "CogACT2",
+          "source_name": "CogACT-2",
+          "reported_size_b": 1.8,
+          "value": 99.0,
+          "ours": true
+        },
+        {
+          "model": "Xiaomi-Robotics-0",
+          "source_name": "Xiaomi-Robotics-0",
+          "reported_size_b": 4.7,
+          "value": 98.7,
+          "ours": false
+        },
+        {
+          "model": "ABot-M0",
+          "source_name": "ABot-M0",
+          "reported_size_b": 4.6,
+          "value": 98.6,
+          "ours": false
+        },
+        {
+          "model": "Flex-π",
+          "source_name": "Flex-π",
+          "reported_size_b": 6.04093584,
+          "value": 98.5,
+          "ours": false
+        },
+        {
+          "model": "LingBot-VA",
+          "source_name": "LingBot-VA",
+          "reported_size_b": 5.4,
+          "value": 98.0,
+          "ours": false
+        },
+        {
+          "model": "Qwen-VLA-Instruct",
+          "source_name": "Qwen-VLA-Instruct",
+          "reported_size_b": 5.81,
+          "value": 97.9,
+          "ours": false
+        },
+        {
+          "model": "Motus",
+          "source_name": "Motus",
+          "reported_size_b": 5.9,
+          "value": 97.7,
+          "ours": false
+        },
+        {
+          "model": "MolmoAct2",
+          "source_name": "MolmoAct2",
+          "reported_size_b": 5.4,
+          "value": 97.4,
+          "ours": false
+        },
+        {
+          "model": "FLOWER",
+          "source_name": "FLOWER",
+          "reported_size_b": 0.894480064,
+          "value": 96.9,
+          "ours": false
+        },
+        {
+          "model": "π0.5",
+          "source_name": "π0.5",
+          "reported_size_b": 3.4,
+          "value": 96.9,
+          "ours": false
+        },
+        {
+          "model": "RynnVLA",
+          "source_name": "RynnVLA",
+          "reported_size_b": 7.052303367,
+          "value": 96.8,
+          "ours": false
+        },
+        {
+          "model": "StarVLA-GR00T",
+          "source_name": "StarVLA-GR00T",
+          "reported_size_b": 4.6,
+          "value": 96.5,
+          "ours": false
+        },
+        {
+          "model": "X-VLA",
+          "source_name": "X-VLA",
+          "reported_size_b": 0.9,
+          "value": 95.8,
+          "ours": false
+        },
+        {
+          "model": "Light-WAM",
+          "source_name": "Light-WAM",
+          "reported_size_b": 0.44103,
+          "value": 95.8,
+          "ours": false
+        },
+        {
+          "model": "InternVLA-M1",
+          "source_name": "InternVLA-M1",
+          "reported_size_b": 4.1,
+          "value": 95.7,
+          "ours": false
+        },
+        {
+          "model": "OpenVLA-OFT",
+          "source_name": "OpenVLA-OFT",
+          "reported_size_b": 7.541237184,
+          "value": 95.6,
+          "ours": false
+        },
+        {
+          "model": "MemoryVLA",
+          "source_name": "MemoryVLA",
+          "reported_size_b": 8.38,
+          "value": 94.8,
+          "ours": false
+        },
+        {
+          "model": "Spatial Forcing",
+          "source_name": "Spatial Forcing",
+          "reported_size_b": 7.54,
+          "value": 94.8,
+          "ours": false
+        },
+        {
+          "model": "mimic-video",
+          "source_name": "mimic-video",
+          "reported_size_b": 1.04746049,
+          "value": 91.7,
+          "ours": false
+        },
+        {
+          "model": "UniVLA",
+          "source_name": "UniVLA",
+          "reported_size_b": 7.54,
+          "value": 91.5,
+          "ours": false
+        },
+        {
+          "model": "Qwen-VLA-Base",
+          "source_name": "Qwen-VLA-Base",
+          "reported_size_b": 5.81,
+          "value": 90.8,
+          "ours": false
+        },
+        {
+          "model": "villa-X",
+          "source_name": "villa-X",
+          "reported_size_b": 3.6,
+          "value": 90.1,
+          "ours": false
+        },
+        {
+          "model": "UVA",
+          "source_name": "UVA",
+          "reported_size_b": 0.261602948,
+          "value": 89.6,
+          "ours": false
+        },
+        {
+          "model": "MolmoAct",
+          "source_name": "MolmoAct",
+          "reported_size_b": 8.119417808,
+          "value": 87.0,
+          "ours": false
+        },
+        {
+          "model": "Seer",
+          "source_name": "Seer",
+          "reported_size_b": 0.065,
+          "value": 87.0,
+          "ours": false
+        },
+        {
+          "model": "WorldVLA",
+          "source_name": "WorldVLA",
+          "reported_size_b": 7.013158912,
+          "value": 82.2,
+          "ours": false
+        },
+        {
+          "model": "CoT-VLA",
+          "source_name": "CoT-VLA",
+          "reported_size_b": 7.0,
+          "value": 81.1,
+          "ours": false
+        },
+        {
+          "model": "SpatialVLA",
+          "source_name": "SpatialVLA",
+          "reported_size_b": 3.071421936,
+          "value": 78.1,
+          "ours": false
+        },
+        {
+          "model": "Octo-Base",
+          "source_name": "Octo-Base",
+          "reported_size_b": 0.093,
+          "value": 75.1,
+          "ours": false
+        },
+        {
+          "model": "OpenVLA",
+          "source_name": "OpenVLA",
+          "reported_size_b": 7.541237184,
+          "value": 71.8,
+          "ours": false
+        },
+        {
+          "model": "SmolVLA",
+          "source_name": "SmolVLA",
+          "reported_size_b": 0.1,
+          "value": 71.0,
+          "ours": false
+        },
+        {
+          "model": "TraceVLA",
+          "source_name": "TraceVLA",
+          "reported_size_b": 7.54,
+          "value": 60.8,
+          "ours": false
+        },
+        {
+          "model": "RDT",
+          "source_name": "RDT",
+          "reported_size_b": 1.2,
+          "value": 60.1,
+          "ours": false
+        }
+      ],
+      "ours": {
+        "model": "CogACT2",
+        "source_name": "CogACT-2",
+        "reported_size_b": 1.8,
+        "value": 99.0,
+        "ours": true
+      },
+      "source": "Day2-07-Physical AI.pptx · slide 12 · chart6.xml"
+    },
+    {
+      "id": "libero-plus",
+      "title": "LIBERO-Plus",
+      "chart": 4,
+      "metric": "Success rate (%)",
+      "setting": "Presentation aggregate",
+      "kind": "scatter",
+      "xlim": [
+        0,
+        10
+      ],
+      "ylim": [
+        0,
+        105
+      ],
+      "rows": [
+        {
+          "model": "Qwen-RobotManip",
+          "source_name": "Qwen-RobotManip",
+          "reported_size_b": 4.9,
+          "value": 89.0,
+          "ours": false
+        },
+        {
+          "model": "Flex-π",
+          "source_name": "Flex-π",
+          "reported_size_b": 6.04093584,
+          "value": 88.6,
+          "ours": false
+        },
+        {
+          "model": "CogACT2",
+          "source_name": "CogACT v2",
+          "reported_size_b": 1.8,
+          "value": 89.5,
+          "ours": true
+        },
+        {
+          "model": "InternVLA-A1.5",
+          "source_name": "InternVLA-A1.5",
+          "reported_size_b": 2.685264544,
+          "value": 83.8,
+          "ours": false
+        },
+        {
+          "model": "MolmoAct2",
+          "source_name": "MolmoAct2",
+          "reported_size_b": 5.4,
+          "value": 83.4,
+          "ours": false
+        },
+        {
+          "model": "Cosmos Policy",
+          "source_name": "Cosmos Policy",
+          "reported_size_b": 2.0,
+          "value": 80.8,
+          "ours": false
+        },
+        {
+          "model": "OpenVLA-OFT",
+          "source_name": "OpenVLA-OFT",
+          "reported_size_b": 7.541237184,
+          "value": 80.6,
+          "ours": false
+        },
+        {
+          "model": "ABot-M0",
+          "source_name": "ABot-M0",
+          "reported_size_b": 4.6,
+          "value": 80.5,
+          "ours": false
+        },
+        {
+          "model": "VLA-JEPA",
+          "source_name": "VLA-JEPA",
+          "reported_size_b": 2.444361991,
+          "value": 77.2,
+          "ours": false
+        },
+        {
+          "model": "LingBot-VA",
+          "source_name": "LingBot-VA",
+          "reported_size_b": 5.4,
+          "value": 73.6,
+          "ours": false
+        },
+        {
+          "model": "InternVLA-M1",
+          "source_name": "InternVLA-M1",
+          "reported_size_b": 4.1,
+          "value": 72.7,
+          "ours": false
+        },
+        {
+          "model": "4D-WAM",
+          "source_name": "4D-WAM",
+          "reported_size_b": 6.0,
+          "value": 71.01,
+          "ours": false
+        },
+        {
+          "model": "X-VLA",
+          "source_name": "X-VLA",
+          "reported_size_b": 0.9,
+          "value": 70.3,
+          "ours": false
+        },
+        {
+          "model": "OpenWAM-α",
+          "source_name": "OpenWAM-alpha",
+          "reported_size_b": 6.0,
+          "value": 69.2,
+          "ours": false
+        },
+        {
+          "model": "RynnVLA (WorldVLA)",
+          "source_name": "RynnVLA (WorldVLA)",
+          "reported_size_b": 7.052303367,
+          "value": 56.8,
+          "ours": false
+        },
+        {
+          "model": "Light-WAM",
+          "source_name": "Light-WAM",
+          "reported_size_b": 0.44103,
+          "value": 56.5,
+          "ours": false
+        },
+        {
+          "model": "MolmoAct",
+          "source_name": "MolmoAct",
+          "reported_size_b": 8.119417808,
+          "value": 55.0,
+          "ours": false
+        },
+        {
+          "model": "MemoryVLA",
+          "source_name": "MemoryVLA",
+          "reported_size_b": 8.38,
+          "value": 54.5,
+          "ours": false
+        },
+        {
+          "model": "π0",
+          "source_name": "π0",
+          "reported_size_b": 3.3,
+          "value": 53.6,
+          "ours": false
+        },
+        {
+          "model": "TurboVLA",
+          "source_name": "TurboVLA",
+          "reported_size_b": 0.106590231,
+          "value": 52.4,
+          "ours": false
+        },
+        {
+          "model": "DreamVLA",
+          "source_name": "DreamVLA",
+          "reported_size_b": 0.357754638,
+          "value": 49.7,
+          "ours": false
+        },
+        {
+          "model": "UniVLA (HKU)",
+          "source_name": "UniVLA (HKU)",
+          "reported_size_b": 7.54,
+          "value": 49.2,
+          "ours": false
+        },
+        {
+          "model": "Fast-WAM",
+          "source_name": "Fast-WAM",
+          "reported_size_b": 6.0,
+          "value": 46.4,
+          "ours": false
+        },
+        {
+          "model": "CronusVLA",
+          "source_name": "CronusVLA",
+          "reported_size_b": 1.524,
+          "value": 43.2,
+          "ours": false
+        },
+        {
+          "model": "NORA",
+          "source_name": "NORA",
+          "reported_size_b": 3.758262272,
+          "value": 39.0,
+          "ours": false
+        },
+        {
+          "model": "WorldVLA",
+          "source_name": "WorldVLA",
+          "reported_size_b": 7.013158912,
+          "value": 25.0,
+          "ours": false
+        },
+        {
+          "model": "OpenVLA",
+          "source_name": "OpenVLA",
+          "reported_size_b": 7.541237184,
+          "value": 17.0,
+          "ours": false
+        },
+        {
+          "model": "NORA-Long",
+          "source_name": "NORA-Long",
+          "reported_size_b": 3.758,
+          "value": 8.8,
+          "ours": false
+        },
+        {
+          "model": "ECoT",
+          "source_name": "ECoT",
+          "reported_size_b": 7.54,
+          "value": 0.0,
+          "ours": false
+        },
+        {
+          "model": "RDT-1B",
+          "source_name": "RDT-1B",
+          "reported_size_b": 1.2,
+          "value": 0.0,
+          "ours": false
+        }
+      ],
+      "ours": {
+        "model": "CogACT2",
+        "source_name": "CogACT v2",
+        "reported_size_b": 1.8,
+        "value": 89.5,
+        "ours": true
+      },
+      "source": "Day2-07-Physical AI.pptx · slide 12 · chart4.xml"
+    },
+    {
+      "id": "simpler",
+      "title": "SimplerEnv",
+      "chart": 3,
+      "metric": "Success rate (%)",
+      "setting": "Google Robot + WidowX, average",
+      "kind": "scatter",
+      "xlim": [
+        0,
+        10.5
+      ],
+      "ylim": [
+        0,
+        100
+      ],
+      "rows": [
+        {
+          "model": "CogACT2",
+          "source_name": "CogACT v2",
+          "reported_size_b": 1.8,
+          "value": 87.05,
+          "ours": true
+        },
+        {
+          "model": "X-VLA",
+          "source_name": "X-VLA",
+          "reported_size_b": 0.9,
+          "value": 86.05625,
+          "ours": false
+        },
+        {
+          "model": "Xiaomi-Robotics-0",
+          "source_name": "Xiaomi-Robotics-0",
+          "reported_size_b": 4.7,
+          "value": 79.6625,
+          "ours": false
+        },
+        {
+          "model": "InternVLA-M1",
+          "source_name": "InternVLA-M1",
+          "reported_size_b": 4.1,
+          "value": 75.01875,
+          "ours": false
+        },
+        {
+          "model": "MemoryVLA",
+          "source_name": "MemoryVLA",
+          "reported_size_b": 8.38,
+          "value": 72.2875,
+          "ours": false
+        },
+        {
+          "model": "CronusVLA",
+          "source_name": "CronusVLA",
+          "reported_size_b": 1.524,
+          "value": 66.5125,
+          "ours": false
+        },
+        {
+          "model": "π0",
+          "source_name": "π0",
+          "reported_size_b": 3.3,
+          "value": 66.125,
+          "ours": false
+        },
+        {
+          "model": "InstructVLA",
+          "source_name": "InstructVLA",
+          "reported_size_b": 0.65,
+          "value": 55.28125,
+          "ours": false
+        },
+        {
+          "model": "Magma",
+          "source_name": "Magma",
+          "reported_size_b": 8.903066496,
+          "value": 48.98125,
+          "ours": false
+        },
+        {
+          "model": "SpatialVLA",
+          "source_name": "SpatialVLA",
+          "reported_size_b": 3.071421936,
+          "value": 43.69375,
+          "ours": false
+        },
+        {
+          "model": "RoboVLMs",
+          "source_name": "RoboVLMs",
+          "reported_size_b": 1.7,
+          "value": 42.0875,
+          "ours": false
+        },
+        {
+          "model": "TraceVLA",
+          "source_name": "TraceVLA",
+          "reported_size_b": 7.54,
+          "value": 37.725,
+          "ours": false
+        },
+        {
+          "model": "MolmoAct",
+          "source_name": "MolmoAct",
+          "reported_size_b": 8.119417808,
+          "value": 30.56875,
+          "ours": false
+        },
+        {
+          "model": "RT-1-X",
+          "source_name": "RT-1-X",
+          "reported_size_b": 0.035,
+          "value": 18.6875,
+          "ours": false
+        },
+        {
+          "model": "OpenVLA",
+          "source_name": "OpenVLA",
+          "reported_size_b": 7.541237184,
+          "value": 11.6375,
+          "ours": false
+        },
+        {
+          "model": "Octo-Base",
+          "source_name": "Octo-Base",
+          "reported_size_b": 0.093,
+          "value": 9.00625,
+          "ours": false
+        }
+      ],
+      "ours": {
+        "model": "CogACT2",
+        "source_name": "CogACT v2",
+        "reported_size_b": 1.8,
+        "value": 87.05,
+        "ours": true
+      },
+      "source": "Day2-07-Physical AI.pptx · slide 12 · chart3.xml"
+    },
+    {
+      "id": "robotwin",
+      "title": "RoboTwin 2.0",
+      "chart": 2,
+      "metric": "Success rate (%)",
+      "setting": "Clean2Rad, average",
+      "kind": "scatter",
+      "xlim": [
+        0,
+        13
+      ],
+      "ylim": [
+        20,
+        90
+      ],
+      "rows": [
+        {
+          "model": "Qwen-RobotManip",
+          "source_name": "Qwen-RobotManip",
+          "reported_size_b": 4.9,
+          "value": 77.05,
+          "ours": false
+        },
+        {
+          "model": "UniWAM",
+          "source_name": "UniWAM",
+          "reported_size_b": 8.0,
+          "value": 71.73,
+          "ours": false
+        },
+        {
+          "model": "ME-Dex-1.0",
+          "source_name": "ME-Dex-1.0",
+          "reported_size_b": 6.3,
+          "value": 78.85,
+          "ours": false
+        },
+        {
+          "model": "GigaBrain-0.7",
+          "source_name": "GigaBrain-0.7",
+          "reported_size_b": 11.5,
+          "value": 67.35,
+          "ours": false
+        },
+        {
+          "model": "PatchWAM",
+          "source_name": "PatchWAM",
+          "reported_size_b": 3.9,
+          "value": 79.14,
+          "ours": false
+        },
+        {
+          "model": "CogACT2",
+          "source_name": "CogACT-2",
+          "reported_size_b": 1.8,
+          "value": 70.1,
+          "ours": true
+        },
+        {
+          "model": "OpenWAM-α",
+          "source_name": "OpenWAM-α",
+          "reported_size_b": 6.0,
+          "value": 69.05,
+          "ours": false
+        },
+        {
+          "model": "π0.5",
+          "source_name": "π0.5",
+          "reported_size_b": 3.4,
+          "value": 58.35,
+          "ours": false
+        },
+        {
+          "model": "LingBot-VA",
+          "source_name": "LingBot-VA",
+          "reported_size_b": 5.4,
+          "value": 55.5,
+          "ours": false
+        },
+        {
+          "model": "X-VLA",
+          "source_name": "X-VLA",
+          "reported_size_b": 0.9,
+          "value": 44.45,
+          "ours": false
+        },
+        {
+          "model": "GR00T-N1.7",
+          "source_name": "GR00T-N1.7",
+          "reported_size_b": 1.6,
+          "value": 32.15,
+          "ours": false
+        },
+        {
+          "model": "Xiaomi Robotics-0",
+          "source_name": "Xiaomi Robotics-0",
+          "reported_size_b": 4.7,
+          "value": 40.55,
+          "ours": false
+        },
+        {
+          "model": "π0",
+          "source_name": "π0",
+          "reported_size_b": 3.3,
+          "value": 31.38,
+          "ours": false
+        },
+        {
+          "model": "RDT",
+          "source_name": "RDT",
+          "reported_size_b": 1.2,
+          "value": 24.11,
+          "ours": false
+        },
+        {
+          "model": "FastWAM",
+          "source_name": "FastWAM",
+          "reported_size_b": 6.0,
+          "value": 39.85,
+          "ours": false
+        }
+      ],
+      "ours": {
+        "model": "CogACT2",
+        "source_name": "CogACT-2",
+        "reported_size_b": 1.8,
+        "value": 70.1,
+        "ours": true
+      },
+      "source": "Day2-07-Physical AI.pptx · slide 12 · chart2.xml"
+    },
+    {
+      "id": "robodojo",
+      "title": "RoboDojo",
+      "chart": 1,
+      "metric": "Average score",
+      "setting": "Standalone policies",
+      "kind": "scatter",
+      "xlim": [
+        0,
+        9
+      ],
+      "ylim": [
+        0,
+        35
+      ],
+      "rows": [
+        {
+          "model": "InternW0-Δ",
+          "source_name": "InternW0-Δ",
+          "reported_size_b": 6.2,
+          "value": 30.77,
+          "ours": false
+        },
+        {
+          "model": "CogACT2",
+          "source_name": "CogACTv2",
+          "reported_size_b": 1.8,
+          "value": 25.1,
+          "ours": true
+        },
+        {
+          "model": "DM0.5",
+          "source_name": "DM0.5",
+          "reported_size_b": 4.68,
+          "value": 24.9,
+          "ours": false
+        },
+        {
+          "model": "GalaxeaVLA (G0.5)",
+          "source_name": "GalaxeaVLA (G0.5)",
+          "reported_size_b": 2.3,
+          "value": 20.23,
+          "ours": false
+        },
+        {
+          "model": "OpenWAM-α",
+          "source_name": "OpenWAM-α",
+          "reported_size_b": 6.0,
+          "value": 17.18,
+          "ours": false
+        },
+        {
+          "model": "Hy-Embodied-0.5-VLA",
+          "source_name": "Hy-Embodied-0.5-VLA",
+          "reported_size_b": 4.5,
+          "value": 13.07,
+          "ours": false
+        },
+        {
+          "model": "π0.5",
+          "source_name": "Pi-05",
+          "reported_size_b": 3.4,
+          "value": 11.44,
+          "ours": false
+        },
+        {
+          "model": "X-VLA",
+          "source_name": "X-VLA",
+          "reported_size_b": 0.9,
+          "value": 10.13,
+          "ours": false
+        },
+        {
+          "model": "StarVLA-OFT",
+          "source_name": "StarVLA-OFT",
+          "reported_size_b": 4.4,
+          "value": 8.18,
+          "ours": false
+        },
+        {
+          "model": "Xiaomi-Robotics-0",
+          "source_name": "Xiaomi-Robotics-0",
+          "reported_size_b": 4.7,
+          "value": 6.93,
+          "ours": false
+        },
+        {
+          "model": "LingBot-VLA",
+          "source_name": "LingBot-VLA",
+          "reported_size_b": 4.2,
+          "value": 5.5,
+          "ours": false
+        },
+        {
+          "model": "AHA-WAM",
+          "source_name": "AHA-WAM",
+          "reported_size_b": 7.2,
+          "value": 4.82,
+          "ours": false
+        },
+        {
+          "model": "ABot-M0",
+          "source_name": "ABot-M0",
+          "reported_size_b": 4.6,
+          "value": 3.67,
+          "ours": false
+        },
+        {
+          "model": "Fast-WAM",
+          "source_name": "Fast-WAM",
+          "reported_size_b": 6.0,
+          "value": 3.48,
+          "ours": false
+        },
+        {
+          "model": "GROOT-N1.7",
+          "source_name": "GROOT-N1.7",
+          "reported_size_b": 1.6,
+          "value": 2.85,
+          "ours": false
+        },
+        {
+          "model": "InternVLA-A1",
+          "source_name": "InternVLA-A1",
+          "reported_size_b": 3.2,
+          "value": 2.48,
+          "ours": false
+        },
+        {
+          "model": "SmolVLA (Single Task)",
+          "source_name": "SmolVLA (Single Task)",
+          "reported_size_b": 0.1,
+          "value": 1.82,
+          "ours": false
+        },
+        {
+          "model": "LDA-1B",
+          "source_name": "LDA-1B",
+          "reported_size_b": 1.0,
+          "value": 1.66,
+          "ours": false
+        },
+        {
+          "model": "RDT",
+          "source_name": "RDT",
+          "reported_size_b": 1.2,
+          "value": 0.51,
+          "ours": false
+        }
+      ],
+      "ours": {
+        "model": "CogACT2",
+        "source_name": "CogACTv2",
+        "reported_size_b": 1.8,
+        "value": 25.1,
+        "ours": true
+      },
+      "source": "Day2-07-Physical AI.pptx · slide 12 · chart1.xml"
+    },
+    {
+      "id": "robodojo-agent",
+      "title": "RoboDojo-Agent",
+      "chart": 5,
+      "metric": "Average score",
+      "setting": "Agent-assisted systems",
+      "kind": "bar",
+      "ylim": [
+        0,
+        45
+      ],
+      "rows": [
+        {
+          "model": "Agent + CogACT2",
+          "source_name": "Agent\n+CogACT 2",
+          "reported_size_b": null,
+          "value": 40.91,
+          "ours": true
+        },
+        {
+          "model": "PhysicalRSI",
+          "source_name": "PhysicalRSI",
+          "reported_size_b": null,
+          "value": 36.27,
+          "ours": false
+        },
+        {
+          "model": "GPT-6Astra",
+          "source_name": "GPT-6\nAstra",
+          "reported_size_b": null,
+          "value": 28.97,
+          "ours": false
+        },
+        {
+          "model": "DeepSeek-Flash",
+          "source_name": "DeepSeek\n-Flash",
+          "reported_size_b": null,
+          "value": 2.99,
+          "ours": false
+        },
+        {
+          "model": "GPT-5.5",
+          "source_name": "GPT-5.5",
+          "reported_size_b": null,
+          "value": 1.13,
+          "ours": false
+        }
+      ],
+      "ours": {
+        "model": "Agent + CogACT2",
+        "source_name": "Agent\n+CogACT 2",
+        "reported_size_b": null,
+        "value": 40.91,
+        "ours": true
+      },
+      "source": "Day2-07-Physical AI.pptx · slide 12 · chart5.xml"
+    }
+  ]
+}

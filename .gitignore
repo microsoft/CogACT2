@@ -26,6 +26,8 @@ api_logs/
 wandb/
 tmp/
 data/
+!docs/assets/data/
+!docs/assets/data/**
 soft_link/
 /plan/
 
