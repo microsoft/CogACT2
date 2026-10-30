@@ -1,0 +1,2718 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns2="http://creativecommons.org/ns#" xmlns:ns4="http://www.w3.org/1999/xlink" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" viewBox="0 0 2680 2400" width="2680" height="2400"><svg width="1340" height="800" viewBox="0 0 964.8 576" version="1.1" x="0" y="0">
+ <metadata>
+  <rdf:RDF>
+   <ns2:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+    <dc:date>2026-10-29T04:38:51.366481</dc:date>
+    <dc:description>Day2-07-Physical AI.pptx · slide 12 · chart6.xml; every source model labeled; no values changed</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <ns2:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </ns2:Agent>
+    </dc:creator>
+   </ns2:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="libero-figure_1">
+  <g id="libero-patch_1">
+   <path d="M 0 576  L 964.8 576  L 964.8 0  L 0 0  z " style="fill: #ffffff" />
+  </g>
+  <g id="libero-axes_1">
+   <g id="libero-patch_2">
+    <path d="M 260.496 501.12  L 704.304 501.12  L 704.304 51.84  L 260.496 51.84  z " style="fill: #ffffff" />
+   </g>
+   <g id="libero-matplotlib.axis_1">
+    <g id="libero-xtick_1">
+     <g id="libero-line2d_1">
+      <path d="M 260.496 501.12  L 260.496 51.84  " clip-path="url(#libero-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-line2d_2" />
+     <g id="libero-text_1">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="260.496" y="518.478281" transform="rotate(-0 260.496 518.478281)">0</text>
+     </g>
+    </g>
+    <g id="libero-xtick_2">
+     <g id="libero-line2d_3">
+      <path d="M 349.2576 501.12  L 349.2576 51.84  " clip-path="url(#libero-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-line2d_4" />
+     <g id="libero-text_2">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="349.2576" y="518.478281" transform="rotate(-0 349.2576 518.478281)">2</text>
+     </g>
+    </g>
+    <g id="libero-xtick_3">
+     <g id="libero-line2d_5">
+      <path d="M 438.0192 501.12  L 438.0192 51.84  " clip-path="url(#libero-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-line2d_6" />
+     <g id="libero-text_3">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="438.0192" y="518.478281" transform="rotate(-0 438.0192 518.478281)">4</text>
+     </g>
+    </g>
+    <g id="libero-xtick_4">
+     <g id="libero-line2d_7">
+      <path d="M 526.7808 501.12  L 526.7808 51.84  " clip-path="url(#libero-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-line2d_8" />
+     <g id="libero-text_4">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="526.7808" y="518.478281" transform="rotate(-0 526.7808 518.478281)">6</text>
+     </g>
+    </g>
+    <g id="libero-xtick_5">
+     <g id="libero-line2d_9">
+      <path d="M 615.5424 501.12  L 615.5424 51.84  " clip-path="url(#libero-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-line2d_10" />
+     <g id="libero-text_5">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="615.5424" y="518.478281" transform="rotate(-0 615.5424 518.478281)">8</text>
+     </g>
+    </g>
+    <g id="libero-xtick_6">
+     <g id="libero-line2d_11">
+      <path d="M 704.304 501.12  L 704.304 51.84  " clip-path="url(#libero-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-line2d_12" />
+     <g id="libero-text_6">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="704.304" y="518.478281" transform="rotate(-0 704.304 518.478281)">10</text>
+     </g>
+    </g>
+    <g id="libero-text_7">
+     <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #394d64" x="482.4" y="543.643906" transform="rotate(-0 482.4 543.643906)">Reported model size (B)</text>
+    </g>
+   </g>
+   <g id="libero-matplotlib.axis_2">
+    <g id="libero-ytick_1">
+     <g id="libero-line2d_13">
+      <path d="M 260.496 501.12  L 704.304 501.12  " clip-path="url(#libero-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-line2d_14" />
+     <g id="libero-text_8">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="505.299141" transform="rotate(-0 251.496 505.299141)">60</text>
+     </g>
+    </g>
+    <g id="libero-ytick_2">
+     <g id="libero-line2d_15">
+      <path d="M 260.496 451.2  L 704.304 451.2  " clip-path="url(#libero-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-line2d_16" />
+     <g id="libero-text_9">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="455.379141" transform="rotate(-0 251.496 455.379141)">65</text>
+     </g>
+    </g>
+    <g id="libero-ytick_3">
+     <g id="libero-line2d_17">
+      <path d="M 260.496 401.28  L 704.304 401.28  " clip-path="url(#libero-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-line2d_18" />
+     <g id="libero-text_10">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="405.459141" transform="rotate(-0 251.496 405.459141)">70</text>
+     </g>
+    </g>
+    <g id="libero-ytick_4">
+     <g id="libero-line2d_19">
+      <path d="M 260.496 351.36  L 704.304 351.36  " clip-path="url(#libero-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-line2d_20" />
+     <g id="libero-text_11">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="355.539141" transform="rotate(-0 251.496 355.539141)">75</text>
+     </g>
+    </g>
+    <g id="libero-ytick_5">
+     <g id="libero-line2d_21">
+      <path d="M 260.496 301.44  L 704.304 301.44  " clip-path="url(#libero-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-line2d_22" />
+     <g id="libero-text_12">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="305.619141" transform="rotate(-0 251.496 305.619141)">80</text>
+     </g>
+    </g>
+    <g id="libero-ytick_6">
+     <g id="libero-line2d_23">
+      <path d="M 260.496 251.52  L 704.304 251.52  " clip-path="url(#libero-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-line2d_24" />
+     <g id="libero-text_13">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="255.699141" transform="rotate(-0 251.496 255.699141)">85</text>
+     </g>
+    </g>
+    <g id="libero-ytick_7">
+     <g id="libero-line2d_25">
+      <path d="M 260.496 201.6  L 704.304 201.6  " clip-path="url(#libero-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-line2d_26" />
+     <g id="libero-text_14">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="205.779141" transform="rotate(-0 251.496 205.779141)">90</text>
+     </g>
+    </g>
+    <g id="libero-ytick_8">
+     <g id="libero-line2d_27">
+      <path d="M 260.496 151.68  L 704.304 151.68  " clip-path="url(#libero-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-line2d_28" />
+     <g id="libero-text_15">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="155.859141" transform="rotate(-0 251.496 155.859141)">95</text>
+     </g>
+    </g>
+    <g id="libero-ytick_9">
+     <g id="libero-line2d_29">
+      <path d="M 260.496 101.76  L 704.304 101.76  " clip-path="url(#libero-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-line2d_30" />
+     <g id="libero-text_16">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="105.939141" transform="rotate(-0 251.496 105.939141)">100</text>
+     </g>
+    </g>
+    <g id="libero-ytick_10">
+     <g id="libero-line2d_31">
+      <path d="M 260.496 51.84  L 704.304 51.84  " clip-path="url(#libero-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-line2d_32" />
+     <g id="libero-text_17">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="56.019141" transform="rotate(-0 251.496 56.019141)">105</text>
+     </g>
+    </g>
+   </g>
+   <g id="libero-patch_3">
+    <path d="M 200.034263 79.937608  Q 338.003615 95.231367 475.972966 110.525127  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-2">
+    <g id="libero-patch_4">
+     <path d="M 59.50909 79.71735  L 198.38384 79.71735  L 198.38384 64.39785  L 59.50909 64.39785  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="75.1481" transform="rotate(-0 196.14384 75.1481)">Qwen-RobotManip  99.1</text>
+   </g>
+   <g id="libero-patch_5">
+    <path d="M 200.387499 119.025493  Q 333.738277 116.898272 467.089055 114.771052  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-4">
+    <g id="libero-patch_6">
+     <path d="M 60.52934 127.816738  L 198.38384 127.816738  L 198.38384 112.497238  L 60.52934 112.497238  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="123.247488" transform="rotate(-0 196.14384 123.247488)">Xiaomi-Robotics-0  98.7</text>
+   </g>
+   <g id="libero-patch_7">
+    <path d="M 200.37842 140.145384  Q 331.519057 128.033297 462.659693 115.92121  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-5">
+    <g id="libero-patch_8">
+     <path d="M 114.42759 151.866432  L 198.38384 151.866432  L 198.38384 136.546932  L 114.42759 136.546932  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="147.297182" transform="rotate(-0 196.14384 147.297182)">ABot-M0  98.6</text>
+   </g>
+   <g id="libero-patch_9">
+    <path d="M 189.486625 160.115937  Q 243.86886 146.653619 298.251096 133.191302  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-11">
+    <g id="libero-patch_10">
+     <path d="M 114.82134 175.916126  L 198.38384 175.916126  L 198.38384 160.596626  L 114.82134 160.596626  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="171.346876" transform="rotate(-0 196.14384 171.346876)">FLOWER  96.9</text>
+   </g>
+   <g id="libero-patch_11">
+    <path d="M 200.323232 184.357257  Q 304.885955 158.771431 409.448678 133.185605  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-12">
+    <g id="libero-patch_12">
+     <path d="M 137.29309 199.965821  L 198.38384 199.965821  L 198.38384 184.646321  L 137.29309 184.646321  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="195.396571" transform="rotate(-0 196.14384 195.396571)">π0.5  96.9</text>
+   </g>
+   <g id="libero-patch_13">
+    <path d="M 170.312752 208.224513  Q 316.507872 172.700526 462.702993 137.17654  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-14">
+    <g id="libero-patch_14">
+     <path d="M 75.31509 224.015515  L 198.38384 224.015515  L 198.38384 208.696015  L 75.31509 208.696015  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="219.446265" transform="rotate(-0 196.14384 219.446265)">StarVLA-GR00T  96.5</text>
+   </g>
+   <g id="libero-patch_15">
+    <path d="M 176.400596 231.590002  Q 237.603917 188.21946 298.807237 144.848919  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-15">
+    <g id="libero-patch_16">
+     <path d="M 129.53709 248.065209  L 198.38384 248.065209  L 198.38384 232.745709  L 129.53709 232.745709  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="243.495959" transform="rotate(-0 196.14384 243.495959)">X-VLA  95.8</text>
+   </g>
+   <g id="libero-patch_17">
+    <path d="M 160.135427 255.433442  Q 219.371243 200.244279 278.607058 145.055116  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-16">
+    <g id="libero-patch_18">
+     <path d="M 102.52059 272.114903  L 198.38384 272.114903  L 198.38384 256.795403  L 102.52059 256.795403  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="267.545653" transform="rotate(-0 196.14384 267.545653)">Light-WAM  95.8</text>
+   </g>
+   <g id="libero-patch_19">
+    <path d="M 160.108174 279.983035  Q 300.380137 212.769607 440.6521 145.556179  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-17">
+    <g id="libero-patch_20">
+     <path d="M 86.26309 296.164597  L 198.38384 296.164597  L 198.38384 280.845097  L 86.26309 280.845097  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="291.595347" transform="rotate(-0 196.14384 291.595347)">InternVLA-M1  95.7</text>
+   </g>
+   <g id="libero-patch_21">
+    <path d="M 157.060081 303.650509  Q 231.23809 244.760886 305.416098 185.871264  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-21">
+    <g id="libero-patch_22">
+     <path d="M 93.30509 320.214291  L 198.38384 320.214291  L 198.38384 304.894791  L 93.30509 304.894791  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="315.645041" transform="rotate(-0 196.14384 315.645041)">mimic-video  91.7</text>
+   </g>
+   <g id="libero-patch_23">
+    <path d="M 179.374133 328.010404  Q 298.936493 264.773559 418.498853 201.536714  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-24">
+    <g id="libero-patch_24">
+     <path d="M 127.86759 344.263985  L 198.38384 344.263985  L 198.38384 328.944485  L 127.86759 328.944485  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="339.694735" transform="rotate(-0 196.14384 339.694735)">villa-X  90.1</text>
+   </g>
+   <g id="libero-patch_25">
+    <path d="M 174.927782 351.332946  Q 222.961647 279.296088 270.995513 207.259231  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-25">
+    <g id="libero-patch_26">
+     <path d="M 139.04134 368.313679  L 198.38384 368.313679  L 198.38384 352.994179  L 139.04134 352.994179  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="363.744429" transform="rotate(-0 196.14384 363.744429)">UVA  89.6</text>
+   </g>
+   <g id="libero-patch_27">
+    <path d="M 178.262047 375.325032  Q 220.311617 304.299583 262.361187 233.274135  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-27">
+    <g id="libero-patch_28">
+     <path d="M 147.03534 392.363374  L 198.38384 392.363374  L 198.38384 377.043874  L 147.03534 377.043874  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="387.794124" transform="rotate(-0 196.14384 387.794124)">Seer  87</text>
+   </g>
+   <g id="libero-patch_29">
+    <path d="M 173.217588 400.419106  Q 284.072946 360.750697 394.928304 321.082287  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-30">
+    <g id="libero-patch_30">
+     <path d="M 101.47059 416.413068  L 198.38384 416.413068  L 198.38384 401.093568  L 101.47059 401.093568  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="411.843818" transform="rotate(-0 196.14384 411.843818)">SpatialVLA  78.1</text>
+   </g>
+   <g id="libero-patch_31">
+    <path d="M 163.577566 423.966768  Q 213.291026 387.753825 263.004485 351.540882  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-31">
+    <g id="libero-patch_32">
+     <path d="M 104.51034 440.462762  L 198.38384 440.462762  L 198.38384 425.143262  L 104.51034 425.143262  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="435.893512" transform="rotate(-0 196.14384 435.893512)">Octo-Base  75.1</text>
+   </g>
+   <g id="libero-patch_33">
+    <path d="M 174.451234 448.126873  Q 218.846313 420.243012 263.241392 392.359151  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-33">
+    <g id="libero-patch_34">
+     <path d="M 122.73309 464.512456  L 198.38384 464.512456  L 198.38384 449.192956  L 122.73309 449.192956  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="459.943206" transform="rotate(-0 196.14384 459.943206)">SmolVLA  71</text>
+   </g>
+   <g id="libero-patch_35">
+    <path d="M 200.366078 485.119589  Q 256.068145 492.489428 311.770212 499.859266  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-35">
+    <g id="libero-patch_36">
+     <path d="M 138.60034 488.56215  L 198.38384 488.56215  L 198.38384 473.24265  L 138.60034 473.24265  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="483.9929" transform="rotate(-0 196.14384 483.9929)">RDT  60.1</text>
+   </g>
+   <g id="libero-patch_37">
+    <path d="M 748.899624 79.319888  Q 638.831572 93.902997 528.76352 108.486106  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-0">
+    <g id="libero-patch_38">
+     <path d="M 750.88288 79.71735  L 856.54263 79.71735  L 856.54263 64.39785  L 750.88288 64.39785  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="75.1481" transform="rotate(-0 753.12288 75.1481)">OpenWAM-α  99.3</text>
+   </g>
+   <g id="libero-patch_39">
+    <path d="M 748.887323 99.454181  Q 683.213891 104.523575 617.540458 109.592968  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-1">
+    <g id="libero-patch_40">
+     <path d="M 750.88288 103.767044  L 833.60888 103.767044  L 833.60888 88.447544  L 750.88288 88.447544  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="99.197794" transform="rotate(-0 753.12288 99.197794)">UniWAM  99.2</text>
+   </g>
+   <g id="libero-patch_41">
+    <path d="M 748.885067 119.663922  Q 639.741309 118.213253 530.597551 116.762583  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-6">
+    <g id="libero-patch_42">
+     <path d="M 750.88288 127.816738  L 821.08063 127.816738  L 821.08063 112.497238  L 750.88288 112.497238  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="123.247488" transform="rotate(-0 753.12288 123.247488)">Flex-π  98.5</text>
+   </g>
+   <g id="libero-patch_43">
+    <path d="M 748.891804 140.752875  Q 625.518371 131.31664 502.144938 121.880406  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-7">
+    <g id="libero-patch_44">
+     <path d="M 750.88288 151.866432  L 837.21388 151.866432  L 837.21388 136.546932  L 750.88288 136.546932  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="147.297182" transform="rotate(-0 753.12288 147.297182)">LingBot-VA  98</text>
+   </g>
+   <g id="libero-patch_45">
+    <path d="M 768.162256 160.299356  Q 644.244529 141.661654 520.326801 123.023952  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-8">
+    <g id="libero-patch_46">
+     <path d="M 750.88288 175.916126  L 891.25038 175.916126  L 891.25038 160.596626  L 750.88288 160.596626  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="171.346876" transform="rotate(-0 753.12288 171.346876)">Qwen-VLA-Instruct  97.9</text>
+   </g>
+   <g id="libero-patch_47">
+    <path d="M 754.24597 184.150604  Q 639.262142 154.684909 524.278314 125.219214  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-9">
+    <g id="libero-patch_48">
+     <path d="M 750.88288 199.965821  L 821.25913 199.965821  L 821.25913 184.646321  L 750.88288 184.646321  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="195.396571" transform="rotate(-0 753.12288 195.396571)">Motus  97.7</text>
+   </g>
+   <g id="libero-patch_49">
+    <path d="M 772.549368 208.12941  Q 637.308905 168.206723 502.068443 128.284035  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-10">
+    <g id="libero-patch_50">
+     <path d="M 750.88288 224.015515  L 849.95038 224.015515  L 849.95038 208.696015  L 750.88288 208.696015  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="219.446265" transform="rotate(-0 753.12288 219.446265)">MolmoAct2  97.4</text>
+   </g>
+   <g id="libero-patch_51">
+    <path d="M 776.416529 231.873478  Q 675.849237 183.226271 575.281945 134.579065  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-13">
+    <g id="libero-patch_52">
+     <path d="M 750.88288 248.065209  L 837.22613 248.065209  L 837.22613 232.745709  L 750.88288 232.745709  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="243.495959" transform="rotate(-0 753.12288 243.495959)">RynnVLA  96.8</text>
+   </g>
+   <g id="libero-patch_53">
+    <path d="M 792.542346 255.820089  Q 694.734065 201.241337 596.925785 146.662585  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-18">
+    <g id="libero-patch_54">
+     <path d="M 750.88288 272.114903  L 865.15088 272.114903  L 865.15088 256.795403  L 750.88288 256.795403  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="267.545653" transform="rotate(-0 753.12288 267.545653)">OpenVLA-OFT  95.6</text>
+   </g>
+   <g id="libero-patch_55">
+    <path d="M 791.585222 279.605531  Q 712.779472 217.260856 633.973722 154.91618  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-19">
+    <g id="libero-patch_56">
+     <path d="M 750.88288 296.164597  L 854.78563 296.164597  L 854.78563 280.845097  L 750.88288 280.845097  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="291.595347" transform="rotate(-0 753.12288 291.595347)">MemoryVLA  94.8</text>
+   </g>
+   <g id="libero-patch_57">
+    <path d="M 798.574664 303.70791  Q 697.65653 229.286427 596.738396 154.864943  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-20">
+    <g id="libero-patch_58">
+     <path d="M 750.88288 320.214291  L 870.25913 320.214291  L 870.25913 304.894791  L 750.88288 304.894791  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="315.645041" transform="rotate(-0 753.12288 315.645041)">Spatial Forcing  94.8</text>
+   </g>
+   <g id="libero-patch_59">
+    <path d="M 777.764854 327.721937  Q 687.236109 257.783339 596.707364 187.844742  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-22">
+    <g id="libero-patch_60">
+     <path d="M 750.88288 344.263985  L 827.64138 344.263985  L 827.64138 328.944485  L 750.88288 328.944485  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="339.694735" transform="rotate(-0 753.12288 339.694735)">UniVLA  91.5</text>
+   </g>
+   <g id="libero-patch_61">
+    <path d="M 797.807895 352.008433  Q 658.950203 273.304878 520.092511 194.601323  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-23">
+    <g id="libero-patch_62">
+     <path d="M 750.88288 368.313679  L 875.23963 368.313679  L 875.23963 352.994179  L 750.88288 352.994179  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="363.744429" transform="rotate(-0 753.12288 363.744429)">Qwen-VLA-Base  90.8</text>
+   </g>
+   <g id="libero-patch_63">
+    <path d="M 781.490067 375.711321  Q 701.910129 304.299269 622.330192 232.887216  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-26">
+    <g id="libero-patch_64">
+     <path d="M 750.88288 392.363374  L 832.13888 392.363374  L 832.13888 377.043874  L 750.88288 377.043874  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="387.794124" transform="rotate(-0 753.12288 387.794124)">MolmoAct  87</text>
+   </g>
+   <g id="libero-patch_65">
+    <path d="M 781.07711 400.093356  Q 677.278567 340.28397 573.480024 280.474584  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-28">
+    <g id="libero-patch_66">
+     <path d="M 750.88288 416.413068  L 841.32988 416.413068  L 841.32988 401.093568  L 750.88288 401.093568  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="411.843818" transform="rotate(-0 753.12288 411.843818)">WorldVLA  82.2</text>
+   </g>
+   <g id="libero-patch_67">
+    <path d="M 778.43142 424.059251  Q 675.636203 357.799674 572.840987 291.540096  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-29">
+    <g id="libero-patch_68">
+     <path d="M 750.88288 440.462762  L 833.11013 440.462762  L 833.11013 425.143262  L 750.88288 425.143262  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="435.893512" transform="rotate(-0 753.12288 435.893512)">CoT-VLA  81.1</text>
+   </g>
+   <g id="libero-patch_69">
+    <path d="M 772.329286 448.503095  Q 684.695023 416.251635 597.06076 384.000176  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-32">
+    <g id="libero-patch_70">
+     <path d="M 750.88288 464.512456  L 839.15113 464.512456  L 839.15113 449.192956  L 750.88288 449.192956  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="459.943206" transform="rotate(-0 753.12288 459.943206)">OpenVLA  71.8</text>
+   </g>
+   <g id="libero-patch_71">
+    <path d="M 748.891272 483.719692  Q 673.00641 488.365202 597.121547 493.010712  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-34">
+    <g id="libero-patch_72">
+     <path d="M 750.88288 488.56215  L 838.94113 488.56215  L 838.94113 473.24265  L 750.88288 473.24265  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="483.9929" transform="rotate(-0 753.12288 483.9929)">TraceVLA  60.8</text>
+   </g>
+   <g id="libero-patch_73">
+    <path d="M 260.496 501.12  L 260.496 51.84  " style="fill: none; stroke: #cbd5e1; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square" />
+   </g>
+   <g id="libero-patch_74">
+    <path d="M 260.496 501.12  L 704.304 501.12  " style="fill: none; stroke: #cbd5e1; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square" />
+   </g>
+   <g id="libero-text_18">
+    <text style="font-weight: 500; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="260.496" y="29.376" transform="rotate(-0 260.496 29.376)">Success rate (%) ↑</text>
+   </g>
+   <g id="libero-patch_75">
+    <path d="M 200.37186 99.84927  Q 269.378962 105.711875 338.386064 111.57448  " style="fill: none; stroke: #c83e58; stroke-linecap: round" />
+   </g>
+   <g id="libero-model-3">
+    <g id="libero-patch_76">
+     <path d="M 114.26834 103.767044  L 198.38384 103.767044  L 198.38384 88.447544  L 114.26834 88.447544  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #c83e58" x="196.14384" y="99.110294" transform="rotate(-0 196.14384 99.110294)">CogACT2  99</text>
+   </g>
+   <g id="libero-marker-0">
+    <defs>
+     <path id="libero-mc31147649f" d="M 0 3.354102  C 0.889518 3.354102 1.742724 3.000693 2.371708 2.371708  C 3.000693 1.742724 3.354102 0.889518 3.354102 0  C 3.354102 -0.889518 3.000693 -1.742724 2.371708 -2.371708  C 1.742724 -3.000693 0.889518 -3.354102 0 -3.354102  C -0.889518 -3.354102 -1.742724 -3.000693 -2.371708 -2.371708  C -3.000693 -1.742724 -3.354102 -0.889518 -3.354102 0  C -3.354102 0.889518 -3.000693 1.742724 -2.371708 2.371708  C -1.742724 3.000693 -0.889518 3.354102 0 3.354102  z " style="stroke: #ffffff; stroke-width: 0.8" />
+    </defs>
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="526.7808" y="108.7488" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-1">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="615.5424" y="109.7472" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-2">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="477.96192" y="110.7456" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-4">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="469.08576" y="114.7392" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-5">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="464.64768" y="115.7376" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-6">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="528.597565" y="116.736" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-7">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="500.15232" y="121.728" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-8">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="518.348448" y="122.7264" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-9">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="522.34272" y="124.7232" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-10">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="500.15232" y="127.7184" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-11">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="300.193741" y="132.7104" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-12">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="411.39072" y="132.7104" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-13">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="573.482865" y="133.7088" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-14">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="464.64768" y="136.704" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-15">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="300.43872" y="143.6928" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-16">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="280.069264" y="143.6928" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-17">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="442.45728" y="144.6912" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-18">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="595.182139" y="145.6896" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-19">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="632.407104" y="153.6768" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-20">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="595.127232" y="153.6768" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-21">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="306.983135" y="184.6272" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-22">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="595.127232" y="186.624" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-23">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="518.348448" y="193.6128" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-24">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="420.26688" y="200.6016" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-25">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="272.106148" y="205.5936" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-26">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="620.842258" y="231.552" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-27">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="263.380752" y="231.552" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-28">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="571.745603" y="279.4752" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-29">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="571.1616" y="290.4576" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-30">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="396.808163" y="320.4096" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-31">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="264.623414" y="350.3616" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-32">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="595.182139" y="383.3088" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-33">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="264.93408" y="391.296" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-34">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="595.127232" y="493.1328" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-35">
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-mc31147649f" x="313.75296" y="500.1216" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-marker-3">
+    <defs>
+     <path id="libero-m79cb9646e2" d="M 0 -6.892024  L -1.547356 -2.129753  L -6.554705 -2.129753  L -2.503674 0.813493  L -4.05103 5.575765  L -0 2.632519  L 4.05103 5.575765  L 2.503674 0.813493  L 6.554705 -2.129753  L 1.547356 -2.129753  z " style="stroke: #ffffff; stroke-width: 0.8" />
+    </defs>
+    <g clip-path="url(#libero-pc981994cd3)">
+     <use ns4:href="#libero-m79cb9646e2" x="340.38144" y="111.744" style="fill: #c83e58; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="libero-pc981994cd3">
+   <rect x="260.496" y="51.84" width="443.808" height="449.28" />
+  </clipPath>
+ </defs>
+</svg><svg width="1340" height="800" viewBox="0 0 964.8 576" version="1.1" x="1340" y="0">
+ <metadata>
+  <rdf:RDF>
+   <ns2:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+    <dc:date>2026-10-29T04:38:52.417762</dc:date>
+    <dc:description>Day2-07-Physical AI.pptx · slide 12 · chart4.xml; every source model labeled; no values changed</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <ns2:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </ns2:Agent>
+    </dc:creator>
+   </ns2:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="libero-plus-figure_1">
+  <g id="libero-plus-patch_1">
+   <path d="M 0 576  L 964.8 576  L 964.8 0  L 0 0  z " style="fill: #ffffff" />
+  </g>
+  <g id="libero-plus-axes_1">
+   <g id="libero-plus-patch_2">
+    <path d="M 260.496 501.12  L 704.304 501.12  L 704.304 51.84  L 260.496 51.84  z " style="fill: #ffffff" />
+   </g>
+   <g id="libero-plus-matplotlib.axis_1">
+    <g id="libero-plus-xtick_1">
+     <g id="libero-plus-line2d_1">
+      <path d="M 260.496 501.12  L 260.496 51.84  " clip-path="url(#libero-plus-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-plus-line2d_2" />
+     <g id="libero-plus-text_1">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="260.496" y="518.478281" transform="rotate(-0 260.496 518.478281)">0</text>
+     </g>
+    </g>
+    <g id="libero-plus-xtick_2">
+     <g id="libero-plus-line2d_3">
+      <path d="M 349.2576 501.12  L 349.2576 51.84  " clip-path="url(#libero-plus-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-plus-line2d_4" />
+     <g id="libero-plus-text_2">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="349.2576" y="518.478281" transform="rotate(-0 349.2576 518.478281)">2</text>
+     </g>
+    </g>
+    <g id="libero-plus-xtick_3">
+     <g id="libero-plus-line2d_5">
+      <path d="M 438.0192 501.12  L 438.0192 51.84  " clip-path="url(#libero-plus-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-plus-line2d_6" />
+     <g id="libero-plus-text_3">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="438.0192" y="518.478281" transform="rotate(-0 438.0192 518.478281)">4</text>
+     </g>
+    </g>
+    <g id="libero-plus-xtick_4">
+     <g id="libero-plus-line2d_7">
+      <path d="M 526.7808 501.12  L 526.7808 51.84  " clip-path="url(#libero-plus-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-plus-line2d_8" />
+     <g id="libero-plus-text_4">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="526.7808" y="518.478281" transform="rotate(-0 526.7808 518.478281)">6</text>
+     </g>
+    </g>
+    <g id="libero-plus-xtick_5">
+     <g id="libero-plus-line2d_9">
+      <path d="M 615.5424 501.12  L 615.5424 51.84  " clip-path="url(#libero-plus-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-plus-line2d_10" />
+     <g id="libero-plus-text_5">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="615.5424" y="518.478281" transform="rotate(-0 615.5424 518.478281)">8</text>
+     </g>
+    </g>
+    <g id="libero-plus-xtick_6">
+     <g id="libero-plus-line2d_11">
+      <path d="M 704.304 501.12  L 704.304 51.84  " clip-path="url(#libero-plus-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-plus-line2d_12" />
+     <g id="libero-plus-text_6">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="704.304" y="518.478281" transform="rotate(-0 704.304 518.478281)">10</text>
+     </g>
+    </g>
+    <g id="libero-plus-text_7">
+     <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #394d64" x="482.4" y="543.643906" transform="rotate(-0 482.4 543.643906)">Reported model size (B)</text>
+    </g>
+   </g>
+   <g id="libero-plus-matplotlib.axis_2">
+    <g id="libero-plus-ytick_1">
+     <g id="libero-plus-line2d_13">
+      <path d="M 260.496 501.12  L 704.304 501.12  " clip-path="url(#libero-plus-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-plus-line2d_14" />
+     <g id="libero-plus-text_8">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="505.299141" transform="rotate(-0 251.496 505.299141)">0</text>
+     </g>
+    </g>
+    <g id="libero-plus-ytick_2">
+     <g id="libero-plus-line2d_15">
+      <path d="M 260.496 415.542857  L 704.304 415.542857  " clip-path="url(#libero-plus-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-plus-line2d_16" />
+     <g id="libero-plus-text_9">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="419.721998" transform="rotate(-0 251.496 419.721998)">20</text>
+     </g>
+    </g>
+    <g id="libero-plus-ytick_3">
+     <g id="libero-plus-line2d_17">
+      <path d="M 260.496 329.965714  L 704.304 329.965714  " clip-path="url(#libero-plus-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-plus-line2d_18" />
+     <g id="libero-plus-text_10">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="334.144855" transform="rotate(-0 251.496 334.144855)">40</text>
+     </g>
+    </g>
+    <g id="libero-plus-ytick_4">
+     <g id="libero-plus-line2d_19">
+      <path d="M 260.496 244.388571  L 704.304 244.388571  " clip-path="url(#libero-plus-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-plus-line2d_20" />
+     <g id="libero-plus-text_11">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="248.567712" transform="rotate(-0 251.496 248.567712)">60</text>
+     </g>
+    </g>
+    <g id="libero-plus-ytick_5">
+     <g id="libero-plus-line2d_21">
+      <path d="M 260.496 158.811429  L 704.304 158.811429  " clip-path="url(#libero-plus-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-plus-line2d_22" />
+     <g id="libero-plus-text_12">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="162.990569" transform="rotate(-0 251.496 162.990569)">80</text>
+     </g>
+    </g>
+    <g id="libero-plus-ytick_6">
+     <g id="libero-plus-line2d_23">
+      <path d="M 260.496 73.234286  L 704.304 73.234286  " clip-path="url(#libero-plus-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="libero-plus-line2d_24" />
+     <g id="libero-plus-text_13">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="77.413426" transform="rotate(-0 251.496 77.413426)">100</text>
+     </g>
+    </g>
+   </g>
+   <g id="libero-plus-patch_3">
+    <path d="M 200.376592 103.349819  Q 338.171769 111.764851 475.966945 120.179883  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-0">
+    <g id="libero-plus-patch_4">
+     <path d="M 70.19459 106.97367  L 198.38384 106.97367  L 198.38384 91.65417  L 70.19459 91.65417  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="102.40442" transform="rotate(-0 196.14384 102.40442)">Qwen-RobotManip  89</text>
+   </g>
+   <g id="libero-plus-patch_5">
+    <path d="M 200.378504 130.690013  Q 289.027157 136.554919 377.675809 142.419825  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-3">
+    <g id="libero-plus-patch_6">
+     <path d="M 77.83159 134.22999  L 198.38384 134.22999  L 198.38384 118.91049  L 77.83159 118.91049  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="129.66074" transform="rotate(-0 196.14384 129.66074)">InternVLA-A1.5  83.8</text>
+   </g>
+   <g id="libero-plus-patch_7">
+    <path d="M 200.387881 154.276316  Q 273.820978 154.824846 347.254074 155.373377  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-5">
+    <g id="libero-plus-patch_8">
+     <path d="M 81.97209 161.48631  L 198.38384 161.48631  L 198.38384 146.16681  L 81.97209 146.16681  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="156.91706" transform="rotate(-0 196.14384 156.91706)">Cosmos Policy  80.8</text>
+   </g>
+   <g id="libero-plus-patch_9">
+    <path d="M 200.37842 177.60051  Q 331.515024 167.215293 462.651628 156.830075  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-7">
+    <g id="libero-plus-patch_10">
+     <path d="M 114.42759 188.74263  L 198.38384 188.74263  L 198.38384 173.42313  L 114.42759 173.42313  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="184.17338" transform="rotate(-0 196.14384 184.17338)">ABot-M0  80.5</text>
+   </g>
+   <g id="libero-plus-patch_11">
+    <path d="M 200.352201 200.37536  Q 283.681284 185.756456 367.010368 171.137552  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-8">
+    <g id="libero-plus-patch_12">
+     <path d="M 111.53134 215.99895  L 198.38384 215.99895  L 198.38384 200.67945  L 111.53134 200.67945  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="211.4297" transform="rotate(-0 196.14384 211.4297)">VLA-JEPA  77.2</text>
+   </g>
+   <g id="libero-plus-patch_13">
+    <path d="M 194.773247 227.635719  Q 317.626961 208.991387 440.480676 190.347056  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-10">
+    <g id="libero-plus-patch_14">
+     <path d="M 86.26309 243.25527  L 198.38384 243.25527  L 198.38384 227.93577  L 86.26309 227.93577  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="238.68602" transform="rotate(-0 196.14384 238.68602)">InternVLA-M1  72.7</text>
+   </g>
+   <g id="libero-plus-patch_15">
+    <path d="M 182.491044 254.360971  Q 240.556014 227.755108 298.620984 201.149245  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-12">
+    <g id="libero-plus-patch_16">
+     <path d="M 129.53709 270.51159  L 198.38384 270.51159  L 198.38384 255.19209  L 129.53709 255.19209  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="265.94234" transform="rotate(-0 196.14384 265.94234)">X-VLA  70.3</text>
+   </g>
+   <g id="libero-plus-patch_17">
+    <path d="M 184.694999 281.986188  Q 231.408539 270.906304 278.122078 259.82642  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-15">
+    <g id="libero-plus-patch_18">
+     <path d="M 102.52059 297.76791  L 198.38384 297.76791  L 198.38384 282.44841  L 102.52059 282.44841  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="293.19866" transform="rotate(-0 196.14384 293.19866)">Light-WAM  56.5</text>
+   </g>
+   <g id="libero-plus-patch_19">
+    <path d="M 200.346176 312.066639  Q 302.667384 292.111467 404.988592 272.156295  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-18">
+    <g id="libero-plus-patch_20">
+     <path d="M 147.97859 325.02423  L 198.38384 325.02423  L 198.38384 309.70473  L 147.97859 309.70473  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="320.45498" transform="rotate(-0 196.14384 320.45498)">π0  53.6</text>
+   </g>
+   <g id="libero-plus-patch_21">
+    <path d="M 168.116979 335.92141  Q 215.816785 306.934222 263.516592 277.947034  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-19">
+    <g id="libero-plus-patch_22">
+     <path d="M 109.21959 352.28055  L 198.38384 352.28055  L 198.38384 336.96105  L 109.21959 336.96105  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="347.7113" transform="rotate(-0 196.14384 347.7113)">TurboVLA  52.4</text>
+   </g>
+   <g id="libero-plus-patch_23">
+    <path d="M 163.621984 363.114439  Q 219.163292 326.340095 274.7046 289.56575  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-20">
+    <g id="libero-plus-patch_24">
+     <path d="M 102.39109 379.53687  L 198.38384 379.53687  L 198.38384 364.21737  L 102.39109 364.21737  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="374.96762" transform="rotate(-0 196.14384 374.96762)">DreamVLA  49.7</text>
+   </g>
+   <g id="libero-plus-patch_25">
+    <path d="M 167.994434 390.629401  Q 247.155622 353.872884 326.316811 317.116367  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-23">
+    <g id="libero-plus-patch_26">
+     <path d="M 100.97534 406.79319  L 198.38384 406.79319  L 198.38384 391.47369  L 100.97534 391.47369  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="402.22394" transform="rotate(-0 196.14384 402.22394)">CronusVLA  43.2</text>
+   </g>
+   <g id="libero-plus-patch_27">
+    <path d="M 192.680359 418.059493  Q 309.042227 376.489026 425.404095 334.918559  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-24">
+    <g id="libero-plus-patch_28">
+     <path d="M 140.34159 434.04951  L 198.38384 434.04951  L 198.38384 418.73001  L 140.34159 418.73001  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="429.48026" transform="rotate(-0 196.14384 429.48026)">NORA  39</text>
+   </g>
+   <g id="libero-plus-patch_29">
+    <path d="M 200.38191 455.368006  Q 312.83164 459.381383 425.281371 463.394759  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-27">
+    <g id="libero-plus-patch_30">
+     <path d="M 105.88759 461.30583  L 198.38384 461.30583  L 198.38384 445.98633  L 105.88759 445.98633  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="456.73658" transform="rotate(-0 196.14384 456.73658)">NORA-Long  8.8</text>
+   </g>
+   <g id="libero-plus-patch_31">
+    <path d="M 200.367962 485.339877  Q 256.069104 493.091968 311.770245 500.84406  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-29">
+    <g id="libero-plus-patch_32">
+     <path d="M 138.58284 488.56215  L 198.38384 488.56215  L 198.38384 473.24265  L 138.58284 473.24265  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="483.9929" transform="rotate(-0 196.14384 483.9929)">RDT-1B  0</text>
+   </g>
+   <g id="libero-plus-patch_33">
+    <path d="M 748.918985 79.251107  Q 639.741613 100.441326 530.564241 121.631545  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-1">
+    <g id="libero-plus-patch_34">
+     <path d="M 750.88288 79.71735  L 821.08063 79.71735  L 821.08063 64.39785  L 750.88288 64.39785  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="75.1481" transform="rotate(-0 753.12288 75.1481)">Flex-π  88.6</text>
+   </g>
+   <g id="libero-plus-patch_35">
+    <path d="M 748.898574 110.499958  Q 625.517988 127.246915 502.137401 143.993871  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-4">
+    <g id="libero-plus-patch_36">
+     <path d="M 750.88288 111.16695  L 849.95038 111.16695  L 849.95038 95.84745  L 750.88288 95.84745  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="106.5977" transform="rotate(-0 753.12288 106.5977)">MolmoAct2  83.4</text>
+   </g>
+   <g id="libero-plus-patch_37">
+    <path d="M 748.890935 140.870461  Q 673.033336 148.45759 597.175738 156.044718  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-6">
+    <g id="libero-plus-patch_38">
+     <path d="M 750.88288 142.61655  L 865.15088 142.61655  L 865.15088 127.29705  L 750.88288 127.29705  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="138.0473" transform="rotate(-0 753.12288 138.0473)">OpenVLA-OFT  80.6</text>
+   </g>
+   <g id="libero-plus-patch_39">
+    <path d="M 748.892987 169.74602  Q 625.518968 177.905177 502.144948 186.064335  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-9">
+    <g id="libero-plus-patch_40">
+     <path d="M 750.88288 174.06615  L 847.89938 174.06615  L 847.89938 158.74665  L 750.88288 158.74665  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="169.4969" transform="rotate(-0 753.12288 169.4969)">LingBot-VA  73.6</text>
+   </g>
+   <g id="libero-plus-patch_41">
+    <path d="M 748.882166 197.754413  Q 638.832932 197.51853 528.783698 197.282647  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-11">
+    <g id="libero-plus-patch_42">
+     <path d="M 750.88288 205.51575  L 841.67113 205.51575  L 841.67113 190.19625  L 750.88288 190.19625  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="200.9465" transform="rotate(-0 753.12288 200.9465)">4D-WAM  71.01</text>
+   </g>
+   <g id="libero-plus-patch_43">
+    <path d="M 748.885946 224.498164  Q 638.828061 214.847843 528.770176 205.197522  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-13">
+    <g id="libero-plus-patch_44">
+     <path d="M 750.88288 236.96535  L 856.54263 236.96535  L 856.54263 221.64585  L 750.88288 221.64585  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="232.3961" transform="rotate(-0 753.12288 232.3961)">OpenWAM-α  69.2</text>
+   </g>
+   <g id="libero-plus-patch_45">
+    <path d="M 748.884816 259.930022  Q 662.183484 259.016006 575.482152 258.101991  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-14">
+    <g id="libero-plus-patch_46">
+     <path d="M 750.88288 268.41495  L 903.43563 268.41495  L 903.43563 253.09545  L 750.88288 253.09545  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="263.8457" transform="rotate(-0 753.12288 263.8457)">RynnVLA (WorldVLA)  56.8</text>
+   </g>
+   <g id="libero-plus-patch_47">
+    <path d="M 748.902517 285.608416  Q 685.85918 275.848406 622.815843 266.088396  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-16">
+    <g id="libero-plus-patch_48">
+     <path d="M 750.88288 299.86455  L 832.13888 299.86455  L 832.13888 284.54505  L 750.88288 284.54505  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="295.2953" transform="rotate(-0 753.12288 295.2953)">MolmoAct  55</text>
+   </g>
+   <g id="libero-plus-patch_49">
+    <path d="M 777.513774 315.374241  Q 705.91031 291.958885 634.306846 268.543529  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-17">
+    <g id="libero-plus-patch_50">
+     <path d="M 750.88288 331.31415  L 854.78563 331.31415  L 854.78563 315.99465  L 750.88288 315.99465  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="326.7449" transform="rotate(-0 753.12288 326.7449)">MemoryVLA  54.5</text>
+   </g>
+   <g id="libero-plus-patch_51">
+    <path d="M 780.141835 346.861587  Q 688.590152 319.021504 597.03847 291.18142  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-21">
+    <g id="libero-plus-patch_52">
+     <path d="M 750.88288 362.76375  L 863.61088 362.76375  L 863.61088 347.44425  L 750.88288 347.44425  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="358.1945" transform="rotate(-0 753.12288 358.1945)">UniVLA (HKU)  49.2</text>
+   </g>
+   <g id="libero-plus-patch_53">
+    <path d="M 769.614944 378.29757  Q 649.152001 340.7368 528.689058 303.17603  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-22">
+    <g id="libero-plus-patch_54">
+     <path d="M 750.88288 394.21335  L 841.30363 394.21335  L 841.30363 378.89385  L 750.88288 378.89385  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="389.6441" transform="rotate(-0 753.12288 389.6441)">Fast-WAM  46.4</text>
+   </g>
+   <g id="libero-plus-patch_55">
+    <path d="M 748.896933 413.443235  Q 661.314663 403.9041 573.732392 394.364965  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-25">
+    <g id="libero-plus-patch_56">
+     <path d="M 750.88288 425.66295  L 830.64438 425.66295  L 830.64438 410.34345  L 750.88288 410.34345  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="421.0937" transform="rotate(-0 753.12288 421.0937)">WorldVLA  25</text>
+   </g>
+   <g id="libero-plus-patch_57">
+    <path d="M 748.892334 445.034047  Q 673.029354 436.814235 597.166374 428.594422  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-26">
+    <g id="libero-plus-patch_58">
+     <path d="M 750.88288 457.11255  L 828.46563 457.11255  L 828.46563 441.79305  L 750.88288 441.79305  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="452.5433" transform="rotate(-0 753.12288 452.5433)">OpenVLA  17</text>
+   </g>
+   <g id="libero-plus-patch_59">
+    <path d="M 748.893537 483.792548  Q 673.002864 492.344435 597.112191 500.896321  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-28">
+    <g id="libero-plus-patch_60">
+     <path d="M 750.88288 488.56215  L 798.19938 488.56215  L 798.19938 473.24265  L 750.88288 473.24265  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="483.9929" transform="rotate(-0 753.12288 483.9929)">ECoT  0</text>
+   </g>
+   <g id="libero-plus-patch_61">
+    <path d="M 260.496 501.12  L 260.496 51.84  " style="fill: none; stroke: #cbd5e1; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square" />
+   </g>
+   <g id="libero-plus-patch_62">
+    <path d="M 260.496 501.12  L 704.304 501.12  " style="fill: none; stroke: #cbd5e1; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square" />
+   </g>
+   <g id="libero-plus-text_14">
+    <text style="font-weight: 500; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="260.496" y="29.376" transform="rotate(-0 260.496 29.376)">Success rate (%) ↑</text>
+   </g>
+   <g id="libero-plus-patch_63">
+    <path d="M 183.824363 80.188493  Q 261.130631 98.93956 338.436899 117.690626  " style="fill: none; stroke: #c83e58; stroke-linecap: round" />
+   </g>
+   <g id="libero-plus-model-2">
+    <g id="libero-plus-patch_64">
+     <path d="M 102.22134 79.71735  L 198.38384 79.71735  L 198.38384 64.39785  L 102.22134 64.39785  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #c83e58" x="196.14384" y="75.0606" transform="rotate(-0 196.14384 75.0606)">CogACT2  89.5</text>
+   </g>
+   <g id="libero-plus-marker-0">
+    <defs>
+     <path id="libero-plus-mc31147649f" d="M 0 3.354102  C 0.889518 3.354102 1.742724 3.000693 2.371708 2.371708  C 3.000693 1.742724 3.354102 0.889518 3.354102 0  C 3.354102 -0.889518 3.000693 -1.742724 2.371708 -2.371708  C 1.742724 -3.000693 0.889518 -3.354102 0 -3.354102  C -0.889518 -3.354102 -1.742724 -3.000693 -2.371708 -2.371708  C -3.000693 -1.742724 -3.354102 -0.889518 -3.354102 0  C -3.354102 0.889518 -3.000693 1.742724 -2.371708 2.371708  C -1.742724 3.000693 -0.889518 3.354102 0 3.354102  z " style="stroke: #ffffff; stroke-width: 0.8" />
+    </defs>
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="477.96192" y="120.301714" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-1">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="528.597565" y="122.013257" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-3">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="379.670189" y="142.551771" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-4">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="500.15232" y="144.263314" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-5">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="349.2576" y="155.388343" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-6">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="595.182139" y="156.244114" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-7">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="464.64768" y="156.672" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-8">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="368.978741" y="170.792229" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-9">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="500.15232" y="186.196114" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-10">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="442.45728" y="190.047086" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-11">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="526.7808" y="197.278354" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-12">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="300.43872" y="200.316343" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-13">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="526.7808" y="205.023086" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-14">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="573.482865" y="258.080914" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-15">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="280.069264" y="259.364571" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-16">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="620.842258" y="265.782857" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-17">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="632.407104" y="267.922286" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-18">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="406.95264" y="271.773257" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-19">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="265.22656" y="276.907886" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-20">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="276.373437" y="288.4608" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-21">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="595.127232" y="290.600229" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-22">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="526.7808" y="302.581029" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-23">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="328.132339" y="316.273371" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-24">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="427.290686" y="334.244571" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-25">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="571.745603" y="394.148571" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-26">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="595.182139" y="428.379429" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-27">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="427.279046" y="463.466057" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-28">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="595.127232" y="501.12" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-29">
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-mc31147649f" x="313.75296" y="501.12" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="libero-plus-marker-2">
+    <defs>
+     <path id="libero-plus-m79cb9646e2" d="M 0 -6.892024  L -1.547356 -2.129753  L -6.554705 -2.129753  L -2.503674 0.813493  L -4.05103 5.575765  L -0 2.632519  L 4.05103 5.575765  L 2.503674 0.813493  L 6.554705 -2.129753  L 1.547356 -2.129753  z " style="stroke: #ffffff; stroke-width: 0.8" />
+    </defs>
+    <g clip-path="url(#libero-plus-pc981994cd3)">
+     <use ns4:href="#libero-plus-m79cb9646e2" x="340.38144" y="118.162286" style="fill: #c83e58; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="libero-plus-pc981994cd3">
+   <rect x="260.496" y="51.84" width="443.808" height="449.28" />
+  </clipPath>
+ </defs>
+</svg><svg width="1340" height="800" viewBox="0 0 964.8 576" version="1.1" x="0" y="800">
+ <metadata>
+  <rdf:RDF>
+   <ns2:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+    <dc:date>2026-10-29T04:38:53.205379</dc:date>
+    <dc:description>Day2-07-Physical AI.pptx · slide 12 · chart3.xml; every source model labeled; no values changed</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <ns2:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </ns2:Agent>
+    </dc:creator>
+   </ns2:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="simpler-figure_1">
+  <g id="simpler-patch_1">
+   <path d="M 0 576  L 964.8 576  L 964.8 0  L 0 0  z " style="fill: #ffffff" />
+  </g>
+  <g id="simpler-axes_1">
+   <g id="simpler-patch_2">
+    <path d="M 260.496 501.12  L 704.304 501.12  L 704.304 51.84  L 260.496 51.84  z " style="fill: #ffffff" />
+   </g>
+   <g id="simpler-matplotlib.axis_1">
+    <g id="simpler-xtick_1">
+     <g id="simpler-line2d_1">
+      <path d="M 260.496 501.12  L 260.496 51.84  " clip-path="url(#simpler-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="simpler-line2d_2" />
+     <g id="simpler-text_1">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="260.496" y="518.478281" transform="rotate(-0 260.496 518.478281)">0</text>
+     </g>
+    </g>
+    <g id="simpler-xtick_2">
+     <g id="simpler-line2d_3">
+      <path d="M 345.030857 501.12  L 345.030857 51.84  " clip-path="url(#simpler-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="simpler-line2d_4" />
+     <g id="simpler-text_2">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="345.030857" y="518.478281" transform="rotate(-0 345.030857 518.478281)">2</text>
+     </g>
+    </g>
+    <g id="simpler-xtick_3">
+     <g id="simpler-line2d_5">
+      <path d="M 429.565714 501.12  L 429.565714 51.84  " clip-path="url(#simpler-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="simpler-line2d_6" />
+     <g id="simpler-text_3">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="429.565714" y="518.478281" transform="rotate(-0 429.565714 518.478281)">4</text>
+     </g>
+    </g>
+    <g id="simpler-xtick_4">
+     <g id="simpler-line2d_7">
+      <path d="M 514.100571 501.12  L 514.100571 51.84  " clip-path="url(#simpler-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="simpler-line2d_8" />
+     <g id="simpler-text_4">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="514.100571" y="518.478281" transform="rotate(-0 514.100571 518.478281)">6</text>
+     </g>
+    </g>
+    <g id="simpler-xtick_5">
+     <g id="simpler-line2d_9">
+      <path d="M 598.635429 501.12  L 598.635429 51.84  " clip-path="url(#simpler-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="simpler-line2d_10" />
+     <g id="simpler-text_5">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="598.635429" y="518.478281" transform="rotate(-0 598.635429 518.478281)">8</text>
+     </g>
+    </g>
+    <g id="simpler-xtick_6">
+     <g id="simpler-line2d_11">
+      <path d="M 683.170286 501.12  L 683.170286 51.84  " clip-path="url(#simpler-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="simpler-line2d_12" />
+     <g id="simpler-text_6">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="683.170286" y="518.478281" transform="rotate(-0 683.170286 518.478281)">10</text>
+     </g>
+    </g>
+    <g id="simpler-text_7">
+     <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #394d64" x="482.4" y="543.643906" transform="rotate(-0 482.4 543.643906)">Reported model size (B)</text>
+    </g>
+   </g>
+   <g id="simpler-matplotlib.axis_2">
+    <g id="simpler-ytick_1">
+     <g id="simpler-line2d_13">
+      <path d="M 260.496 501.12  L 704.304 501.12  " clip-path="url(#simpler-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="simpler-line2d_14" />
+     <g id="simpler-text_8">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="505.299141" transform="rotate(-0 251.496 505.299141)">0</text>
+     </g>
+    </g>
+    <g id="simpler-ytick_2">
+     <g id="simpler-line2d_15">
+      <path d="M 260.496 411.264  L 704.304 411.264  " clip-path="url(#simpler-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="simpler-line2d_16" />
+     <g id="simpler-text_9">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="415.443141" transform="rotate(-0 251.496 415.443141)">20</text>
+     </g>
+    </g>
+    <g id="simpler-ytick_3">
+     <g id="simpler-line2d_17">
+      <path d="M 260.496 321.408  L 704.304 321.408  " clip-path="url(#simpler-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="simpler-line2d_18" />
+     <g id="simpler-text_10">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="325.587141" transform="rotate(-0 251.496 325.587141)">40</text>
+     </g>
+    </g>
+    <g id="simpler-ytick_4">
+     <g id="simpler-line2d_19">
+      <path d="M 260.496 231.552  L 704.304 231.552  " clip-path="url(#simpler-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="simpler-line2d_20" />
+     <g id="simpler-text_11">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="235.731141" transform="rotate(-0 251.496 235.731141)">60</text>
+     </g>
+    </g>
+    <g id="simpler-ytick_5">
+     <g id="simpler-line2d_21">
+      <path d="M 260.496 141.696  L 704.304 141.696  " clip-path="url(#simpler-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="simpler-line2d_22" />
+     <g id="simpler-text_12">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="145.875141" transform="rotate(-0 251.496 145.875141)">80</text>
+     </g>
+    </g>
+    <g id="simpler-ytick_6">
+     <g id="simpler-line2d_23">
+      <path d="M 260.496 51.84  L 704.304 51.84  " clip-path="url(#simpler-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="simpler-line2d_24" />
+     <g id="simpler-text_13">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="56.019141" transform="rotate(-0 251.496 56.019141)">100</text>
+     </g>
+    </g>
+   </g>
+   <g id="simpler-patch_3">
+    <path d="M 200.386843 113.389162  Q 248.462833 113.926653 296.538824 114.464144  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="simpler-model-1">
+    <g id="simpler-patch_4">
+     <path d="M 122.41109 120.60183  L 198.38384 120.60183  L 198.38384 105.28233  L 122.41109 105.28233  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="116.03258" transform="rotate(-0 196.14384 116.03258)">X-VLA  86.06</text>
+   </g>
+   <g id="simpler-patch_5">
+    <path d="M 200.386154 151.453987  Q 328.768598 147.365033 457.151041 143.276079  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="simpler-model-2">
+    <g id="simpler-patch_6">
+     <path d="M 53.40334 161.48631  L 198.38384 161.48631  L 198.38384 146.16681  L 53.40334 146.16681  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="156.91706" transform="rotate(-0 196.14384 156.91706)">Xiaomi-Robotics-0  79.66</text>
+   </g>
+   <g id="simpler-patch_7">
+    <path d="M 200.373591 188.313309  Q 316.087532 176.297903 431.801473 164.282498  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="simpler-model-3">
+    <g id="simpler-patch_8">
+     <path d="M 79.13709 202.37079  L 198.38384 202.37079  L 198.38384 187.05129  L 79.13709 187.05129  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="197.80154" transform="rotate(-0 196.14384 197.80154)">InternVLA-M1  75.02</text>
+   </g>
+   <g id="simpler-patch_9">
+    <path d="M 189.200743 227.570538  Q 256.07253 215.114801 322.944318 202.659065  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="simpler-model-5">
+    <g id="simpler-patch_10">
+     <path d="M 93.84934 243.25527  L 198.38384 243.25527  L 198.38384 227.93577  L 93.84934 227.93577  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="238.68602" transform="rotate(-0 196.14384 238.68602)">CronusVLA  66.51</text>
+   </g>
+   <g id="simpler-patch_11">
+    <path d="M 195.881816 268.220316  Q 296.975642 236.427147 398.069468 204.633979  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="simpler-model-6">
+    <g id="simpler-patch_12">
+     <path d="M 140.85259 284.13975  L 198.38384 284.13975  L 198.38384 268.82025  L 140.85259 268.82025  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="279.5705" transform="rotate(-0 196.14384 279.5705)">π0  66.12</text>
+   </g>
+   <g id="simpler-patch_13">
+    <path d="M 163.071829 308.885411  Q 224.607954 281.229179 286.14408 253.572948  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="simpler-model-7">
+    <g id="simpler-patch_14">
+     <path d="M 90.02734 325.02423  L 198.38384 325.02423  L 198.38384 309.70473  L 90.02734 309.70473  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="320.45498" transform="rotate(-0 196.14384 320.45498)">InstructVLA  55.28</text>
+   </g>
+   <g id="simpler-patch_15">
+    <path d="M 183.291134 350.160367  Q 285.826421 327.700702 388.361708 305.241037  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="simpler-model-9">
+    <g id="simpler-patch_16">
+     <path d="M 94.34459 365.90871  L 198.38384 365.90871  L 198.38384 350.58921  L 94.34459 350.58921  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="361.33946" transform="rotate(-0 196.14384 361.33946)">SpatialVLA  43.69</text>
+   </g>
+   <g id="simpler-patch_17">
+    <path d="M 165.84425 390.619193  Q 248.194226 351.750548 330.544201 312.881902  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="simpler-model-10">
+    <g id="simpler-patch_18">
+     <path d="M 97.22684 406.79319  L 198.38384 406.79319  L 198.38384 391.47369  L 97.22684 391.47369  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="402.22394" transform="rotate(-0 196.14384 402.22394)">RoboVLMs  42.09</text>
+   </g>
+   <g id="simpler-patch_19">
+    <path d="M 195.458905 431.925012  Q 227.74074 424.759629 260.022576 417.594246  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="simpler-model-13">
+    <g id="simpler-patch_20">
+     <path d="M 119.61284 447.67767  L 198.38384 447.67767  L 198.38384 432.35817  L 119.61284 432.35817  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="443.10842" transform="rotate(-0 196.14384 443.10842)">RT-1-X  18.69</text>
+   </g>
+   <g id="simpler-patch_21">
+    <path d="M 196.158012 472.89032  Q 229.306993 466.95011 262.455974 461.009899  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="simpler-model-15">
+    <g id="simpler-patch_22">
+     <path d="M 104.51034 488.56215  L 198.38384 488.56215  L 198.38384 473.24265  L 104.51034 473.24265  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="483.9929" transform="rotate(-0 196.14384 483.9929)">Octo-Base  9.01</text>
+   </g>
+   <g id="simpler-patch_23">
+    <path d="M 790.559707 80.673574  Q 703.50721 128.032044 616.454712 175.390514  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="simpler-model-4">
+    <g id="simpler-patch_24">
+     <path d="M 750.88288 79.71735  L 861.91163 79.71735  L 861.91163 64.39785  L 750.88288 64.39785  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="75.1481" transform="rotate(-0 753.12288 75.1481)">MemoryVLA  72.29</text>
+   </g>
+   <g id="simpler-patch_25">
+    <path d="M 780.532478 183.055757  Q 709.494803 231.493387 638.457129 279.931018  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="simpler-model-8">
+    <g id="simpler-patch_26">
+     <path d="M 750.88288 181.92855  L 835.95563 181.92855  L 835.95563 166.60905  L 750.88288 166.60905  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="177.3593" transform="rotate(-0 753.12288 177.3593)">Magma  48.98</text>
+   </g>
+   <g id="simpler-patch_27">
+    <path d="M 766.077421 284.627926  Q 673.605899 307.884323 581.134378 331.14072  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="simpler-model-11">
+    <g id="simpler-patch_28">
+     <path d="M 750.88288 284.13975  L 846.06713 284.13975  L 846.06713 268.82025  L 750.88288 268.82025  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="279.5705" transform="rotate(-0 753.12288 279.5705)">TraceVLA  37.73</text>
+   </g>
+   <g id="simpler-patch_29">
+    <path d="M 748.89195 374.786136  Q 677.286718 369.359164 605.681486 363.932192  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="simpler-model-12">
+    <g id="simpler-patch_30">
+     <path d="M 750.88288 386.35095  L 849.95038 386.35095  L 849.95038 371.03145  L 750.88288 371.03145  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="381.7817" transform="rotate(-0 753.12288 381.7817)">MolmoAct  30.57</text>
+   </g>
+   <g id="simpler-patch_31">
+    <path d="M 748.907524 473.640161  Q 665.066349 461.382375 581.225174 449.12459  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="simpler-model-14">
+    <g id="simpler-patch_32">
+     <path d="M 750.88288 488.56215  L 846.27713 488.56215  L 846.27713 473.24265  L 750.88288 473.24265  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="483.9929" transform="rotate(-0 753.12288 483.9929)">OpenVLA  11.64</text>
+   </g>
+   <g id="simpler-patch_33">
+    <path d="M 260.496 501.12  L 260.496 51.84  " style="fill: none; stroke: #cbd5e1; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square" />
+   </g>
+   <g id="simpler-patch_34">
+    <path d="M 260.496 501.12  L 704.304 501.12  " style="fill: none; stroke: #cbd5e1; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square" />
+   </g>
+   <g id="simpler-text_14">
+    <text style="font-weight: 500; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="260.496" y="29.376" transform="rotate(-0 260.496 29.376)">Success rate (%) ↑</text>
+   </g>
+   <g id="simpler-patch_35">
+    <path d="M 186.736061 80.108709  Q 260.675852 94.869423 334.615643 109.630137  " style="fill: none; stroke: #c83e58; stroke-linecap: round" />
+   </g>
+   <g id="simpler-model-0">
+    <g id="simpler-patch_36">
+     <path d="M 94.42859 79.71735  L 198.38384 79.71735  L 198.38384 64.39785  L 94.42859 64.39785  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #c83e58" x="196.14384" y="75.0606" transform="rotate(-0 196.14384 75.0606)">CogACT2  87.05</text>
+   </g>
+   <g id="simpler-marker-1">
+    <defs>
+     <path id="simpler-mc31147649f" d="M 0 3.354102  C 0.889518 3.354102 1.742724 3.000693 2.371708 2.371708  C 3.000693 1.742724 3.354102 0.889518 3.354102 0  C 3.354102 -0.889518 3.000693 -1.742724 2.371708 -2.371708  C 1.742724 -3.000693 0.889518 -3.354102 0 -3.354102  C -0.889518 -3.354102 -1.742724 -3.000693 -2.371708 -2.371708  C -3.000693 -1.742724 -3.354102 -0.889518 -3.354102 0  C -3.354102 0.889518 -3.000693 1.742724 -2.371708 2.371708  C -1.742724 3.000693 -0.889518 3.354102 0 3.354102  z " style="stroke: #ffffff; stroke-width: 0.8" />
+    </defs>
+    <g clip-path="url(#simpler-pc981994cd3)">
+     <use ns4:href="#simpler-mc31147649f" x="298.536686" y="114.48648" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="simpler-marker-2">
+    <g clip-path="url(#simpler-pc981994cd3)">
+     <use ns4:href="#simpler-mc31147649f" x="459.152914" y="143.21232" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="simpler-marker-3">
+    <g clip-path="url(#simpler-pc981994cd3)">
+     <use ns4:href="#simpler-mc31147649f" x="433.792457" y="164.07576" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="simpler-marker-4">
+    <g clip-path="url(#simpler-pc981994cd3)">
+     <use ns4:href="#simpler-mc31147649f" x="614.697051" y="176.34672" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="simpler-marker-5">
+    <g clip-path="url(#simpler-pc981994cd3)">
+     <use ns4:href="#simpler-mc31147649f" x="324.911561" y="202.29264" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="simpler-marker-6">
+    <g clip-path="url(#simpler-pc981994cd3)">
+     <use ns4:href="#simpler-mc31147649f" x="399.978514" y="204.0336" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="simpler-marker-7">
+    <g clip-path="url(#simpler-pc981994cd3)">
+     <use ns4:href="#simpler-mc31147649f" x="287.969829" y="252.7524" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="simpler-marker-8">
+    <g clip-path="url(#simpler-pc981994cd3)">
+     <use ns4:href="#simpler-mc31147649f" x="636.805727" y="281.05704" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="simpler-marker-9">
+    <g clip-path="url(#simpler-pc981994cd3)">
+     <use ns4:href="#simpler-mc31147649f" x="390.317107" y="304.81272" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="simpler-marker-10">
+    <g clip-path="url(#simpler-pc981994cd3)">
+     <use ns4:href="#simpler-mc31147649f" x="332.350629" y="312.02928" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="simpler-marker-11">
+    <g clip-path="url(#simpler-pc981994cd3)">
+     <use ns4:href="#simpler-mc31147649f" x="579.192411" y="331.62912" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="simpler-marker-12">
+    <g clip-path="url(#simpler-pc981994cd3)">
+     <use ns4:href="#simpler-mc31147649f" x="603.682912" y="363.78072" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="simpler-marker-13">
+    <g clip-path="url(#simpler-pc981994cd3)">
+     <use ns4:href="#simpler-mc31147649f" x="261.97536" y="417.1608" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="simpler-marker-14">
+    <g clip-path="url(#simpler-pc981994cd3)">
+     <use ns4:href="#simpler-mc31147649f" x="579.244704" y="448.83504" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="simpler-marker-15">
+    <g clip-path="url(#simpler-pc981994cd3)">
+     <use ns4:href="#simpler-mc31147649f" x="264.426871" y="460.65672" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="simpler-marker-0">
+    <defs>
+     <path id="simpler-m79cb9646e2" d="M 0 -6.892024  L -1.547356 -2.129753  L -6.554705 -2.129753  L -2.503674 0.813493  L -4.05103 5.575765  L -0 2.632519  L 4.05103 5.575765  L 2.503674 0.813493  L 6.554705 -2.129753  L 1.547356 -2.129753  z " style="stroke: #ffffff; stroke-width: 0.8" />
+    </defs>
+    <g clip-path="url(#simpler-pc981994cd3)">
+     <use ns4:href="#simpler-m79cb9646e2" x="336.577371" y="110.02176" style="fill: #c83e58; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="simpler-pc981994cd3">
+   <rect x="260.496" y="51.84" width="443.808" height="449.28" />
+  </clipPath>
+ </defs>
+</svg><svg width="1340" height="800" viewBox="0 0 964.8 576" version="1.1" x="1340" y="800">
+ <metadata>
+  <rdf:RDF>
+   <ns2:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+    <dc:date>2026-10-29T04:38:53.648848</dc:date>
+    <dc:description>Day2-07-Physical AI.pptx · slide 12 · chart2.xml; every source model labeled; no values changed</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <ns2:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </ns2:Agent>
+    </dc:creator>
+   </ns2:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="robotwin-figure_1">
+  <g id="robotwin-patch_1">
+   <path d="M 0 576  L 964.8 576  L 964.8 0  L 0 0  z " style="fill: #ffffff" />
+  </g>
+  <g id="robotwin-axes_1">
+   <g id="robotwin-patch_2">
+    <path d="M 260.496 501.12  L 704.304 501.12  L 704.304 51.84  L 260.496 51.84  z " style="fill: #ffffff" />
+   </g>
+   <g id="robotwin-matplotlib.axis_1">
+    <g id="robotwin-xtick_1">
+     <g id="robotwin-line2d_1">
+      <path d="M 260.496 501.12  L 260.496 51.84  " clip-path="url(#robotwin-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robotwin-line2d_2" />
+     <g id="robotwin-text_1">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="260.496" y="518.478281" transform="rotate(-0 260.496 518.478281)">0</text>
+     </g>
+    </g>
+    <g id="robotwin-xtick_2">
+     <g id="robotwin-line2d_3">
+      <path d="M 328.774154 501.12  L 328.774154 51.84  " clip-path="url(#robotwin-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robotwin-line2d_4" />
+     <g id="robotwin-text_2">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="328.774154" y="518.478281" transform="rotate(-0 328.774154 518.478281)">2</text>
+     </g>
+    </g>
+    <g id="robotwin-xtick_3">
+     <g id="robotwin-line2d_5">
+      <path d="M 397.052308 501.12  L 397.052308 51.84  " clip-path="url(#robotwin-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robotwin-line2d_6" />
+     <g id="robotwin-text_3">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="397.052308" y="518.478281" transform="rotate(-0 397.052308 518.478281)">4</text>
+     </g>
+    </g>
+    <g id="robotwin-xtick_4">
+     <g id="robotwin-line2d_7">
+      <path d="M 465.330462 501.12  L 465.330462 51.84  " clip-path="url(#robotwin-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robotwin-line2d_8" />
+     <g id="robotwin-text_4">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="465.330462" y="518.478281" transform="rotate(-0 465.330462 518.478281)">6</text>
+     </g>
+    </g>
+    <g id="robotwin-xtick_5">
+     <g id="robotwin-line2d_9">
+      <path d="M 533.608615 501.12  L 533.608615 51.84  " clip-path="url(#robotwin-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robotwin-line2d_10" />
+     <g id="robotwin-text_5">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="533.608615" y="518.478281" transform="rotate(-0 533.608615 518.478281)">8</text>
+     </g>
+    </g>
+    <g id="robotwin-xtick_6">
+     <g id="robotwin-line2d_11">
+      <path d="M 601.886769 501.12  L 601.886769 51.84  " clip-path="url(#robotwin-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robotwin-line2d_12" />
+     <g id="robotwin-text_6">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="601.886769" y="518.478281" transform="rotate(-0 601.886769 518.478281)">10</text>
+     </g>
+    </g>
+    <g id="robotwin-xtick_7">
+     <g id="robotwin-line2d_13">
+      <path d="M 670.164923 501.12  L 670.164923 51.84  " clip-path="url(#robotwin-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robotwin-line2d_14" />
+     <g id="robotwin-text_7">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="670.164923" y="518.478281" transform="rotate(-0 670.164923 518.478281)">12</text>
+     </g>
+    </g>
+    <g id="robotwin-text_8">
+     <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #394d64" x="482.4" y="543.643906" transform="rotate(-0 482.4 543.643906)">Reported model size (B)</text>
+    </g>
+   </g>
+   <g id="robotwin-matplotlib.axis_2">
+    <g id="robotwin-ytick_1">
+     <g id="robotwin-line2d_15">
+      <path d="M 260.496 501.12  L 704.304 501.12  " clip-path="url(#robotwin-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robotwin-line2d_16" />
+     <g id="robotwin-text_9">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="505.299141" transform="rotate(-0 251.496 505.299141)">20</text>
+     </g>
+    </g>
+    <g id="robotwin-ytick_2">
+     <g id="robotwin-line2d_17">
+      <path d="M 260.496 436.937143  L 704.304 436.937143  " clip-path="url(#robotwin-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robotwin-line2d_18" />
+     <g id="robotwin-text_10">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="441.116283" transform="rotate(-0 251.496 441.116283)">30</text>
+     </g>
+    </g>
+    <g id="robotwin-ytick_3">
+     <g id="robotwin-line2d_19">
+      <path d="M 260.496 372.754286  L 704.304 372.754286  " clip-path="url(#robotwin-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robotwin-line2d_20" />
+     <g id="robotwin-text_11">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="376.933426" transform="rotate(-0 251.496 376.933426)">40</text>
+     </g>
+    </g>
+    <g id="robotwin-ytick_4">
+     <g id="robotwin-line2d_21">
+      <path d="M 260.496 308.571429  L 704.304 308.571429  " clip-path="url(#robotwin-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robotwin-line2d_22" />
+     <g id="robotwin-text_12">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="312.750569" transform="rotate(-0 251.496 312.750569)">50</text>
+     </g>
+    </g>
+    <g id="robotwin-ytick_5">
+     <g id="robotwin-line2d_23">
+      <path d="M 260.496 244.388571  L 704.304 244.388571  " clip-path="url(#robotwin-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robotwin-line2d_24" />
+     <g id="robotwin-text_13">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="248.567712" transform="rotate(-0 251.496 248.567712)">60</text>
+     </g>
+    </g>
+    <g id="robotwin-ytick_6">
+     <g id="robotwin-line2d_25">
+      <path d="M 260.496 180.205714  L 704.304 180.205714  " clip-path="url(#robotwin-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robotwin-line2d_26" />
+     <g id="robotwin-text_14">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="184.384855" transform="rotate(-0 251.496 184.384855)">70</text>
+     </g>
+    </g>
+    <g id="robotwin-ytick_7">
+     <g id="robotwin-line2d_27">
+      <path d="M 260.496 116.022857  L 704.304 116.022857  " clip-path="url(#robotwin-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robotwin-line2d_28" />
+     <g id="robotwin-text_15">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="120.201998" transform="rotate(-0 251.496 120.201998)">80</text>
+     </g>
+    </g>
+    <g id="robotwin-ytick_8">
+     <g id="robotwin-line2d_29">
+      <path d="M 260.496 51.84  L 704.304 51.84  " clip-path="url(#robotwin-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robotwin-line2d_30" />
+     <g id="robotwin-text_16">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="56.019141" transform="rotate(-0 251.496 56.019141)">90</text>
+     </g>
+    </g>
+   </g>
+   <g id="robotwin-patch_3">
+    <path d="M 187.377742 80.111662  Q 289.527691 100.630196 391.67764 121.148731  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-model-4">
+    <g id="robotwin-patch_4">
+     <path d="M 96.17859 79.71735  L 198.38384 79.71735  L 198.38384 64.39785  L 96.17859 64.39785  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="75.1481" transform="rotate(-0 196.14384 75.1481)">PatchWAM  79.14</text>
+   </g>
+   <g id="robotwin-patch_5">
+    <path d="M 200.382752 109.054386  Q 336.980192 116.177134 473.577632 123.299882  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-model-2">
+    <g id="robotwin-patch_6">
+     <path d="M 90.13934 113.78775  L 198.38384 113.78775  L 198.38384 98.46825  L 90.13934 98.46825  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="109.2185" transform="rotate(-0 196.14384 109.2185)">ME-Dex-1.0  78.85</text>
+   </g>
+   <g id="robotwin-patch_7">
+    <path d="M 200.382843 138.898385  Q 313.079132 136.944944 425.775422 134.991503  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-model-0">
+    <g id="robotwin-patch_8">
+     <path d="M 52.38309 147.85815  L 198.38384 147.85815  L 198.38384 132.53865  L 52.38309 132.53865  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="143.2889" transform="rotate(-0 196.14384 143.2889)">Qwen-RobotManip  77.05</text>
+   </g>
+   <g id="robotwin-patch_9">
+    <path d="M 200.370884 204.360513  Q 331.854083 195.399719 463.337281 186.438924  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-model-6">
+    <g id="robotwin-patch_10">
+     <path d="M 85.59809 215.99895  L 198.38384 215.99895  L 198.38384 200.67945  L 85.59809 200.67945  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="211.4297" transform="rotate(-0 196.14384 211.4297)">OpenWAM-α  69.05</text>
+   </g>
+   <g id="robotwin-patch_11">
+    <path d="M 200.380875 244.547274  Q 287.476122 249.703876 374.571369 254.860478  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-model-7">
+    <g id="robotwin-patch_12">
+     <path d="M 130.16709 250.06935  L 198.38384 250.06935  L 198.38384 234.74985  L 130.16709 234.74985  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="245.5001" transform="rotate(-0 196.14384 245.5001)">π0.5  58.35</text>
+   </g>
+   <g id="robotwin-patch_13">
+    <path d="M 200.378826 275.93055  Q 321.611338 274.6116 442.84385 273.292651  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-model-8">
+    <g id="robotwin-patch_14">
+     <path d="M 101.36734 284.13975  L 198.38384 284.13975  L 198.38384 268.82025  L 101.36734 268.82025  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="279.5705" transform="rotate(-0 196.14384 279.5705)">LingBot-VA  55.5</text>
+   </g>
+   <g id="robotwin-patch_15">
+    <path d="M 192.124377 318.709266  Q 240.703519 331.201838 289.282661 343.694409  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-model-9">
+    <g id="robotwin-patch_16">
+     <path d="M 122.41109 318.21015  L 198.38384 318.21015  L 198.38384 302.89065  L 122.41109 302.89065  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="313.6409" transform="rotate(-0 196.14384 313.6409)">X-VLA  44.45</text>
+   </g>
+   <g id="robotwin-patch_17">
+    <path d="M 200.378543 350.816761  Q 309.666188 359.937215 418.953832 369.057669  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-model-11">
+    <g id="robotwin-patch_18">
+     <path d="M 53.88459 352.28055  L 198.38384 352.28055  L 198.38384 336.96105  L 53.88459 336.96105  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="347.7113" transform="rotate(-0 196.14384 347.7113)">Xiaomi Robotics-0  40.55</text>
+   </g>
+   <g id="robotwin-patch_19">
+    <path d="M 200.383281 377.91516  Q 331.856285 375.831949 463.329289 373.748737  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-model-14">
+    <g id="robotwin-patch_20">
+     <path d="M 104.42984 386.35095  L 198.38384 386.35095  L 198.38384 371.03145  L 104.42984 371.03145  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="381.7817" transform="rotate(-0 196.14384 381.7817)">FastWAM  39.85</text>
+   </g>
+   <g id="robotwin-patch_21">
+    <path d="M 200.380553 416.213915  Q 256.749853 419.615545 313.119152 423.017176  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-model-10">
+    <g id="robotwin-patch_22">
+     <path d="M 87.95884 420.42135  L 198.38384 420.42135  L 198.38384 405.10185  L 87.95884 405.10185  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="415.8521" transform="rotate(-0 196.14384 415.8521)">GR00T-N1.7  32.15</text>
+   </g>
+   <g id="robotwin-patch_23">
+    <path d="M 200.378603 443.998007  Q 285.771554 436.130649 371.164504 428.263291  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-model-12">
+    <g id="robotwin-patch_24">
+     <path d="M 140.85259 454.49175  L 198.38384 454.49175  L 198.38384 439.17225  L 140.85259 439.17225  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="449.9225" transform="rotate(-0 196.14384 449.9225)">π0  31.38</text>
+   </g>
+   <g id="robotwin-patch_25">
+    <path d="M 200.380915 479.302515  Q 249.923978 477.066715 299.467041 474.830915  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-model-13">
+    <g id="robotwin-patch_26">
+     <path d="M 131.47434 488.56215  L 198.38384 488.56215  L 198.38384 473.24265  L 131.47434 473.24265  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="483.9929" transform="rotate(-0 196.14384 483.9929)">RDT  24.11</text>
+   </g>
+   <g id="robotwin-patch_27">
+    <path d="M 773.236745 80.411905  Q 654.360556 124.40987 535.484367 168.407835  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-model-1">
+    <g id="robotwin-patch_28">
+     <path d="M 750.88288 79.71735  L 840.73488 79.71735  L 840.73488 64.39785  L 750.88288 64.39785  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="75.1481" transform="rotate(-0 753.12288 75.1481)">UniWAM  71.73</text>
+   </g>
+   <g id="robotwin-patch_29">
+    <path d="M 805.960821 471.496925  Q 730.014438 335.228167 654.068054 198.959409  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-model-3">
+    <g id="robotwin-patch_30">
+     <path d="M 750.88288 488.56215  L 871.52263 488.56215  L 871.52263 473.24265  L 750.88288 473.24265  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="483.9929" transform="rotate(-0 753.12288 483.9929)">GigaBrain-0.7  67.35</text>
+   </g>
+   <g id="robotwin-patch_31">
+    <path d="M 260.496 501.12  L 260.496 51.84  " style="fill: none; stroke: #cbd5e1; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square" />
+   </g>
+   <g id="robotwin-patch_32">
+    <path d="M 260.496 501.12  L 704.304 501.12  " style="fill: none; stroke: #cbd5e1; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square" />
+   </g>
+   <g id="robotwin-text_17">
+    <text style="font-weight: 500; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="260.496" y="29.376" transform="rotate(-0 260.496 29.376)">Success rate (%) ↑</text>
+   </g>
+   <g id="robotwin-patch_33">
+    <path d="M 200.388473 175.813913  Q 260.167655 177.658058 319.946836 179.502203  " style="fill: none; stroke: #c83e58; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-model-5">
+    <g id="robotwin-patch_34">
+     <path d="M 102.22134 181.92855  L 198.38384 181.92855  L 198.38384 166.60905  L 102.22134 166.60905  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #c83e58" x="196.14384" y="177.2718" transform="rotate(-0 196.14384 177.2718)">CogACT2  70.1</text>
+   </g>
+   <g id="robotwin-marker-0">
+    <defs>
+     <path id="robotwin-mc31147649f" d="M 0 3.354102  C 0.889518 3.354102 1.742724 3.000693 2.371708 2.371708  C 3.000693 1.742724 3.354102 0.889518 3.354102 0  C 3.354102 -0.889518 3.000693 -1.742724 2.371708 -2.371708  C 1.742724 -3.000693 0.889518 -3.354102 0 -3.354102  C -0.889518 -3.354102 -1.742724 -3.000693 -2.371708 -2.371708  C -3.000693 -1.742724 -3.354102 -0.889518 -3.354102 0  C -3.354102 0.889518 -3.000693 1.742724 -2.371708 2.371708  C -1.742724 3.000693 -0.889518 3.354102 0 3.354102  z " style="stroke: #ffffff; stroke-width: 0.8" />
+    </defs>
+    <g clip-path="url(#robotwin-pc981994cd3)">
+     <use ns4:href="#robotwin-mc31147649f" x="427.777477" y="134.9568" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robotwin-marker-1">
+    <g clip-path="url(#robotwin-pc981994cd3)">
+     <use ns4:href="#robotwin-mc31147649f" x="533.608615" y="169.10208" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robotwin-marker-2">
+    <g clip-path="url(#robotwin-pc981994cd3)">
+     <use ns4:href="#robotwin-mc31147649f" x="475.572185" y="123.403886" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robotwin-marker-3">
+    <g clip-path="url(#robotwin-pc981994cd3)">
+     <use ns4:href="#robotwin-mc31147649f" x="653.095385" y="197.214171" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robotwin-marker-4">
+    <g clip-path="url(#robotwin-pc981994cd3)">
+     <use ns4:href="#robotwin-mc31147649f" x="393.6384" y="121.542583" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robotwin-marker-6">
+    <g clip-path="url(#robotwin-pc981994cd3)">
+     <use ns4:href="#robotwin-mc31147649f" x="465.330462" y="186.303086" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robotwin-marker-7">
+    <g clip-path="url(#robotwin-pc981994cd3)">
+     <use ns4:href="#robotwin-mc31147649f" x="376.568862" y="254.978743" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robotwin-marker-8">
+    <g clip-path="url(#robotwin-pc981994cd3)">
+     <use ns4:href="#robotwin-mc31147649f" x="444.847015" y="273.270857" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robotwin-marker-9">
+    <g clip-path="url(#robotwin-pc981994cd3)">
+     <use ns4:href="#robotwin-mc31147649f" x="291.221169" y="344.192914" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robotwin-marker-10">
+    <g clip-path="url(#robotwin-pc981994cd3)">
+     <use ns4:href="#robotwin-mc31147649f" x="315.118523" y="423.137829" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robotwin-marker-11">
+    <g clip-path="url(#robotwin-pc981994cd3)">
+     <use ns4:href="#robotwin-mc31147649f" x="420.949662" y="369.224229" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robotwin-marker-12">
+    <g clip-path="url(#robotwin-pc981994cd3)">
+     <use ns4:href="#robotwin-mc31147649f" x="373.154954" y="428.079909" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robotwin-marker-13">
+    <g clip-path="url(#robotwin-pc981994cd3)">
+     <use ns4:href="#robotwin-mc31147649f" x="301.462892" y="474.740846" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robotwin-marker-14">
+    <g clip-path="url(#robotwin-pc981994cd3)">
+     <use ns4:href="#robotwin-mc31147649f" x="465.330462" y="373.717029" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robotwin-marker-5">
+    <defs>
+     <path id="robotwin-m79cb9646e2" d="M 0 -6.892024  L -1.547356 -2.129753  L -6.554705 -2.129753  L -2.503674 0.813493  L -4.05103 5.575765  L -0 2.632519  L 4.05103 5.575765  L 2.503674 0.813493  L 6.554705 -2.129753  L 1.547356 -2.129753  z " style="stroke: #ffffff; stroke-width: 0.8" />
+    </defs>
+    <g clip-path="url(#robotwin-pc981994cd3)">
+     <use ns4:href="#robotwin-m79cb9646e2" x="321.946338" y="179.563886" style="fill: #c83e58; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="robotwin-pc981994cd3">
+   <rect x="260.496" y="51.84" width="443.808" height="449.28" />
+  </clipPath>
+ </defs>
+</svg><svg width="1340" height="800" viewBox="0 0 964.8 576" version="1.1" x="0" y="1600">
+ <metadata>
+  <rdf:RDF>
+   <ns2:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+    <dc:date>2026-10-29T04:38:54.119087</dc:date>
+    <dc:description>Day2-07-Physical AI.pptx · slide 12 · chart1.xml; every source model labeled; no values changed</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <ns2:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </ns2:Agent>
+    </dc:creator>
+   </ns2:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="robodojo-figure_1">
+  <g id="robodojo-patch_1">
+   <path d="M 0 576  L 964.8 576  L 964.8 0  L 0 0  z " style="fill: #ffffff" />
+  </g>
+  <g id="robodojo-axes_1">
+   <g id="robodojo-patch_2">
+    <path d="M 260.496 501.12  L 704.304 501.12  L 704.304 51.84  L 260.496 51.84  z " style="fill: #ffffff" />
+   </g>
+   <g id="robodojo-matplotlib.axis_1">
+    <g id="robodojo-xtick_1">
+     <g id="robodojo-line2d_1">
+      <path d="M 260.496 501.12  L 260.496 51.84  " clip-path="url(#robodojo-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robodojo-line2d_2" />
+     <g id="robodojo-text_1">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="260.496" y="518.478281" transform="rotate(-0 260.496 518.478281)">0</text>
+     </g>
+    </g>
+    <g id="robodojo-xtick_2">
+     <g id="robodojo-line2d_3">
+      <path d="M 309.808 501.12  L 309.808 51.84  " clip-path="url(#robodojo-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robodojo-line2d_4" />
+     <g id="robodojo-text_2">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="309.808" y="518.478281" transform="rotate(-0 309.808 518.478281)">1</text>
+     </g>
+    </g>
+    <g id="robodojo-xtick_3">
+     <g id="robodojo-line2d_5">
+      <path d="M 359.12 501.12  L 359.12 51.84  " clip-path="url(#robodojo-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robodojo-line2d_6" />
+     <g id="robodojo-text_3">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="359.12" y="518.478281" transform="rotate(-0 359.12 518.478281)">2</text>
+     </g>
+    </g>
+    <g id="robodojo-xtick_4">
+     <g id="robodojo-line2d_7">
+      <path d="M 408.432 501.12  L 408.432 51.84  " clip-path="url(#robodojo-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robodojo-line2d_8" />
+     <g id="robodojo-text_4">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="408.432" y="518.478281" transform="rotate(-0 408.432 518.478281)">3</text>
+     </g>
+    </g>
+    <g id="robodojo-xtick_5">
+     <g id="robodojo-line2d_9">
+      <path d="M 457.744 501.12  L 457.744 51.84  " clip-path="url(#robodojo-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robodojo-line2d_10" />
+     <g id="robodojo-text_5">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="457.744" y="518.478281" transform="rotate(-0 457.744 518.478281)">4</text>
+     </g>
+    </g>
+    <g id="robodojo-xtick_6">
+     <g id="robodojo-line2d_11">
+      <path d="M 507.056 501.12  L 507.056 51.84  " clip-path="url(#robodojo-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robodojo-line2d_12" />
+     <g id="robodojo-text_6">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="507.056" y="518.478281" transform="rotate(-0 507.056 518.478281)">5</text>
+     </g>
+    </g>
+    <g id="robodojo-xtick_7">
+     <g id="robodojo-line2d_13">
+      <path d="M 556.368 501.12  L 556.368 51.84  " clip-path="url(#robodojo-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robodojo-line2d_14" />
+     <g id="robodojo-text_7">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="556.368" y="518.478281" transform="rotate(-0 556.368 518.478281)">6</text>
+     </g>
+    </g>
+    <g id="robodojo-xtick_8">
+     <g id="robodojo-line2d_15">
+      <path d="M 605.68 501.12  L 605.68 51.84  " clip-path="url(#robodojo-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robodojo-line2d_16" />
+     <g id="robodojo-text_8">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="605.68" y="518.478281" transform="rotate(-0 605.68 518.478281)">7</text>
+     </g>
+    </g>
+    <g id="robodojo-xtick_9">
+     <g id="robodojo-line2d_17">
+      <path d="M 654.992 501.12  L 654.992 51.84  " clip-path="url(#robodojo-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robodojo-line2d_18" />
+     <g id="robodojo-text_9">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="654.992" y="518.478281" transform="rotate(-0 654.992 518.478281)">8</text>
+     </g>
+    </g>
+    <g id="robodojo-xtick_10">
+     <g id="robodojo-line2d_19">
+      <path d="M 704.304 501.12  L 704.304 51.84  " clip-path="url(#robodojo-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robodojo-line2d_20" />
+     <g id="robodojo-text_10">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="704.304" y="518.478281" transform="rotate(-0 704.304 518.478281)">9</text>
+     </g>
+    </g>
+    <g id="robodojo-text_11">
+     <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #394d64" x="482.4" y="543.643906" transform="rotate(-0 482.4 543.643906)">Reported model size (B)</text>
+    </g>
+   </g>
+   <g id="robodojo-matplotlib.axis_2">
+    <g id="robodojo-ytick_1">
+     <g id="robodojo-line2d_21">
+      <path d="M 260.496 501.12  L 704.304 501.12  " clip-path="url(#robodojo-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robodojo-line2d_22" />
+     <g id="robodojo-text_12">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="505.299141" transform="rotate(-0 251.496 505.299141)">0</text>
+     </g>
+    </g>
+    <g id="robodojo-ytick_2">
+     <g id="robodojo-line2d_23">
+      <path d="M 260.496 436.937143  L 704.304 436.937143  " clip-path="url(#robodojo-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robodojo-line2d_24" />
+     <g id="robodojo-text_13">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="441.116283" transform="rotate(-0 251.496 441.116283)">5</text>
+     </g>
+    </g>
+    <g id="robodojo-ytick_3">
+     <g id="robodojo-line2d_25">
+      <path d="M 260.496 372.754286  L 704.304 372.754286  " clip-path="url(#robodojo-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robodojo-line2d_26" />
+     <g id="robodojo-text_14">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="376.933426" transform="rotate(-0 251.496 376.933426)">10</text>
+     </g>
+    </g>
+    <g id="robodojo-ytick_4">
+     <g id="robodojo-line2d_27">
+      <path d="M 260.496 308.571429  L 704.304 308.571429  " clip-path="url(#robodojo-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robodojo-line2d_28" />
+     <g id="robodojo-text_15">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="312.750569" transform="rotate(-0 251.496 312.750569)">15</text>
+     </g>
+    </g>
+    <g id="robodojo-ytick_5">
+     <g id="robodojo-line2d_29">
+      <path d="M 260.496 244.388571  L 704.304 244.388571  " clip-path="url(#robodojo-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robodojo-line2d_30" />
+     <g id="robodojo-text_16">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="248.567712" transform="rotate(-0 251.496 248.567712)">20</text>
+     </g>
+    </g>
+    <g id="robodojo-ytick_6">
+     <g id="robodojo-line2d_31">
+      <path d="M 260.496 180.205714  L 704.304 180.205714  " clip-path="url(#robodojo-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robodojo-line2d_32" />
+     <g id="robodojo-text_17">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="184.384855" transform="rotate(-0 251.496 184.384855)">25</text>
+     </g>
+    </g>
+    <g id="robodojo-ytick_7">
+     <g id="robodojo-line2d_33">
+      <path d="M 260.496 116.022857  L 704.304 116.022857  " clip-path="url(#robodojo-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robodojo-line2d_34" />
+     <g id="robodojo-text_18">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="120.201998" transform="rotate(-0 251.496 120.201998)">30</text>
+     </g>
+    </g>
+    <g id="robodojo-ytick_8">
+     <g id="robodojo-line2d_35">
+      <path d="M 260.496 51.84  L 704.304 51.84  " clip-path="url(#robodojo-pc981994cd3)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robodojo-line2d_36" />
+     <g id="robodojo-text_19">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="251.496" y="56.019141" transform="rotate(-0 251.496 56.019141)">35</text>
+     </g>
+    </g>
+   </g>
+   <g id="robodojo-patch_3">
+    <path d="M 139.752495 117.818435  Q 255.948726 179.160449 372.144958 240.502463  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robodojo-model-3">
+    <g id="robodojo-patch_4">
+     <path d="M 48.56634 116.885059  L 198.38384 116.885059  L 198.38384 101.565559  L 48.56634 101.565559  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="112.315809" transform="rotate(-0 196.14384 112.315809)">GalaxeaVLA (G0.5)  20.23</text>
+   </g>
+   <g id="robodojo-patch_5">
+    <path d="M 132.307284 154.960792  Q 306.462865 243.699518 480.618446 332.438244  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robodojo-model-5">
+    <g id="robodojo-patch_6">
+     <path d="M 32.60109 154.052768  L 198.38384 154.052768  L 198.38384 138.733268  L 32.60109 138.733268  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="149.483518" transform="rotate(-0 196.14384 149.483518)">Hy-Embodied-0.5-VLA  13.07</text>
+   </g>
+   <g id="robodojo-patch_7">
+    <path d="M 177.798051 192.308696  Q 302.138898 272.746703 426.479745 353.18471  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robodojo-model-6">
+    <g id="robodojo-patch_8">
+     <path d="M 130.16709 191.220477  L 198.38384 191.220477  L 198.38384 175.900977  L 130.16709 175.900977  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="186.651227" transform="rotate(-0 196.14384 186.651227)">π0.5  11.44</text>
+   </g>
+   <g id="robodojo-patch_9">
+    <path d="M 169.145724 229.832595  Q 236.318482 299.738099 303.49124 369.643603  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robodojo-model-7">
+    <g id="robodojo-patch_10">
+     <path d="M 122.41109 228.388186  L 198.38384 228.388186  L 198.38384 213.068686  L 122.41109 213.068686  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="223.818936" transform="rotate(-0 196.14384 223.818936)">X-VLA  10.13</text>
+   </g>
+   <g id="robodojo-patch_11">
+    <path d="M 165.010602 266.323269  Q 320.315952 330.836337 475.621303 395.349405  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robodojo-model-8">
+    <g id="robodojo-patch_12">
+     <path d="M 91.06334 265.555895  L 198.38384 265.555895  L 198.38384 250.236395  L 91.06334 250.236395  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="260.986645" transform="rotate(-0 196.14384 260.986645)">StarVLA-OFT  8.18</text>
+   </g>
+   <g id="robodojo-patch_13">
+    <path d="M 169.646156 303.508532  Q 317.705609 366.621245 465.765062 429.733958  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robodojo-model-10">
+    <g id="robodojo-patch_14">
+     <path d="M 101.28684 302.723605  L 198.38384 302.723605  L 198.38384 287.404105  L 101.28684 287.404105  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="298.154355" transform="rotate(-0 196.14384 298.154355)">LingBot-VLA  5.5</text>
+   </g>
+   <g id="robodojo-patch_15">
+    <path d="M 157.949323 341.01694  Q 247.845821 402.213758 337.742319 463.410577  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robodojo-model-14">
+    <g id="robodojo-patch_16">
+     <path d="M 91.70384 339.891314  L 198.38384 339.891314  L 198.38384 324.571814  L 91.70384 324.571814  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="335.322064" transform="rotate(-0 196.14384 335.322064)">GROOT-N1.7  2.85</text>
+   </g>
+   <g id="robodojo-patch_17">
+    <path d="M 166.402267 377.740604  Q 291.408581 423.171421 416.414895 468.602238  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robodojo-model-15">
+    <g id="robodojo-patch_18">
+     <path d="M 88.51709 377.059023  L 198.38384 377.059023  L 198.38384 361.739523  L 88.51709 361.739523  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="372.489773" transform="rotate(-0 196.14384 372.489773)">InternVLA-A1  2.48</text>
+   </g>
+   <g id="robodojo-patch_19">
+    <path d="M 135.646211 415.0958  Q 199.635669 445.991576 263.625126 476.887352  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robodojo-model-16">
+    <g id="robodojo-patch_20">
+     <path d="M 37.57984 414.226732  L 198.38384 414.226732  L 198.38384 398.907232  L 37.57984 398.907232  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="409.657482" transform="rotate(-0 196.14384 409.657482)">SmolVLA (Single Task)  1.82</text>
+   </g>
+   <g id="robodojo-patch_21">
+    <path d="M 193.476557 451.861575  Q 250.671312 465.60315 307.866066 479.344724  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robodojo-model-17">
+    <g id="robodojo-patch_22">
+     <path d="M 120.91834 451.394441  L 198.38384 451.394441  L 198.38384 436.074941  L 120.91834 436.074941  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="446.825191" transform="rotate(-0 196.14384 446.825191)">LDA-1B  1.66</text>
+   </g>
+   <g id="robodojo-patch_23">
+    <path d="M 200.378622 483.785877  Q 259.028835 489.089574 317.679049 494.393272  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robodojo-model-18">
+    <g id="robodojo-patch_24">
+     <path d="M 138.60034 488.56215  L 198.38384 488.56215  L 198.38384 473.24265  L 138.60034 473.24265  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #344c65" x="196.14384" y="483.9929" transform="rotate(-0 196.14384 483.9929)">RDT  0.51</text>
+   </g>
+   <g id="robodojo-patch_25">
+    <path d="M 748.899523 79.984173  Q 658.55585 92.91956 568.212177 105.854947  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robodojo-model-0">
+    <g id="robodojo-patch_26">
+     <path d="M 750.88288 79.71735  L 857.63813 79.71735  L 857.63813 64.39785  L 750.88288 64.39785  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="75.1481" transform="rotate(-0 753.12288 75.1481)">InternW0-Δ  30.77</text>
+   </g>
+   <g id="robodojo-patch_27">
+    <path d="M 748.89827 145.54281  Q 621.075862 163.378143 493.253454 181.213475  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robodojo-model-2">
+    <g id="robodojo-patch_28">
+     <path d="M 750.88288 147.85815  L 823.51838 147.85815  L 823.51838 132.53865  L 750.88288 132.53865  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="143.2889" transform="rotate(-0 753.12288 143.2889)">DM0.5  24.9</text>
+   </g>
+   <g id="robodojo-patch_29">
+    <path d="M 778.751096 216.552832  Q 668.521548 248.293261 558.291999 280.03369  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robodojo-model-4">
+    <g id="robodojo-patch_30">
+     <path d="M 750.88288 215.99895  L 863.66863 215.99895  L 863.66863 200.67945  L 750.88288 200.67945  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="211.4297" transform="rotate(-0 753.12288 211.4297)">OpenWAM-α  17.18</text>
+   </g>
+   <g id="robodojo-patch_31">
+    <path d="M 799.473843 284.904053  Q 646.792765 348.150284 494.111688 411.396516  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robodojo-model-9">
+    <g id="robodojo-patch_32">
+     <path d="M 750.88288 284.13975  L 888.73738 284.13975  L 888.73738 268.82025  L 750.88288 268.82025  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="279.5705" transform="rotate(-0 753.12288 279.5705)">Xiaomi-Robotics-0  6.93</text>
+   </g>
+   <g id="robodojo-patch_33">
+    <path d="M 780.156114 353.20823  Q 698.734669 395.765195 617.313223 438.32216  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robodojo-model-11">
+    <g id="robodojo-patch_34">
+     <path d="M 750.88288 352.28055  L 842.28888 352.28055  L 842.28888 336.96105  L 750.88288 336.96105  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="347.7113" transform="rotate(-0 753.12288 347.7113)">AHA-WAM  4.82</text>
+   </g>
+   <g id="robodojo-patch_35">
+    <path d="M 748.896997 418.69698  Q 619.105906 436.219482 489.314815 453.741984  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robodojo-model-12">
+    <g id="robodojo-patch_36">
+     <path d="M 750.88288 420.42135  L 834.83913 420.42135  L 834.83913 405.10185  L 750.88288 405.10185  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="415.8521" transform="rotate(-0 753.12288 415.8521)">ABot-M0  3.67</text>
+   </g>
+   <g id="robodojo-patch_37">
+    <path d="M 748.893466 476.087688  Q 653.625146 466.369647 558.356827 456.651606  " style="fill: none; stroke: #becbd8; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robodojo-model-13">
+    <g id="robodojo-patch_38">
+     <path d="M 750.88288 488.56215  L 841.30363 488.56215  L 841.30363 473.24265  L 750.88288 473.24265  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="753.12288" y="483.9929" transform="rotate(-0 753.12288 483.9929)">Fast-WAM  3.48</text>
+   </g>
+   <g id="robodojo-patch_39">
+    <path d="M 260.496 501.12  L 260.496 51.84  " style="fill: none; stroke: #cbd5e1; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square" />
+   </g>
+   <g id="robodojo-patch_40">
+    <path d="M 260.496 501.12  L 704.304 501.12  " style="fill: none; stroke: #cbd5e1; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square" />
+   </g>
+   <g id="robodojo-text_20">
+    <text style="font-weight: 500; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="260.496" y="29.376" transform="rotate(-0 260.496 29.376)">Average score ↑</text>
+   </g>
+   <g id="robodojo-patch_41">
+    <path d="M 166.323198 80.662729  Q 256.909726 129.319358 347.496253 177.975987  " style="fill: none; stroke: #c83e58; stroke-linecap: round" />
+   </g>
+   <g id="robodojo-model-1">
+    <g id="robodojo-patch_42">
+     <path d="M 102.22134 79.71735  L 198.38384 79.71735  L 198.38384 64.39785  L 102.22134 64.39785  z " style="fill: #ffffff" />
+    </g>
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #c83e58" x="196.14384" y="75.0606" transform="rotate(-0 196.14384 75.0606)">CogACT2  25.1</text>
+   </g>
+   <g id="robodojo-marker-0">
+    <defs>
+     <path id="robodojo-mc31147649f" d="M 0 3.354102  C 0.889518 3.354102 1.742724 3.000693 2.371708 2.371708  C 3.000693 1.742724 3.354102 0.889518 3.354102 0  C 3.354102 -0.889518 3.000693 -1.742724 2.371708 -2.371708  C 1.742724 -3.000693 0.889518 -3.354102 0 -3.354102  C -0.889518 -3.354102 -1.742724 -3.000693 -2.371708 -2.371708  C -3.000693 -1.742724 -3.354102 -0.889518 -3.354102 0  C -3.354102 0.889518 -3.000693 1.742724 -2.371708 2.371708  C -1.742724 3.000693 -0.889518 3.354102 0 3.354102  z " style="stroke: #ffffff; stroke-width: 0.8" />
+    </defs>
+    <g clip-path="url(#robodojo-pc981994cd3)">
+     <use ns4:href="#robodojo-mc31147649f" x="566.2304" y="106.138697" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robodojo-marker-2">
+    <g clip-path="url(#robodojo-pc981994cd3)">
+     <use ns4:href="#robodojo-mc31147649f" x="491.27616" y="181.489371" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robodojo-marker-3">
+    <g clip-path="url(#robodojo-pc981994cd3)">
+     <use ns4:href="#robodojo-mc31147649f" x="373.9136" y="241.43616" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robodojo-marker-4">
+    <g clip-path="url(#robodojo-pc981994cd3)">
+     <use ns4:href="#robodojo-mc31147649f" x="556.368" y="280.587703" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robodojo-marker-5">
+    <g clip-path="url(#robodojo-pc981994cd3)">
+     <use ns4:href="#robodojo-mc31147649f" x="482.4" y="333.346011" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robodojo-marker-6">
+    <g clip-path="url(#robodojo-pc981994cd3)">
+     <use ns4:href="#robodojo-mc31147649f" x="428.1568" y="354.269623" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robodojo-marker-7">
+    <g clip-path="url(#robodojo-pc981994cd3)">
+     <use ns4:href="#robodojo-mc31147649f" x="304.8768" y="371.085531" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robodojo-marker-8">
+    <g clip-path="url(#robodojo-pc981994cd3)">
+     <use ns4:href="#robodojo-mc31147649f" x="477.4688" y="396.116846" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robodojo-marker-9">
+    <g clip-path="url(#robodojo-pc981994cd3)">
+     <use ns4:href="#robodojo-mc31147649f" x="492.2624" y="412.16256" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robodojo-marker-10">
+    <g clip-path="url(#robodojo-pc981994cd3)">
+     <use ns4:href="#robodojo-mc31147649f" x="467.6064" y="430.518857" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robodojo-marker-11">
+    <g clip-path="url(#robodojo-pc981994cd3)">
+     <use ns4:href="#robodojo-mc31147649f" x="615.5424" y="439.247726" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robodojo-marker-12">
+    <g clip-path="url(#robodojo-pc981994cd3)">
+     <use ns4:href="#robodojo-mc31147649f" x="487.3312" y="454.009783" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robodojo-marker-13">
+    <g clip-path="url(#robodojo-pc981994cd3)">
+     <use ns4:href="#robodojo-mc31147649f" x="556.368" y="456.448731" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robodojo-marker-14">
+    <g clip-path="url(#robodojo-pc981994cd3)">
+     <use ns4:href="#robodojo-mc31147649f" x="339.3952" y="464.535771" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robodojo-marker-15">
+    <g clip-path="url(#robodojo-pc981994cd3)">
+     <use ns4:href="#robodojo-mc31147649f" x="418.2944" y="469.285303" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robodojo-marker-16">
+    <g clip-path="url(#robodojo-pc981994cd3)">
+     <use ns4:href="#robodojo-mc31147649f" x="265.4272" y="477.75744" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robodojo-marker-17">
+    <g clip-path="url(#robodojo-pc981994cd3)">
+     <use ns4:href="#robodojo-mc31147649f" x="309.808" y="479.811291" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robodojo-marker-18">
+    <g clip-path="url(#robodojo-pc981994cd3)">
+     <use ns4:href="#robodojo-mc31147649f" x="319.6704" y="494.573349" style="fill: #69839e; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+   <g id="robodojo-marker-1">
+    <defs>
+     <path id="robodojo-m79cb9646e2" d="M 0 -6.892024  L -1.547356 -2.129753  L -6.554705 -2.129753  L -2.503674 0.813493  L -4.05103 5.575765  L -0 2.632519  L 4.05103 5.575765  L 2.503674 0.813493  L 6.554705 -2.129753  L 1.547356 -2.129753  z " style="stroke: #ffffff; stroke-width: 0.8" />
+    </defs>
+    <g clip-path="url(#robodojo-pc981994cd3)">
+     <use ns4:href="#robodojo-m79cb9646e2" x="349.2576" y="178.922057" style="fill: #c83e58; stroke: #ffffff; stroke-width: 0.8" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="robodojo-pc981994cd3">
+   <rect x="260.496" y="51.84" width="443.808" height="449.28" />
+  </clipPath>
+ </defs>
+</svg><svg width="1340" height="800" viewBox="0 0 964.8 576" version="1.1" x="1340" y="1600">
+ <metadata>
+  <rdf:RDF>
+   <ns2:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+    <dc:date>2026-10-29T04:38:54.456622</dc:date>
+    <dc:description>Day2-07-Physical AI.pptx · slide 12 · chart5.xml; every source model labeled; no values changed</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <ns2:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </ns2:Agent>
+    </dc:creator>
+   </ns2:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="robodojo-agent-figure_1">
+  <g id="robodojo-agent-patch_1">
+   <path d="M 0 576  L 964.8 576  L 964.8 0  L 0 0  z " style="fill: #ffffff" />
+  </g>
+  <g id="robodojo-agent-axes_1">
+   <g id="robodojo-agent-patch_2">
+    <path d="M 221.904 483.84  L 877.968 483.84  L 877.968 69.12  L 221.904 69.12  z " style="fill: #ffffff" />
+   </g>
+   <g id="robodojo-agent-matplotlib.axis_1">
+    <g id="robodojo-agent-xtick_1">
+     <g id="robodojo-agent-line2d_1">
+      <path d="M 221.904 483.84  L 221.904 69.12  " clip-path="url(#robodojo-agent-p01bb0cd6cf)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robodojo-agent-line2d_2" />
+     <g id="robodojo-agent-text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="221.904" y="504.958125" transform="rotate(-0 221.904 504.958125)">0</text>
+     </g>
+    </g>
+    <g id="robodojo-agent-xtick_2">
+     <g id="robodojo-agent-line2d_3">
+      <path d="M 361.492085 483.84  L 361.492085 69.12  " clip-path="url(#robodojo-agent-p01bb0cd6cf)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robodojo-agent-line2d_4" />
+     <g id="robodojo-agent-text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="361.492085" y="504.958125" transform="rotate(-0 361.492085 504.958125)">10</text>
+     </g>
+    </g>
+    <g id="robodojo-agent-xtick_3">
+     <g id="robodojo-agent-line2d_5">
+      <path d="M 501.08017 483.84  L 501.08017 69.12  " clip-path="url(#robodojo-agent-p01bb0cd6cf)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robodojo-agent-line2d_6" />
+     <g id="robodojo-agent-text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="501.08017" y="504.958125" transform="rotate(-0 501.08017 504.958125)">20</text>
+     </g>
+    </g>
+    <g id="robodojo-agent-xtick_4">
+     <g id="robodojo-agent-line2d_7">
+      <path d="M 640.668255 483.84  L 640.668255 69.12  " clip-path="url(#robodojo-agent-p01bb0cd6cf)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robodojo-agent-line2d_8" />
+     <g id="robodojo-agent-text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="640.668255" y="504.958125" transform="rotate(-0 640.668255 504.958125)">30</text>
+     </g>
+    </g>
+    <g id="robodojo-agent-xtick_5">
+     <g id="robodojo-agent-line2d_9">
+      <path d="M 780.25634 483.84  L 780.25634 69.12  " clip-path="url(#robodojo-agent-p01bb0cd6cf)" style="fill: none; stroke: #e8eef4; stroke-width: 0.8; stroke-linecap: square" />
+     </g>
+     <g id="robodojo-agent-line2d_10" />
+     <g id="robodojo-agent-text_5">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #63758a" x="780.25634" y="504.958125" transform="rotate(-0 780.25634 504.958125)">40</text>
+     </g>
+    </g>
+    <g id="robodojo-agent-text_6">
+     <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #394d64" x="549.936" y="532.331719" transform="rotate(-0 549.936 532.331719)">Average score ↑</text>
+    </g>
+   </g>
+   <g id="robodojo-agent-matplotlib.axis_2">
+    <g id="robodojo-agent-ytick_1">
+     <g id="robodojo-agent-line2d_11" />
+     <g id="robodojo-agent-text_7">
+      <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="209.904" y="116.060133" transform="rotate(-0 209.904 116.060133)">Agent + CogACT2</text>
+     </g>
+    </g>
+    <g id="robodojo-agent-ytick_2">
+     <g id="robodojo-agent-line2d_12" />
+     <g id="robodojo-agent-text_8">
+      <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="209.904" y="198.739559" transform="rotate(-0 209.904 198.739559)">PhysicalRSI</text>
+     </g>
+    </g>
+    <g id="robodojo-agent-ytick_3">
+     <g id="robodojo-agent-line2d_13" />
+     <g id="robodojo-agent-text_9">
+      <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="209.904" y="281.418984" transform="rotate(-0 209.904 281.418984)">GPT-6Astra</text>
+     </g>
+    </g>
+    <g id="robodojo-agent-ytick_4">
+     <g id="robodojo-agent-line2d_14" />
+     <g id="robodojo-agent-text_10">
+      <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="209.904" y="364.09841" transform="rotate(-0 209.904 364.09841)">DeepSeek-Flash</text>
+     </g>
+    </g>
+    <g id="robodojo-agent-ytick_5">
+     <g id="robodojo-agent-line2d_15" />
+     <g id="robodojo-agent-text_11">
+      <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #63758a" x="209.904" y="446.777836" transform="rotate(-0 209.904 446.777836)">GPT-5.5</text>
+     </g>
+    </g>
+   </g>
+   <g id="robodojo-agent-patch_3">
+    <path d="M 221.904 483.84  L 221.904 69.12  " style="fill: none; stroke: #cbd5e1; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square" />
+   </g>
+   <g id="robodojo-agent-patch_4">
+    <path d="M 221.904 483.84  L 877.968 483.84  " style="fill: none; stroke: #cbd5e1; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square" />
+   </g>
+   <g id="robodojo-agent-marker-0">
+    <path d="M 221.904 87.970909  L 792.958856 87.970909  L 792.958856 134.271388  L 221.904 134.271388  z " clip-path="url(#robodojo-agent-p01bb0cd6cf)" style="fill: #c83e58" />
+   </g>
+   <g id="robodojo-agent-model-0">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c83e58" x="802.730022" y="114.984273" transform="rotate(-0 802.730022 114.984273)">40.91</text>
+   </g>
+   <g id="robodojo-agent-marker-1">
+    <path d="M 221.904 170.650335  L 728.189985 170.650335  L 728.189985 216.950813  L 221.904 216.950813  z " clip-path="url(#robodojo-agent-p01bb0cd6cf)" style="fill: #b3c5d6" />
+   </g>
+   <g id="robodojo-agent-model-1">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="737.961151" y="197.663699" transform="rotate(-0 737.961151 197.663699)">36.27</text>
+   </g>
+   <g id="robodojo-agent-marker-2">
+    <path d="M 221.904 253.329761  L 626.290683 253.329761  L 626.290683 299.630239  L 221.904 299.630239  z " clip-path="url(#robodojo-agent-p01bb0cd6cf)" style="fill: #b3c5d6" />
+   </g>
+   <g id="robodojo-agent-model-2">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="636.061849" y="280.343125" transform="rotate(-0 636.061849 280.343125)">28.97</text>
+   </g>
+   <g id="robodojo-agent-marker-3">
+    <path d="M 221.904 336.009187  L 263.640837 336.009187  L 263.640837 382.309665  L 221.904 382.309665  z " clip-path="url(#robodojo-agent-p01bb0cd6cf)" style="fill: #b3c5d6" />
+   </g>
+   <g id="robodojo-agent-model-3">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="273.412003" y="363.022551" transform="rotate(-0 273.412003 363.022551)">2.99</text>
+   </g>
+   <g id="robodojo-agent-marker-4">
+    <path d="M 221.904 418.688612  L 237.677454 418.688612  L 237.677454 464.989091  L 221.904 464.989091  z " clip-path="url(#robodojo-agent-p01bb0cd6cf)" style="fill: #b3c5d6" />
+   </g>
+   <g id="robodojo-agent-model-4">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #344c65" x="247.44862" y="445.701977" transform="rotate(-0 247.44862 445.701977)">1.13</text>
+   </g>
+   <g id="robodojo-agent-text_12">
+    <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start" x="221.904" y="44.12" transform="rotate(-0 221.904 44.12)">Agent-assisted systems · model sizes not supplied</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="robodojo-agent-p01bb0cd6cf">
+   <rect x="221.904" y="69.12" width="656.064" height="414.72" />
+  </clipPath>
+ </defs>
+</svg></svg>
