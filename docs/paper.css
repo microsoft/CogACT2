@@ -138,8 +138,14 @@ body{background:var(--page-a);padding-left:0}
 .bibtex-box pre{margin:0;padding:24px 25px 28px;overflow-x:auto;min-height:210px;tab-size:2}
 .bibtex-box code{font-family:var(--mono);font-size:15px;line-height:1.9;color:#344b62;white-space:pre}
 .copy-feedback{display:block;min-height:23px;margin-top:8px;font-size:14px;color:#42745c}
+.legal-section{margin-top:30px;padding-block:25px 27px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.legal-section h2{margin:0 0 12px;font-size:22px;letter-spacing:-.02em}
+.legal-section p{max-width:860px;margin:0;color:var(--body);font-size:14px;line-height:1.7}
+.legal-links{display:flex;flex-wrap:wrap;gap:8px 22px;margin:18px 0;padding:0;list-style:none}
+.legal-links a,.legal-meta a{text-decoration:underline;text-underline-offset:3px}
+.legal-meta{color:var(--muted)!important}
 @media(max-width:1199px){.floating-toc:before{display:none}}
-@media(max-width:600px){.footer-main{padding-bottom:24px}.citation-section{padding-top:25px}.citation-heading h2{font-size:26px}.citation-status{font-size:12px}.bibtex-toolbar{padding:12px 14px}.bibtex-box pre{padding:18px 15px 22px;min-height:205px}.bibtex-box code{font-size:14px;line-height:1.85}.copy-bibtex{font-size:14px;min-height:42px;padding:8px 10px}}
+@media(max-width:600px){.footer-main{padding-bottom:24px}.citation-section{padding-top:25px}.citation-heading h2{font-size:26px}.citation-status{font-size:12px}.bibtex-toolbar{padding:12px 14px}.bibtex-box pre{padding:18px 15px 22px;min-height:205px}.bibtex-box code{font-size:14px;line-height:1.85}.copy-bibtex{font-size:14px;min-height:42px;padding:8px 10px}.legal-section{margin-top:24px;padding-block:22px 24px}.legal-links{display:grid;gap:10px}}
 @media(prefers-reduced-motion:reduce){#navigation-links a{transition:none}#navigation-links a:hover{transform:none}}
 /* Showcase hierarchy: one section title, essential controls, then the evidence. */
 .benchmark-selector{margin-top:6px}
