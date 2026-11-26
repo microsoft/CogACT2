@@ -1,42 +1,31 @@
 'use strict';
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
-const picture = name => `assets/images/${name}.webp`;
-const movie = name => `assets/videos/${name}.mp4`;
+const mediaRevision = name => clips[name]?.revision ? `?v=${clips[name].revision}` : '';
+const picture = name => `assets/images/${clips[name]?.asset||name}.webp${mediaRevision(name)}`;
+const movie = name => `assets/videos/${clips[name]?.asset||name}.mp4${mediaRevision(name)}`;
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 let benchmarkData = null;
 const modal = $('#media-dialog');
 let modalTrigger = null;
 
-// Every clip says how it was recorded: `mode` ('autonomous' | 'teleop' | null if not confirmed) and
-// playback `speed` (null if the source does not label it). Tasks marked autonomous are labelled
-// "fully autonomous" in the CogACT2 demo reel; pick-place does not appear there, so it is left unset.
-// `instruction` is the exact language command given to the robot; wrap target objects in **…** to highlight them.
 const clips = {
- 'pick-place': {title:'Pick & place',category:'HOUSEHOLD',subtitle:'Objects in a tabletop scene',mode:null,speed:null},
- 'laundry': {title:'Unload a washing machine',category:'HOUSEHOLD',subtitle:'Household manipulation',mode:'autonomous',speed:'4×'},
- 'bottle-cap': {title:'Screw a bottle cap',category:'DEXTEROUS',subtitle:'Object and cap manipulation',mode:'autonomous',speed:null},
- 'spray-bottle': {title:'Use a spray bottle',category:'DEXTEROUS',subtitle:'Handheld tool manipulation',mode:'autonomous',speed:null},
- 'material-loading': {title:'Load a conveyor',category:'FACTORY',subtitle:'Material handling',mode:'autonomous',speed:'5×'},
- 'optical-module': {title:'Insert / remove an optical module',category:'FACTORY',subtitle:'Precision manipulation',mode:'autonomous',speed:'4×'},
- 'tea-sequence': {title:'Tea preparation / sequence excerpt',mode:'autonomous',speed:null},
- 'tea-scoop': {title:'Tea preparation / scoop tea leaves',mode:'autonomous',speed:'2×'},
- 'tea-water': {title:'Tea preparation / pour water',mode:'autonomous',speed:'2×'},
- 'tea-pour': {title:'Tea preparation / pour tea',mode:'autonomous',speed:'2×'},
- 'tea-unseen-spoon': {title:'Tea preparation / unseen spoon',mode:'autonomous',speed:'2×'},
- 'tea-alt-pour': {title:'Tea preparation / different setting',mode:'autonomous',speed:'2×'},
- 'tea-unseen-pot': {title:'Tea preparation / unseen teapot',mode:'autonomous',speed:'2×'},
- 'image-actions': {title:'Vision–action supervision',speed:'2×',generated:true},
- 'image-diversity': {title:'Image-derived supervision / diverse examples',speed:null,generated:true},
- 'full-demo': {title:'CogACT2 real-world demonstrations',speed:null,sound:true}
+ 'pick-place': {title:'Pick-pass-place',category:'HOUSEHOLD',subtitle:'Objects in a tabletop scene',speed:'Source speed unspecified'},
+ 'laundry': {title:'Laundry unloading',category:'HOUSEHOLD',subtitle:'Household manipulation',speed:'Source labeled 4×'},
+ 'bottle-cap': {title:'Screw a bottle cap',category:'DEXTEROUS',subtitle:'Object and cap manipulation',speed:'Source speed unspecified'},
+ 'spray-bottle': {title:'Use a spray bottle',category:'DEXTEROUS',subtitle:'Handheld tool manipulation',speed:'Source speed unspecified'},
+ 'material-loading': {title:'Workpiece loading',category:'FACTORY',subtitle:'Material handling',speed:'Source labeled 5×'},
+ 'optical-module': {title:'Optical module insertion and removal',category:'FACTORY',subtitle:'Precision manipulation',speed:'Source labeled 4×'},
+ 'tea-sequence': {title:'Make tea / sequence excerpt',speed:'Source speed unspecified'},
+ 'tea-scoop': {title:'Make tea / scoop tea leaves',speed:'Source labeled 2×'},
+ 'tea-water': {title:'Make tea / pour water',speed:'Source labeled 2×'},
+ 'tea-pour': {title:'Make tea / pour tea',speed:'Source labeled 2×'},
+ 'tea-unseen-spoon': {title:'Make tea / unseen spoon',speed:'Source labeled 2×'},
+ 'tea-alt-pour': {title:'Make tea / different setting',speed:'Source labeled 2×'},
+ 'tea-unseen-pot': {title:'Make tea / unseen teapot',speed:'Source labeled 2×'},
+ 'image-actions': {title:'Vision–action supervision',speed:'Source labeled 2×',generated:true},
+ 'image-diversity': {title:'Image-derived supervision / diverse examples',speed:'Source speed unspecified',generated:true}
 };
-// "Autonomous · 4×", "Teleoperated", "4×", or '' when nothing is known
-function recording(clip){return [clip.mode==='autonomous'?'Autonomous':clip.mode==='teleop'?'Teleoperated':null,clip.speed].filter(Boolean).join(' · ');}
-// On-video tag ("AUTONOMOUS · 2×"); hidden when nothing is known about the clip
-function recordingTag(id=''){const tag=document.createElement('span');tag.className='speed-tag';setRecordingTag(tag,id);return tag;}
-function setRecordingTag(tag,id){const r=clips[id]?recording(clips[id]):'';tag.dataset.recording=id;tag.textContent=r.toUpperCase();tag.hidden=!r;}
-function escapeHtml(text){return text.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
-function instructionHtml(text){return '“'+escapeHtml(text).replace(/\*\*(.+?)\*\*/g,'<mark>$1</mark>')+'”';}
 function notice(text='Media could not be loaded. Please try again.') {
  $('#notice').textContent=text;$('#notice').hidden=false;clearTimeout(notice.timer);notice.timer=setTimeout(()=>{$('#notice').hidden=true;},5000);
 }
@@ -45,202 +34,351 @@ function deferLoad(video) {
  video.querySelectorAll('source[data-src]').forEach(s=>{s.src=s.dataset.src;delete s.dataset.src;changed=true;});
  if(changed)video.load();
 }
+function muteByDefault(video) { video.defaultMuted=true;video.muted=true; }
 function play(video) {
  deferLoad(video);
  return video.play().catch(e=>{if(!['AbortError','NotAllowedError'].includes(e.name))notice();});
 }
+function whenNearViewport(element, initialize) {
+ const observer = new IntersectionObserver(([entry]) => {
+  if (!entry.isIntersecting) return;
+  observer.disconnect();
+  initialize();
+ }, {rootMargin:'300px 0px'});
+ observer.observe(element);
+}
 function setVideo(video,id,start=false) {
- video.pause();video.removeAttribute('src');video.replaceChildren();video.poster=picture(id);
+ video.pause();muteByDefault(video);video.removeAttribute('src');video.replaceChildren();
+ if (clips[id]?.hasPoster === false) video.removeAttribute('poster');
+ else video.poster=picture(id);
  const source=document.createElement('source');source.type='video/mp4';source.dataset.src=movie(id);video.append(source);video.setAttribute('aria-label',clips[id]?.title||'Constructed action supervision');video.load();if(start)play(video);
 }
 function pauseAll(except=null){$$('video').forEach(v=>{if(v!==except)v.pause();});}
-$$('video').forEach(video=>video.addEventListener('error',()=>{if(video.currentSrc)notice();}));
+$$('video').forEach(video=>{muteByDefault(video);video.addEventListener('error',()=>{if(video.currentSrc)notice();});});
 function formatValue(value){const s=Number(value).toFixed(2);return s.endsWith('00')?s.slice(0,-1):s.endsWith('0')?s.slice(0,-1):s;}
+function formatResult(row){return formatValue(row.value)+(row.reported_uncertainty===undefined?'':` ± ${Number(row.reported_uncertainty).toFixed(2)}`);}
+
+// Render chart details immediately instead of waiting for a browser-native SVG title.
+const chartTooltip=document.createElement('div');chartTooltip.id='chart-tooltip';chartTooltip.className='chart-tooltip';chartTooltip.setAttribute('role','tooltip');chartTooltip.hidden=true;
+chartTooltip.innerHTML='<strong></strong><dl><div><dt class="tooltip-metric"></dt><dd class="tooltip-value"></dd></div><div><dt>Model size</dt><dd class="tooltip-size"></dd></div></dl>';document.body.append(chartTooltip);
+let tooltipTarget=null;
+function hideChartTooltip(){chartTooltip.hidden=true;tooltipTarget?.removeAttribute('aria-describedby');tooltipTarget=null;}
+function positionChartTooltip(event,group){
+ const bounds=group.getBoundingClientRect();const pointer=event.type.startsWith('pointer');const x=pointer?event.clientX:bounds.left+bounds.width/2;const y=pointer?event.clientY:bounds.bottom;
+ const width=chartTooltip.offsetWidth,height=chartTooltip.offsetHeight;const left=Math.max(12,Math.min(x+14,innerWidth-width-12));const top=y+height+26>innerHeight?Math.max(12,y-height-12):y+14;
+ chartTooltip.style.left=`${left}px`;chartTooltip.style.top=`${top}px`;
+}
+function showChartTooltip(event,group,benchmark,row){
+ hideChartTooltip();tooltipTarget=group;group.setAttribute('aria-describedby','chart-tooltip');const success=benchmark.metric.startsWith('Success');
+ chartTooltip.querySelector('strong').textContent=row.model;chartTooltip.querySelector('.tooltip-metric').textContent=success?'Success rate':benchmark.metric;
+ chartTooltip.querySelector('.tooltip-value').textContent=formatResult(row)+(success?'%':'');chartTooltip.querySelector('.tooltip-size').textContent=row.reported_size_b===null?'Not reported':row.reported_size_b.toFixed(1)+'B';
+ chartTooltip.hidden=false;positionChartTooltip(event,group);
+}
+document.addEventListener('scroll',hideChartTooltip,true);addEventListener('resize',hideChartTooltip);document.addEventListener('keydown',event=>{if(event.key==='Escape')hideChartTooltip();});
 
 // One large comparison at a time gives every source model a readable permanent label.
-let activeBenchmark='libero';let chartRequest=0;let activeView='chart';
-// Table alternative to the chart: every model ranked by score, ours shaded, the best score in bold
-function benchmarkTable(b){
- const rows=[...b.rows].sort((x,y)=>y.value-x.value);const best=rows[0].value;
- const unit=b.metric.startsWith('Success')?'%':'';const showSize=b.rows.some(r=>r.reported_size_b!==null);
- return `<div class="benchmark-table-wrap"><table class="benchmark-table"><caption>${escapeHtml(b.title)} — ${escapeHtml(b.metric)}${b.setting&&b.setting!=='Presentation aggregate'?`, ${escapeHtml(b.setting)}`:''}. Higher is better.</caption><thead><tr><th scope="col">#</th><th scope="col">Model</th>${showSize?'<th scope="col">Size (B)</th>':''}<th scope="col">${escapeHtml(b.metric)}</th></tr></thead><tbody>${rows.map((r,i)=>`<tr class="${r.ours?'ours':''}"><td>${i+1}</td><td>${escapeHtml(r.model)}</td>${showSize?`<td>${r.reported_size_b??'–'}</td>`:''}<td class="${r.value===best?'best':''}">${formatValue(r.value)}${unit}</td></tr>`).join('')}</tbody></table></div>`;
+let activeBenchmark='libero';let chartRequest=0;
+let activeProtocol=null;
+let activeFigureMetric=null;
+const compactBenchmark=matchMedia('(max-width:600px)');
+let benchmarkViewOverride=null;
+function updateBenchmarkView(){
+ const table=(benchmarkViewOverride||(compactBenchmark.matches?'table':'chart'))==='table';
+ const surface=$('#chart-surface'),results=$('#benchmark-table');if(!surface||!results)return;
+ surface.hidden=table;results.hidden=!table;
+ const hint=$('.chart-mobile-hint');if(hint)hint.hidden=table;
+ $$('[data-benchmark-view]').forEach(button=>button.setAttribute('aria-pressed',String((button.dataset.benchmarkView==='table')===table)));
+ hideChartTooltip();
 }
-function selectModel(index,svg){
- const b=benchmarkData.benchmarks.find(x=>x.id===activeBenchmark);const row=b.rows[index];if(!row)return;
- if(svg){svg.querySelectorAll('.chosen-model').forEach(e=>e.classList.remove('chosen-model'));svg.querySelectorAll(`#model-${index},#marker-${index}`).forEach(e=>e.classList.add('chosen-model'));}
+compactBenchmark.addEventListener('change',()=>{benchmarkViewOverride=null;updateBenchmarkView();});
+function renderBenchmarkTable(benchmark, figureMetric){
+ const success=figureMetric ? figureMetric.value_field==='success_rate' : benchmark.metric.startsWith('Success');
+ const details=benchmark.detail_columns||[];
+ const rows=figureMetric
+  ? [...benchmark.rows].sort((a,b)=>b[figureMetric.value_field]-a[figureMetric.value_field]||a.model.localeCompare(b.model))
+  : benchmark.rows;
+ const columns=figureMetric ? [figureMetric] : [...details,{label:details.length?'Avg.':success?'Success rate':benchmark.metric}];
+ const header=columns.map(column=>`<th scope="col"${figureMetric&&figureMetric.id===column.id?' aria-sort="descending"':''}>${column.label}</th>`).join('');
+ const best=details.map(column=>Math.max(...rows.map(row=>row[column.key])));
+ $('#benchmark-table').innerHTML=`<table${details.length?' class="benchmark-table-wide"':''}><caption class="sr-only">${benchmark.title}: ${benchmark.setting||'model comparison'}</caption><thead><tr><th scope="col">Model</th><th scope="col">Size (B)</th>${header}</tr></thead><tbody>${rows.map(row=>`<tr${row.ours?' class="ours"':''}><th scope="row">${row.model}</th><td>${row.reported_size_b===null?'—':row.reported_size_b.toFixed(1)}</td>${details.map(({key},index)=>{
+  const value=formatValue(row[key])+'%';
+  return `<td>${row[key]===best[index]?`<strong>${value}</strong>`:value}</td>`;
+ }).join('')}<td>${figureMetric ? formatValue(row[figureMetric.value_field]) : formatResult(row)}${success?'%':''}</td></tr>`).join('')}</tbody></table>`;
 }
-async function renderCharts(id=activeBenchmark){
- if(!benchmarkData)return;activeBenchmark=id;const b=benchmarkData.benchmarks.find(x=>x.id===id);const request=++chartRequest;
+function currentComparison(){
+ const benchmark=benchmarkData.benchmarks.find(b=>b.id===activeBenchmark);
+ const protocol=benchmark.protocols?.find(p=>p.id===(activeProtocol||benchmark.default_protocol));
+ return protocol?{...benchmark,...protocol}:benchmark;
+}
+function benchmarkHeadline(benchmark){
+ const metric=benchmark.figure_metrics?.[0];
+ return {
+  value: metric ? benchmark.ours[metric.value_field] : benchmark.ours.value,
+  percent: metric ? metric.value_field==='success_rate' : benchmark.metric.startsWith('Success'),
+ };
+}
+function benchmarkSummaryText(benchmark){
+ const {value,percent}=benchmarkHeadline(benchmark);
+ const metric=benchmark.figure_metrics?.[0]?.label||benchmark.metric;
+ const note=benchmark.summary_note;
+ return `${benchmark.title}, ${benchmark.ours.model}: ${formatValue(value)}${percent?'%':''} ${metric}`+(note&&note.toLowerCase()!==metric.toLowerCase()?`; ${note}`:'');
+}
+function protocolControls(benchmark){
+ if(!benchmark.protocols)return '';
+ const groups=[...new Set(benchmark.protocols.map(p=>p.training))];
+ return `<div class="benchmark-protocols" role="tablist" aria-label="RoboTwin training and evaluation settings">${groups.map(group=>{
+  const protocols=benchmark.protocols.filter(p=>p.training===group);
+  return `<div class="benchmark-protocol-group" role="presentation"><h4>${protocols[0].training_label} training:</h4><div class="benchmark-protocol-row" role="presentation">${protocols.map(p=>`<button type="button" role="tab" id="protocol-${p.id}" data-protocol="${p.id}" aria-controls="benchmark-protocol-panel" aria-label="${p.training_label} training, ${p.evaluation_label} ${formatValue(p.ours.value)}%"><span>${p.evaluation_label}</span><strong>${formatValue(p.ours.value)}<small>%</small></strong></button>`).join('')}</div></div>`;
+ }).join('')}</div>`;
+}
+function metricControls(benchmark){
+ if(!benchmark.figure_metrics)return '';
+ return `<div class="benchmark-protocols"><div class="benchmark-protocol-group"><h4 id="comparison-metric-label">Comparison metric:</h4><div class="benchmark-protocol-row benchmark-metric-row" role="group" aria-labelledby="comparison-metric-label">${benchmark.figure_metrics.map(metric=>`<button type="button" data-figure-metric="${metric.id}" aria-controls="benchmark-protocol-panel"><span>${metric.label}</span><strong>${formatValue(benchmark.ours[metric.value_field])}${metric.value_field==='success_rate'?'<small>%</small>':''}</strong></button>`).join('')}</div></div></div>`;
+}
+function renderCharts(id=activeBenchmark){
+ if(!benchmarkData)return;hideChartTooltip();activeBenchmark=id;const b=benchmarkData.benchmarks.find(x=>x.id===id);
+ activeProtocol=null;
+ activeFigureMetric=null;
  $$('[data-benchmark]').forEach(button=>{const active=button.dataset.benchmark===id;button.classList.toggle('active',active);button.setAttribute('aria-selected',String(active));button.tabIndex=active?0:-1;});
  $('#benchmark-grid').setAttribute('aria-labelledby','benchmark-tab-'+id);
- $('#benchmark-grid').innerHTML=`<article class="benchmark-feature"><div class="benchmark-feature-heading"><div><h3>${b.title}</h3>${b.kind==='bar'?'<p>Agent-assisted systems</p>':b.setting==='Presentation aggregate'?'':`<p>${b.setting}</p>`}</div><div class="view-toggle" role="group" aria-label="Show as"><button type="button" data-view="chart" aria-pressed="${activeView==='chart'}">Chart</button><button type="button" data-view="table" aria-pressed="${activeView==='table'}">Table</button></div></div><div class="benchmark-chart-view" ${activeView==='chart'?'':'hidden'}><p class="chart-mobile-hint">Swipe sideways to inspect model labels. Select a name or marker to highlight it.</p><div class="chart-surface" id="chart-surface" aria-label="${b.title}: all ${b.rows.length} source models are named"><img src="assets/figures/${id}-labeled.svg" alt="${b.title} with all ${b.rows.length} source model names" width="1340" height="800"></div></div><div class="benchmark-table-view" ${activeView==='table'?'':'hidden'}>${benchmarkTable(b)}</div></article>`;
- $$('[data-view]').forEach(button=>button.addEventListener('click',()=>{
-  activeView=button.dataset.view;
-  $$('[data-view]').forEach(x=>x.setAttribute('aria-pressed',String(x===button)));
-  $('.benchmark-chart-view').hidden=activeView!=='chart';$('.benchmark-table-view').hidden=activeView!=='table';
- }));
- selectModel(b.rows.findIndex(r=>r.ours));
- try{
-  const response=await fetch(`assets/figures/${id}-labeled.svg`);if(!response.ok)throw new Error('figure unavailable');const xml=new DOMParser().parseFromString(await response.text(),'image/svg+xml');if(request!==chartRequest)return;
-  const svg=document.importNode(xml.documentElement,true);svg.removeAttribute('width');svg.removeAttribute('height');svg.setAttribute('role','group');svg.setAttribute('aria-label',`${b.title}: ${b.rows.length} named models`);$('#chart-surface').replaceChildren(svg);
-  b.rows.forEach((row,index)=>svg.querySelectorAll(`#model-${index},#marker-${index}`).forEach(group=>{
-   group.setAttribute('role','button');group.setAttribute('tabindex','0');group.setAttribute('aria-label',`${row.model}: ${formatValue(row.value)} ${b.metric}; reported size ${row.reported_size_b===null?'not supplied':row.reported_size_b+' billion'}`);
-   const title=document.createElementNS('http://www.w3.org/2000/svg','title');title.textContent=group.getAttribute('aria-label');group.prepend(title);
-   function highlight(){svg.classList.add('has-highlight');svg.querySelectorAll('.highlight-model').forEach(e=>e.classList.remove('highlight-model'));svg.querySelectorAll(`#model-${index},#marker-${index}`).forEach(e=>e.classList.add('highlight-model'));}
-   group.addEventListener('pointerenter',highlight);group.addEventListener('focus',highlight);group.addEventListener('click',()=>selectModel(index,svg));group.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();selectModel(index,svg);}});group.addEventListener('blur',()=>svg.classList.remove('has-highlight'));
+ $('#benchmark-grid').innerHTML=`<article class="benchmark-feature"><div class="benchmark-feature-heading"><div><h3>${b.title}</h3><p class="benchmark-setting"></p></div><div class="benchmark-view-switch" role="group" aria-label="Comparison display"><button type="button" data-benchmark-view="chart" aria-controls="chart-surface">Figure</button><button type="button" data-benchmark-view="table" aria-controls="benchmark-table">Table</button></div></div>${protocolControls(b)}${metricControls(b)}<div id="benchmark-protocol-panel"><p class="chart-mobile-hint">Swipe sideways to inspect model labels. Select a name or marker to highlight it.</p><div class="chart-surface" id="chart-surface"></div><div class="benchmark-table" id="benchmark-table" tabindex="0" aria-label="Model comparison table" hidden></div></div></article>`;
+ $$('[data-benchmark-view]').forEach(button=>button.addEventListener('click',()=>{benchmarkViewOverride=button.dataset.benchmarkView;updateBenchmarkView();}));
+ $$('[data-figure-metric]').forEach(button=>button.addEventListener('click',()=>{activeFigureMetric=button.dataset.figureMetric;renderComparison();}));
+ if(b.protocols){
+  const buttons=$$('[data-protocol]');
+  buttons.forEach(button=>button.addEventListener('click',()=>{
+   activeProtocol=button.dataset.protocol;renderComparison();
   }));
-  // Every model keeps its label, but only ours and the top three are at full strength
-  const prominent=new Set([...b.rows.keys()].sort((x,y)=>b.rows[y].value-b.rows[x].value).slice(0,3));prominent.add(b.rows.findIndex(r=>r.ours));
-  b.rows.forEach((_,index)=>{if(!prominent.has(index))svg.querySelector(`#model-${index}`)?.classList.add('label-quiet');});
-  svg.addEventListener('pointerleave',()=>svg.classList.remove('has-highlight'));selectModel(b.rows.findIndex(r=>r.ours),svg);
-  if(innerWidth<700)$('#chart-surface').scrollLeft=($('#chart-surface').scrollWidth-$('#chart-surface').clientWidth)/2;
- }catch(error){if(request===chartRequest)notice('The enlarged figure is available; interactive labels could not be loaded.');}
+  $('.benchmark-protocols').addEventListener('keydown',event=>{
+   const current=buttons.indexOf(document.activeElement);if(current<0)return;
+   const offsets={ArrowRight:1,ArrowLeft:-1,ArrowDown:3,ArrowUp:-3};
+   let next=event.key==='Home'?0:event.key==='End'?buttons.length-1:event.key in offsets?Math.max(0,Math.min(buttons.length-1,current+offsets[event.key])):null;
+   if(next===null)return;event.preventDefault();buttons[next].focus();buttons[next].click();
+  });
+ }
+ renderComparison();
 }
-fetch('assets/data/benchmarks.json').then(response=>{if(!response.ok)throw new Error('Chart source unavailable');return response.json();}).then(data=>{
- benchmarkData=data;data.benchmarks.forEach(b=>{const button=document.createElement('button');button.id='benchmark-tab-'+b.id;button.dataset.benchmark=b.id;button.setAttribute('role','tab');button.setAttribute('aria-controls','benchmark-grid');button.innerHTML=`<span>${b.title}</span><strong>${formatValue(b.ours.value)}${b.metric.startsWith('Success')?'<small>%</small>':''}</strong>`;button.addEventListener('click',()=>renderCharts(b.id));$('#benchmark-selector').append(button);});renderCharts();
-}).catch(()=>{notice('The benchmark source could not be loaded. Please reload the page.');$('#benchmark-grid').innerHTML='<img class="full-width" src="assets/figures/benchmark-overview-labeled.svg" alt="Benchmark overview">';});
+async function renderComparison(){
+ hideChartTooltip();const b=currentComparison();const request=++chartRequest;
+ const setting=$('.benchmark-setting');setting.textContent=b.kind==='bar'?'Agent-assisted systems':(b.protocols||b.figure_metrics||b.setting==='Presentation aggregate')?'':b.setting;setting.hidden=!setting.textContent;
+ const panel=$('#benchmark-protocol-panel');
+ if(b.protocols){
+  panel.setAttribute('role','tabpanel');panel.setAttribute('aria-labelledby','protocol-'+b.id);
+  $$('[data-protocol]').forEach(button=>{const active=button.dataset.protocol===b.id;button.classList.toggle('active',active);button.setAttribute('aria-selected',String(active));button.tabIndex=active?0:-1;});
+ }
+ const figureMetric=b.figure_metrics?.find(metric=>metric.id===activeFigureMetric)||b.figure_metrics?.[0];
+ const figure=figureMetric?.figure||b.figure||`assets/figures/${b.id}-labeled.svg`;
+ $$('[data-figure-metric]').forEach(button=>{
+  const active=button.dataset.figureMetric===figureMetric?.id;
+  button.classList.toggle('active',active);
+  button.setAttribute('aria-pressed',String(active));
+ });
+ renderBenchmarkTable(b,figureMetric);updateBenchmarkView();
+ const surface=$('#chart-surface');surface.setAttribute('aria-label',`${b.title}${b.setting ? ", " + b.setting : ""}: model size comparison`);
+ surface.innerHTML=`<img src="${figure}" alt="${b.title} model size comparison" width="1340" height="610">`;
+ try{
+  const response=await fetch(figure);if(!response.ok)throw new Error('figure unavailable');const xml=new DOMParser().parseFromString(await response.text(),'image/svg+xml');if(request!==chartRequest)return;
+  const svg=document.importNode(xml.documentElement,true);svg.removeAttribute('width');svg.removeAttribute('height');svg.setAttribute('role','group');svg.setAttribute('aria-label',`${b.title}: ${svg.querySelectorAll('[id^="model-"]').length} named models`);$('#chart-surface').replaceChildren(svg);
+  const referenceValue=svg.dataset.referenceValue;
+  const figureBenchmark=referenceValue==='success_rate'?{...b,metric:'Success rate (%)'}:b;
+  const figureRows=referenceValue==='success_rate'
+   ? b.rows.map(row=>({...row,value:row.success_rate}))
+   : b.rows;
+  function clearHighlight(){
+   svg.classList.remove('has-highlight');
+   svg.querySelectorAll('.highlight-model').forEach(group=>group.classList.remove('highlight-model'));
+   hideChartTooltip();
+  }
+  figureRows.forEach((row,index)=>svg.querySelectorAll(`#model-${index},#marker-${index}`).forEach(group=>{
+   group.setAttribute('role','button');group.setAttribute('tabindex','0');group.setAttribute('aria-label',`${row.model}: ${formatResult(row)} ${figureBenchmark.metric}; model size ${row.reported_size_b===null?'not supplied':row.reported_size_b.toFixed(1)+' billion'}`);
+   function highlight(event){
+    clearHighlight();
+    svg.classList.add('has-highlight');
+    svg.querySelectorAll(`#model-${index},#marker-${index}`).forEach(match=>match.classList.add('highlight-model'));
+    showChartTooltip(event,group,figureBenchmark,row);
+   }
+   group.addEventListener('pointerenter',highlight);
+   group.addEventListener('pointermove',event=>{if(tooltipTarget===group)positionChartTooltip(event,group);});
+   group.addEventListener('pointerleave',clearHighlight);
+   group.addEventListener('focus',highlight);
+   group.addEventListener('blur',clearHighlight);
+   group.addEventListener('click',highlight);
+   group.addEventListener('keydown',event=>{
+    if(event.key==='Enter'||event.key===' '){event.preventDefault();highlight(event);}
+   });
+  }));
+  if(innerWidth<700&&!surface.hidden)surface.scrollLeft=(surface.scrollWidth-surface.clientWidth)/2;
+ }catch(error){if(request===chartRequest)notice('The figure is available, but its interactive labels could not be loaded.');}
+}
+whenNearViewport($('#benchmarks'), () => {
+ fetch('assets/data/benchmarks.json').then(response=>{if(!response.ok)throw new Error('Chart source unavailable');return response.json();}).then(data=>{
+  benchmarkData=data;data.benchmarks.forEach(b=>{
+   const button=document.createElement('button');button.id='benchmark-tab-'+b.id;button.dataset.benchmark=b.id;button.setAttribute('role','tab');button.setAttribute('aria-controls','benchmark-grid');
+   const headline=benchmarkHeadline(b);
+   button.innerHTML=`<span>${b.title}</span><strong>${formatValue(headline.value)}${headline.percent?'<small>%</small>':''}</strong>`+(b.summary_note?`<small class="benchmark-summary-note">${b.summary_note}</small>`:'');
+   if(b.summary_note)button.setAttribute('aria-label',benchmarkSummaryText(b));
+   button.addEventListener('click',()=>renderCharts(b.id));$('#benchmark-selector').append(button);
+  });renderCharts();
+ }).catch(()=>{notice('The benchmark source could not be loaded. Please reload the page.');$('#benchmark-grid').innerHTML='<img class="full-width" src="assets/charts/benchmark-overview-labeled.svg" alt="Benchmark overview">';});
+});
 
 // Muted small-window playback is automatic while a preview is visible.
 const previewVisibility=new Map();
-function resumeVisiblePreviews(){if(document.hidden||modal.open||reducedMotion.matches)return;previewVisibility.forEach((visible,video)=>{if(visible&&!video.hidden&&video.getClientRects().length)play(video);});}
-const previewObserver=new IntersectionObserver(entries=>{entries.forEach(entry=>{previewVisibility.set(entry.target,entry.isIntersecting);if(!entry.isIntersecting||modal.open||document.hidden||reducedMotion.matches)entry.target.pause();else play(entry.target);});},{threshold:.2});
-function observePreview(video){video.muted=true;video.loop=true;video.playsInline=true;video.autoplay=!reducedMotion.matches;video.addEventListener('play',()=>{if(modal.open)video.pause();});previewObserver.observe(video);}
-$$('.teaser-video').forEach(observePreview);observePreview($('#sequence-video'));observePreview($('#quality-stage-video'));
+function canPreview(video){return !document.hidden&&!modal.open&&!reducedMotion.matches&&!video.hidden&&video.getClientRects().length;}
+function resumeVisiblePreviews(){previewVisibility.forEach((visible,video)=>{if(visible&&canPreview(video))play(video);});}
+const previewObserver=new IntersectionObserver(entries=>{entries.forEach(entry=>{previewVisibility.set(entry.target,entry.isIntersecting);if(entry.isIntersecting&&entry.target.preload==='auto')deferLoad(entry.target);if(!entry.isIntersecting||!canPreview(entry.target))entry.target.pause();else play(entry.target);});},{threshold:.2});
+function observePreview(video){muteByDefault(video);video.loop=true;video.playsInline=true;video.autoplay=!video.classList.contains('teaser-video')&&!reducedMotion.matches;video.addEventListener('play',()=>{if(!canPreview(video))video.pause();});previewObserver.observe(video);}
+$$('.teaser-video').forEach(video => {
+ if (!document.documentElement.classList.contains('cinematic')) {
+  video.poster = video.dataset.poster;
+  observePreview(video);
+ }
+});observePreview($('#sequence-video'));
 $$('.generalization-grid video').forEach(observePreview);
 $$('[data-teaser-index]').forEach(button=>button.addEventListener('click',()=>{
  const index=Number(button.dataset.teaserIndex);$$('[data-teaser-index]').forEach(b=>{const active=b===button;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));});
- $$('.teaser-cell').forEach((cell,i)=>{cell.classList.toggle('mobile-active',i===index);const video=cell.querySelector('video');if(i!==index)video.pause();else if(!reducedMotion.matches)play(video);});
+ $$('.teaser-cell').forEach((cell,i)=>{const active=i===index;cell.classList.toggle('is-active',active);cell.hidden=!active;const video=cell.querySelector('video');if(!active)video.pause();else if(!reducedMotion.matches&&!modal.open&&!document.hidden)play(video);});
 }));
-const taskIds=['pick-place','spray-bottle','material-loading','laundry','optical-module'];
-$('#evaluation-grid').classList.toggle('five-clips',taskIds.length===5);
-taskIds.forEach(id=>{
- const clip=clips[id];const button=document.createElement('button');button.className='task-card';button.dataset.video=id;button.setAttribute('aria-label','Expand '+clip.title);
- button.innerHTML=`<div class="task-picture"><video class="inline-preview" poster="${picture(id)}" muted loop playsinline preload="none" aria-label="${clip.title}"><source data-src="${movie(id)}" type="video/mp4"></video><span class="task-category">${clip.category}</span><span class="task-play" aria-hidden="true">↗</span></div><div class="task-caption"><div><h3>${clip.title}</h3>${clip.instruction?`<p class="task-instruction">${instructionHtml(clip.instruction)}</p>`:''}</div></div>`;button.querySelector('.task-picture').append(recordingTag(id));$('#evaluation-grid').append(button);observePreview(button.querySelector('video'));
+$('.teaser-tabs').addEventListener('keydown',event=>{
+ const buttons=$$('[data-teaser-index]');const index=buttons.indexOf(document.activeElement);if(index<0)return;let next=index;
+ if(event.key==='ArrowRight')next=(index+1)%buttons.length;else if(event.key==='ArrowLeft')next=(index+buttons.length-1)%buttons.length;else if(event.key==='Home')next=0;else if(event.key==='End')next=buttons.length-1;else return;
+ event.preventDefault();buttons[next].focus();buttons[next].click();
 });
-// Labels written into the HTML (teaser, tea stages) follow the clip table above
-$$('[data-recording]').forEach(el=>{if(el.classList.contains('speed-tag'))setRecordingTag(el,el.dataset.recording);else el.textContent=recording(clips[el.dataset.recording])||'Speed not labeled';});
-// Every other video gets the same on-video tag
-$$('.generalization-grid [data-video]').forEach(b=>b.append(recordingTag(b.dataset.video)));
-let activeSequence='tea-sequence';
-const sequenceTag=recordingTag(activeSequence);$('.long-horizon-screen').append(sequenceTag);
-$$('[data-sequence]').forEach(button=>button.addEventListener('click',()=>{
- $$('[data-sequence]').forEach(b=>{const active=b===button;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));});activeSequence=button.dataset.sequence;setVideo($('#sequence-video'),activeSequence,true);setRecordingTag(sequenceTag,activeSequence);
-}));
-$('#sequence-expand').addEventListener('click',()=>openVideo(activeSequence,$('#sequence-expand')));
+// Real-world clips and their gallery controls are initialized by real-world.js.
 
-// Three sources stay visible together. The wall is illustrative, not a statistical diversity score.
-const sources={
- robot:{title:'Robot trajectories',kicker:'RECORDED INTERACTION',scale:'10K h',scaleNote:'real + simulation',color:'#4977b1',description:'Diverse robot embodiments and workspaces, with directly recorded manipulation behavior.',tags:['Robots & end effectors','Workspaces','Manipulation'],source:'Presentation, slides 7–8',generated:false},
- human:{title:'Human videos',kicker:'EGOCENTRIC ACTIVITY',scale:'10K h',scaleNote:'human data',color:'#8766b1',description:'First-person activities spanning tools, everyday objects, and a wide range of environments.',tags:['Activities & tools','Environments','Hand motion'],source:'Presentation, slides 7–8',generated:false},
- image:{title:'Image-derived targets',kicker:'CONSTRUCTED SUPERVISION',scale:'15M',scaleNote:'source images',color:'#ac7c35',description:'Scene and object coverage illustrated through constructed robot-motion targets over still images.',tags:['Objects & layouts','Viewpoints','Spatial supervision'],source:'Presentation, slides 9–10',generated:true}
-};
-Object.entries(sources).forEach(([id,data])=>{
- const card=document.createElement('article');card.className='source-summary';card.style.setProperty('--source-color',data.color);
- const title=id==='robot'?'Robot data':id==='human'?'Human data':'Vision–action data';
- card.innerHTML=`<div class="source-summary-title"><h3>${title}</h3><strong>${data.scale}<small>${data.scaleNote}</small></strong></div><p>${data.description}</p>`;$('#diversity-grid').append(card);
+const dataTabs = $$('.data-tabs [role="tab"]');
+dataTabs.forEach(tab => {
+ tab.addEventListener('click', () => {
+  dataTabs.forEach(otherTab => {
+   const active = otherTab === tab;
+   otherTab.setAttribute('aria-selected', String(active));
+   otherTab.tabIndex = active ? 0 : -1;
+   document.getElementById(otherTab.getAttribute('aria-controls')).hidden = !active;
+  });
+ });
 });
 
-// Every source shares a full-pipeline overview and numbered processing steps.
-const processingPipelines={
- image:{title:'Vision–action supervision',overview:null,steps:[
-  {id:'overview',title:'Full pipeline',url:'assets/figures/vision-action-pipeline.svg',kind:'Pipeline overview'},
-  {id:'original',title:'Input image',asset:'image-original',kind:'Observation'},
-  {id:'geometry',title:'Recover geometry',asset:'image-geometry',kind:'Geometry'},
-  {id:'objects',title:'Identify objects',asset:'image-objects',kind:'Annotations'},
-  {id:'spatial',title:'Ground the task',asset:'image-spatial',kind:'Spatial grounding'},
-  {id:'actions',title:'Construct motion targets',asset:'image-actions',video:'image-actions',kind:'Generated supervision'}]},
- robot:{title:'Robot data processing',overview:'quality-robot-overview',steps:[
-  {id:'overview',title:'Full pipeline',asset:'quality-robot-overview',kind:'Pipeline overview'},
-  {id:'format',title:'Data format unification',asset:'quality-robot-format'},
-  {id:'video',title:'Video data improvement',asset:'quality-robot-video'},
-  {id:'calibration',title:'Camera calibration',asset:'quality-robot-calibration'},
-  {id:'tcp',title:'Robot & TCP alignment',asset:'quality-robot-tcp'},
-  {id:'motion',title:'Motion data repair',asset:'quality-robot-motion'},
-  {id:'gripper',title:'Gripper value unification',asset:'quality-robot-gripper'},
-  {id:'language',title:'Instruction–video consistency',asset:'quality-robot-language'},
-  {id:'invalid',title:'Invalid-data flagging',asset:'quality-robot-invalid'},
-  {id:'redundancy',title:'Redundant segment filtering',asset:'quality-robot-redundancy'}]},
- human:{title:'Human video processing',overview:'quality-human-overview',steps:[
-  {id:'overview',title:'Full pipeline',asset:'quality-human-overview',kind:'Pipeline overview'},
-  {id:'reconstruct',title:'3D reconstruction',asset:'quality-human-reconstruct'},
-  {id:'curate',title:'Motion curation',asset:'quality-human-curate'},
-  {id:'language',title:'Language grounding',asset:'quality-human-language'},
-  {id:'align',title:'Aligned episodes',asset:'quality-human-align'}]}
-};
-const qualityTag=recordingTag();$('.quality-stage-main').append(qualityTag);
-let activeQuality='image',activeQualityStep='overview';
-function getQualityStage(){return processingPipelines[activeQuality].steps.find(s=>s.id===activeQualityStep);}
-function showQualityStep(id){
- const pipeline=processingPipelines[activeQuality],step=pipeline.steps.find(s=>s.id===id);if(!step)return;activeQualityStep=id;
- $('#pipeline-return').hidden=id==='overview';$('.quality-stage-layout').classList.toggle('wide-pipeline-overview',id==='overview');
- $$('[data-quality-step]').forEach(button=>{const active=button.dataset.qualityStep===id;button.classList.toggle('active',active);button.setAttribute('aria-pressed',String(active));});
- $('.quality-stage-main').classList.toggle('has-video',Boolean(step.video));setRecordingTag(qualityTag,step.video||'');
- const video=$('#quality-stage-video');video.pause();video.hidden=!step.video;$('#quality-stage-picture-button').hidden=Boolean(step.video);$('#quality-video-expand').hidden=!step.video;
- if(step.video){if(!video.getAttribute('src'))video.src=movie(step.video);play(video);}else{$('#quality-stage-picture').src=step.url||picture(step.asset);$('#quality-stage-picture').alt=step.title;}
+function initDataVideoWall(area) {
+ const kind = area.dataset.videoWall;
+ const wall = area.querySelector('.data-video-wall-scroll');
+ const previous = area.querySelector('[data-wall-direction="previous"]');
+ const next = area.querySelector('[data-wall-direction="next"]');
+ function syncArrows() {
+  const remaining = wall.scrollWidth - wall.clientWidth;
+  previous.disabled = wall.scrollLeft <= 1;
+  next.disabled = wall.scrollLeft >= remaining - 1;
+ }
+ for (const [arrow, direction] of [[previous, -1], [next, 1]]) {
+  arrow.addEventListener('click', () => wall.scrollBy({
+   left: direction * wall.clientWidth * .8,
+   behavior: reducedMotion.matches ? 'instant' : 'smooth'
+  }));
+ }
+ wall.addEventListener('scroll', syncArrows, {passive: true});
+ new ResizeObserver(syncArrows).observe(wall);
+ fetch(`assets/data/${kind}-data-wall.json`, {cache: 'no-cache'}).then(response => {
+  if (!response.ok) throw new Error('Episode previews unavailable');
+  return response.json();
+ }).then(rows => {
+  const previewAspect = clip => {
+   const frame = clip.crop || clip;
+   return frame.width / frame.height;
+  };
+  const aspectSums = rows.map(tiles => tiles.reduce((total, clip) => total + previewAspect(clip), 0));
+  const targetAspect = Math.min(...aspectSums);
+  rows.forEach((tiles, index) => {
+   const row = document.createElement('div');
+   row.className = 'data-video-wall-row';
+   row.style.setProperty('--data-video-wall-row-scale', targetAspect / aspectSums[index]);
+   tiles.forEach(clip => {
+    const id = kind + '-wall-' + clip.id;
+    const title = clip.title || `${clip.dataset} · ${clip.embodiment}`;
+    const environment = clip.environment === 'Sim' ? 'Simulation' : 'Real robot';
+    const calibration = kind === 'robot' && ['automatic', 'manual'].includes(clip.calibration)
+     ? 'Auto-calibrated camera'
+     : null;
+    const kicker = kind === 'robot' ? environment : kind === 'imageact' ? 'ImageAct · Constructed supervision' : 'Human data';
+    clips[id] = {title, asset: kind + '-wall/' + clip.id, revision: clip.revision, hasPoster: kind !== 'human'};
+    const tile = document.createElement('button');
+    tile.type = 'button';
+    tile.className = 'data-video-wall-tile';
+    tile.style.setProperty('--data-video-wall-aspect', previewAspect(clip));
+    tile.setAttribute('aria-label', kind === 'imageact' ? `Play ${title}` : `Play ${title} episode excerpt (${[kicker, calibration].filter(Boolean).join(', ')})`);
+    const video = document.createElement('video');
+    video.width = clip.width;
+    video.height = clip.height;
+    video.preload = kind === 'robot' ? 'none' : 'auto';
+    video.setAttribute('aria-hidden', 'true');
+    const source = document.createElement('source');
+    source.dataset.src = movie(id);
+    source.type = 'video/mp4';
+    video.append(source);
+    tile.append(video);
+    if (kind === 'robot') {
+     video.poster = picture(id);
+     const caption = document.createElement('span');
+     caption.className = 'robot-wall-caption';
+     caption.setAttribute('aria-hidden', 'true');
+     for (const [className, text] of [
+      ['robot-wall-environment', environment],
+      ['robot-wall-dataset', clip.dataset],
+      ['robot-wall-embodiment', clip.embodiment],
+      ['robot-wall-calibration', calibration],
+     ]) {
+      if (!text) continue;
+      const label = document.createElement('span');
+      label.className = className;
+      label.textContent = text;
+      caption.append(label);
+     }
+     tile.append(caption);
+    } else if (kind === 'imageact') {
+     video.poster = picture(id);
+     const {x, y, width, height} = clip.crop;
+     video.style.width = `${100 * clip.width / width}%`;
+     video.style.height = `${100 * clip.height / height}%`;
+     video.style.left = `${-100 * x / width}%`;
+     video.style.top = `${-100 * y / height}%`;
+    }
+    tile.addEventListener('click', () => {
+     startModal(tile, title, kicker, clip.hideCaptionStrip);
+     if (calibration) {
+      const note = document.createElement('small');
+      note.className = 'robot-calibration-label';
+      note.textContent = ` (${calibration})`;
+      $('#media-title').append(note);
+     }
+     $('#modal-video').hidden = false;
+     setVideo($('#modal-video'), id, true);
+    });
+    row.append(tile);
+    observePreview(video);
+   });
+   wall.append(row);
+  });
+  syncArrows();
+ }).catch(() => {
+  wall.textContent = 'Episode previews are temporarily unavailable.';
+ });
 }
-function selectQuality(id){
- activeQuality=id;const pipeline=processingPipelines[id];$$('[data-quality]').forEach(button=>{const active=button.dataset.quality===id;button.classList.toggle('active',active);button.setAttribute('aria-selected',String(active));button.tabIndex=active?0:-1;});$('#quality-panel').setAttribute('aria-labelledby','quality-tab-'+id);$('#quality-heading').textContent=pipeline.title;
- const selector=$('#quality-stage-selector');selector.replaceChildren();selector.hidden=false;
- pipeline.steps.forEach((stage,index)=>{const button=document.createElement('button');button.dataset.qualityStep=stage.id;button.innerHTML=`<span>${index===0?'◎':String(index).padStart(2,'0')}</span>${stage.title}`;button.addEventListener('click',()=>showQualityStep(stage.id));selector.append(button);});
- showQualityStep('overview');
-}
-$$('[data-quality]').forEach(button=>button.addEventListener('click',()=>selectQuality(button.dataset.quality)));
-$('#pipeline-return').addEventListener('click',()=>showQualityStep('overview'));
-$('#quality-stage-picture-button').addEventListener('click',()=>{const stage=getQualityStage();openPicture(stage.url||picture(stage.asset),stage.title,'',$('#quality-stage-picture-button'),stage.kind||'PROCESSING DETAIL');});
-selectQuality('image');
+$$('[data-video-wall]').forEach(area => whenNearViewport(area, () => initDataVideoWall(area)));
 
 // Native dialog for source figures, plots, samples, and research clips.
-function startModal(trigger,title,kicker,caption){
- modalTrigger=trigger;pauseAll();
+function startModal(trigger,title,kicker,hideCaptionStrip=false){
+ modalTrigger=trigger;hideChartTooltip();pauseAll();
+ modal.classList.toggle('imageact-preview-dialog', Boolean(trigger.closest('[data-video-wall="imageact"]')));
+ modal.classList.toggle('hide-caption-strip', hideCaptionStrip);
  $('#media-title').textContent=title;$('#media-kicker').textContent=kicker;
- $('#modal-video').hidden=true;$('#modal-picture').hidden=true;$('#modal-gallery').hidden=true;$('#modal-gallery').replaceChildren();
- $('#modal-meta').hidden=true;$$('.modal-step').forEach(b=>b.hidden=true);modalGroup=[];modalTag.hidden=true;
- document.body.classList.add('dialog-open');if(!modal.open)modal.showModal();
-}
-// Clips opened from a set (task grid, teaser, tea stages, tea variants) can be stepped through in the viewer
-let modalGroup=[],modalIndex=0;
-const modalTag=recordingTag();$('.modal-stage').append(modalTag);
-function groupFor(id,trigger){
- if(trigger?.closest?.('#evaluation-grid'))return taskIds;
- if(trigger?.closest?.('.teaser-grid'))return $$('.teaser-cell').map(b=>b.dataset.video);
- if(trigger?.closest?.('.generalization-grid'))return $$('.generalization-grid [data-video]').map(b=>b.dataset.video);
- if(trigger?.id==='sequence-expand')return $$('[data-sequence]').map(b=>b.dataset.sequence);
- return [id];
-}
-function showClip(id){
- const clip=clips[id];if(!clip)return;
- const rec=recording(clip);
- $('#media-title').textContent=clip.title;
- $('#media-kicker').textContent=clip.generated?'GENERATED SUPERVISION':clip.sound?'DEMO VIDEO · WITH SOUND':(rec?rec.toUpperCase():'REAL-ROBOT FOOTAGE');
- const video=$('#modal-video');video.hidden=false;video.muted=!clip.sound;setVideo(video,id,true);setRecordingTag(modalTag,id);
- $('#modal-instruction').innerHTML=clip.instruction?instructionHtml(clip.instruction):'';
- $('#modal-recording').textContent=clip.generated?'Constructed supervision, not a real robot rollout.':'';
- $('#modal-count').textContent=modalGroup.length>1?`${modalIndex+1} / ${modalGroup.length}`:'';
- $('#modal-meta').hidden=!(clip.instruction||clip.generated||modalGroup.length>1);
-}
-function stepClip(delta){
- if(modalGroup.length<2)return;modalIndex=(modalIndex+delta+modalGroup.length)%modalGroup.length;showClip(modalGroup[modalIndex]);
+ $('#modal-video').hidden=true;$('#modal-picture').hidden=true;
+ document.body.classList.add('dialog-open');modal.showModal();
 }
 function openVideo(id,trigger){
- if(!clips[id])return;
- startModal(trigger,clips[id].title,'','');
- modalGroup=groupFor(id,trigger);modalIndex=Math.max(0,modalGroup.indexOf(id));
- $$('.modal-step').forEach(b=>b.hidden=modalGroup.length<2);
- showClip(id);
-}
-$$('.modal-step').forEach(b=>b.addEventListener('click',()=>stepClip(Number(b.dataset.step))));
-modal.addEventListener('keydown',event=>{
- if(event.target.closest?.('input,select,textarea'))return;
- if(event.key==='ArrowLeft'){event.preventDefault();stepClip(-1);}
- if(event.key==='ArrowRight'){event.preventDefault();stepClip(1);}
-});
-function openPicture(src,title,caption,trigger,kicker='SOURCE FIGURE'){
- startModal(trigger,title,kicker,caption);$('#modal-picture').hidden=false;$('#modal-picture').src=src;$('#modal-picture').alt=title;
+ const clip=clips[id];if(!clip)return;
+ startModal(trigger,clip.title,clip.generated?'GENERATED SUPERVISION':clip.speed||'REAL-ROBOT RESEARCH FOOTAGE');
+ $('#modal-video').hidden=false;setVideo($('#modal-video'),id,true);
 }
 document.addEventListener('click',event=>{
  const videoButton=event.target.closest('[data-video]');if(videoButton){openVideo(videoButton.dataset.video,videoButton);return;}
- const sample=event.target.closest('[data-sample]');if(sample){const source=sources[sample.dataset.source];openPicture(picture(sample.dataset.sample),source.title+' / illustrative sample',`Cropped from ${source.source}. ${source.generated?'Constructed supervision visualization, not a real robot execution.':'Recorded-data illustration from the presentation.'} This is not a randomly selected sample.`,sample,source.generated?'CONSTRUCTED SUPERVISION':'RECORDED DATA EXAMPLE');return;}
- const gallery=event.target.closest('[data-source-gallery]');if(gallery){const id=gallery.dataset.sourceGallery;const source=sources[id];startModal(gallery,source.title+' / sample gallery','ILLUSTRATIVE DATA COVERAGE',`${source.source}. Selected crops from supplied figures, not statistical samples. ${source.generated?'These are constructed action-supervision visualizations.':''}`);$('#modal-gallery').hidden=false;$('#modal-gallery').className='modal-samples';for(let i=1;i<=12;i++){const f=document.createElement('figure');f.innerHTML=`<img src="${picture(`diversity-${id}-${String(i).padStart(2,'0')}`)}" alt="${source.title} example ${i}" width="400" height="300">`;$('#modal-gallery').append(f);}return;}
 });
 $('#close-media').addEventListener('click',()=>modal.close());
 modal.addEventListener('click',event=>{if(event.target!==modal)return;const r=modal.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)modal.close();});
@@ -261,7 +399,7 @@ const navToggle=$('.mobile-nav-toggle');const nav=$('#navigation-links');const f
 function closeNav(){nav.classList.remove('open');floatingToc.classList.remove('open');navToggle.setAttribute('aria-expanded','false');navToggle.setAttribute('aria-label','Open navigation');}
 navToggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');floatingToc.classList.toggle('open',open);navToggle.setAttribute('aria-expanded',String(open));navToggle.setAttribute('aria-label',open?'Close navigation':'Open navigation');});
 nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeNav));document.addEventListener('keydown',event=>{if(event.key==='Escape')closeNav();});
-const sectionMap=[['top','#top'],['abstract','#top'],['benchmarks','#benchmarks'],['real-world','#real-world'],['diversity','#diversity'],['method','#method'],['quality','#method'],['model-architecture','#method'],['limitations','#limitations'],['citation','#citation']];
+const sectionMap=[['top','#top'],['abstract','#top'],['benchmarks','#benchmarks'],['real-world','#real-world'],['diversity','#diversity'],['citation','#citation']];
 let navFrame=null;
 function updateNav(){navFrame=null;let current=null;sectionMap.forEach(([id,hash])=>{if(document.getElementById(id).getBoundingClientRect().top<=Math.min(220,innerHeight*.25))current=hash;});if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)current='#citation';const activeSection=document.querySelector(current||'#top');const band=activeSection?.closest('.section-band,.tinted-section,.introduction-band,.paper-footer');if(band)floatingToc.style.setProperty('--toc-surface',getComputedStyle(band).backgroundColor);nav.querySelectorAll('a').forEach(link=>{const active=link.hash===current;link.classList.toggle('active',active);if(active)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current');});}
 function scheduleNav(){if(navFrame===null)navFrame=requestAnimationFrame(updateNav);}
@@ -269,7 +407,7 @@ addEventListener('scroll',scheduleNav,{passive:true});addEventListener('resize',
 
 // The left contents panel becomes a small dismissible drawer on narrow screens.
 document.addEventListener('click',event=>{if(innerWidth<1200&&nav.classList.contains('open')&&!floatingToc.contains(event.target)&&!navToggle.contains(event.target))closeNav();});
-addEventListener('resize',()=>{if(innerWidth>=1200)closeNav();});
+addEventListener('resize',()=>{if(innerWidth>=(document.documentElement.classList.contains('cinematic')?1000:1200))closeNav();});
 
 // The private HTTP preview uses a gesture-triggered fallback when Clipboard API is unavailable.
 const copyBibtexButton=$('#copy-bibtex');

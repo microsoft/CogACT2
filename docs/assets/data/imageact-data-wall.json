@@ -1,0 +1,218 @@
+[
+  [
+    {
+      "id": "s3_0014",
+      "width": 640,
+      "height": 576,
+      "revision": "56d9e6022794",
+      "title": "Touch the surface of a pan",
+      "hideCaptionStrip": true,
+      "crop": {
+        "x": 32,
+        "y": 0,
+        "width": 578,
+        "height": 480
+      }
+    },
+    {
+      "id": "s0_0027",
+      "width": 640,
+      "height": 576,
+      "revision": "3ba9ea474544",
+      "title": "Touch the garden fountain",
+      "hideCaptionStrip": true,
+      "crop": {
+        "x": 0,
+        "y": 44,
+        "width": 640,
+        "height": 436
+      }
+    },
+    {
+      "id": "s2_0085",
+      "width": 640,
+      "height": 576,
+      "revision": "8bd45f649a17",
+      "title": "Pick up an item from a workbench",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 640,
+        "height": 480
+      }
+    },
+    {
+      "id": "s0_0044",
+      "width": 640,
+      "height": 576,
+      "revision": "29b70ccacfc3",
+      "title": "Rotate an object on the tabletop",
+      "crop": {
+        "x": 134,
+        "y": 0,
+        "width": 368,
+        "height": 480
+      }
+    },
+    {
+      "id": "s2_0050",
+      "width": 640,
+      "height": 576,
+      "revision": "532da01d0328",
+      "title": "Push an object near a bathroom sink",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 640,
+        "height": 480
+      }
+    },
+    {
+      "id": "s0_0076",
+      "width": 640,
+      "height": 576,
+      "revision": "0e4279c4fa54",
+      "title": "Touch the toy shelf",
+      "hideCaptionStrip": true,
+      "crop": {
+        "x": 0,
+        "y": 30,
+        "width": 640,
+        "height": 420
+      }
+    },
+    {
+      "id": "s1_0099",
+      "width": 640,
+      "height": 576,
+      "revision": "df60d73573ac",
+      "title": "Reach toward a desk display",
+      "crop": {
+        "x": 34,
+        "y": 0,
+        "width": 572,
+        "height": 480
+      }
+    },
+    {
+      "id": "s3_0118",
+      "width": 640,
+      "height": 576,
+      "revision": "11dacf304012",
+      "title": "Pick up an item from a shelf",
+      "crop": {
+        "x": 62,
+        "y": 0,
+        "width": 512,
+        "height": 480
+      }
+    }
+  ],
+  [
+    {
+      "id": "s2_0107",
+      "width": 640,
+      "height": 576,
+      "revision": "3101994c5920",
+      "title": "Approaching a target in a living room",
+      "crop": {
+        "x": 6,
+        "y": 0,
+        "width": 630,
+        "height": 480
+      }
+    },
+    {
+      "id": "s2_0079",
+      "width": 640,
+      "height": 576,
+      "revision": "67b4135a256f",
+      "title": "Motion in front of a bookshelf",
+      "crop": {
+        "x": 46,
+        "y": 0,
+        "width": 548,
+        "height": 480
+      }
+    },
+    {
+      "id": "s1_0066",
+      "width": 640,
+      "height": 576,
+      "revision": "ff371622135f",
+      "title": "Touch the bottles on the counter",
+      "hideCaptionStrip": true,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 640,
+        "height": 480
+      }
+    },
+    {
+      "id": "s0_0048",
+      "width": 640,
+      "height": 576,
+      "revision": "6741a1587919",
+      "title": "Approach to the washing machine",
+      "crop": {
+        "x": 38,
+        "y": 0,
+        "width": 562,
+        "height": 480
+      }
+    },
+    {
+      "id": "s0_0089",
+      "width": 640,
+      "height": 576,
+      "revision": "9b53fc542c3f",
+      "title": "Approach to the sink",
+      "crop": {
+        "x": 60,
+        "y": 0,
+        "width": 526,
+        "height": 480
+      }
+    },
+    {
+      "id": "s1_0032",
+      "width": 640,
+      "height": 576,
+      "revision": "e92be3b7db24",
+      "title": "Free movement in a hallway",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 640,
+        "height": 480
+      }
+    },
+    {
+      "id": "s0_0036",
+      "width": 640,
+      "height": 576,
+      "revision": "e0713ad49402",
+      "title": "Push against a kitchen cabinet",
+      "crop": {
+        "x": 74,
+        "y": 0,
+        "width": 494,
+        "height": 480
+      }
+    },
+    {
+      "id": "s3_0094",
+      "width": 640,
+      "height": 576,
+      "revision": "29e1014d2635",
+      "title": "Motion over a stovetop",
+      "crop": {
+        "x": 0,
+        "y": 20,
+        "width": 640,
+        "height": 440
+      }
+    }
+  ]
+]

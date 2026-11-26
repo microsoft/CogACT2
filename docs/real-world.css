@@ -1,0 +1,165 @@
+/* One column, shared panel padding and aligned media edges.
+   Colors and typography continue to come from paper.css and cinematic.css. */
+#real-world{--rw-padding:24px;--rw-gap:16px;--rw-radius:16px}
+/* Inherit .page-width so the panels align with the benchmark and data sections. */
+.cinematic #real-world>.paper-section{padding-block:80px}
+#real-world .section-heading{max-width:none;margin-bottom:36px}
+#real-world .section-heading h2{font-size:clamp(32px,4vw,52px)}
+#real-world .realworld-subheading{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:48px;margin-bottom:16px}
+#real-world .realworld-subheading h3{margin:0;font-size:clamp(22px,2vw,26px);line-height:1.25;letter-spacing:-.03em}
+#real-world .realworld-gallery,#real-world .realworld-long,#real-world .realworld-generalization{margin-top:40px}
+#real-world .realworld-diverse{margin-top:0}
+#real-world .diverse-task-grid{
+ display:grid;
+ grid-template-columns:repeat(3,minmax(0,1fr));
+ gap:var(--rw-gap);
+}
+#real-world .diverse-task-grid>.task-card{align-self:start;min-width:0}
+#real-world #long-horizon-title small{font-size:.64em;font-weight:400;color:var(--body);letter-spacing:0}
+#real-world .realworld-panel{margin:0;padding:var(--rw-padding);border:1px solid var(--line);border-radius:var(--rw-radius);background:var(--soft);min-width:0}
+#real-world .realworld-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+
+/* Long-horizon execution uses the same header and frame as the galleries. */
+#real-world .long-horizon-screen{width:100%;aspect-ratio:16/9;max-height:min(76dvh,780px);border-radius:10px}
+#real-world .long-horizon-screen video{width:100%;height:100%;max-height:inherit;object-fit:contain}
+#real-world .sequence-footer{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 16px;margin-top:14px}
+#real-world .sequence-footer h4{margin:0;font:500 18px/1.4 var(--font);letter-spacing:-.02em;color:var(--ink)}
+
+/* Shared video cards keep their captions outside the picture. */
+#real-world .task-card{border:0;border-radius:0;background:transparent;overflow:visible}
+#real-world .task-picture{border:1px solid var(--line);border-radius:10px;box-shadow:none;transition:border-color .15s}
+#real-world .task-picture video{aspect-ratio:16/9;height:100%;object-fit:contain;pointer-events:none;border-radius:0;transform:none}
+#real-world .task-card:hover .task-picture{border-color:var(--muted)}
+#real-world .task-card:focus-visible{outline-offset:-3px;border-radius:10px}
+#real-world .task-caption{position:static;inset:auto;display:block;padding:12px 0 0;background:none;border-radius:0;pointer-events:auto}
+#real-world .task-caption h3{color:var(--ink);font-size:17px;line-height:1.4}
+#real-world .task-metadata{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin-top:6px;color:var(--muted);font:11px/1.6 var(--mono)}
+#real-world .task-playback{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;text-align:left;text-transform:none;white-space:normal}
+#real-world .task-robot{color:var(--body);font-weight:650}
+#real-world .task-robot+span::before{content:'·';margin-right:7px}
+#real-world .sequence-footer .task-robot{font:650 11px/1.6 var(--mono)}
+#real-world .scene-caption-heading,#real-world .comparison-caption-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#real-world .scene-open,#real-world .comparison-open{flex-shrink:0;font-size:18px;line-height:1;color:var(--muted)}
+#real-world .task-card:hover :is(.scene-open,.comparison-open){color:var(--red)}
+
+/* Generalization: one mode switch, one compact action row, three recordings. */
+#real-world .generalization-switch{
+ display:grid;
+ grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);
+ gap:8px;
+ width:min(100%,560px);
+ margin-bottom:16px;
+}
+#real-world .generalization-switch>button{
+ min-width:0;
+ min-height:52px;
+ padding:10px 16px;
+ border:1px solid var(--muted);
+ border-radius:10px;
+ background:var(--soft);
+ color:var(--ink);
+ font-size:clamp(13px,1.4vw,16px);
+ font-weight:650;
+ line-height:1.3;
+ transition:border-color .15s,background-color .15s,color .15s;
+}
+#real-world .generalization-switch>button[aria-selected="false"]:hover:enabled{background:#25364a;border-color:#a1b6cb}
+#real-world .generalization-switch>button[aria-selected="true"]{background:#334a62;border-color:#7896b4}
+#real-world .generalization-switch>button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+#real-world .generalization-switch>button:disabled,#real-world .generalization-action-nav>button:disabled{opacity:.5;cursor:progress}
+#real-world .comparison-toolbar{display:flex;align-items:center;gap:16px;padding-bottom:16px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+#real-world .generalization-action-nav{display:flex;flex:1;min-width:0;gap:4px;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain}
+#real-world .generalization-action-nav::-webkit-scrollbar{display:none}
+#real-world .generalization-action-nav>button{flex:1;min-height:44px;padding:8px 10px;border:1px solid transparent;border-radius:8px;background:transparent;color:var(--muted);font-size:13px;line-height:1.35;white-space:nowrap;text-align:center;transition:background .15s,color .15s}
+#real-world .generalization-action-nav>button.active{background:#ef6f8810;border-color:#ef6f8838;color:var(--ink)}
+#real-world .generalization-action-nav>button:hover{background:#ffffff05;color:var(--ink)}
+#real-world .generalization-action-nav>button:focus-visible{outline-offset:-3px}
+#real-world .comparison-replay{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;gap:6px;min-height:44px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--muted);font-size:12px}
+#real-world .comparison-replay>span:first-child{font-size:20px;line-height:1}
+#real-world .comparison-replay:hover{border-color:var(--muted);color:var(--ink)}
+#real-world .comparison-content{min-width:0}
+#real-world #generalization-grid{display:grid;margin:0;padding:0;border:0;gap:var(--rw-gap);grid-template-columns:repeat(3,minmax(0,1fr))}
+#real-world #generalization-grid .task-caption h5{margin:0;font:500 15px/1.4 var(--font);color:var(--ink)}
+#real-world .comparison-swipe-hint{display:none}
+
+/* Task galleries share the comparison grid's edges and spacing. */
+#real-world .scene-carousel {
+ position: relative;
+ container-type: inline-size;
+ --scene-width: calc((100% - var(--rw-gap)) / 2);
+ --scene-center: calc((100cqw - var(--rw-gap)) * 9 / 64);
+}
+#real-world .realworld-arrow {
+ position: absolute;
+ z-index: 2;
+ top: max(22px, var(--scene-center));
+ translate: 0 -50%;
+ display: grid;
+ place-items: center;
+ width: 44px;
+ height: 44px;
+ padding: 0;
+ border: 1px solid #ffffff75;
+ border-radius: 50%;
+ background: rgb(14 22 34 / .67);
+ backdrop-filter: blur(6px);
+ color: #fff;
+ font-size: 23px;
+ line-height: 1;
+ transition: background-color .15s, opacity .15s;
+}
+#real-world [data-scene-direction="previous"] { inset-inline-start: 5px; }
+#real-world [data-scene-direction="next"] { inset-inline-end: 5px; }
+#real-world .realworld-arrow:hover:not(:disabled),
+#real-world .realworld-arrow:focus-visible { background: rgb(14 22 34 / .92); }
+#real-world .realworld-arrow:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+#real-world .realworld-arrow:disabled { opacity: .35; pointer-events: none; }
+#real-world .scene-card-grid{display:flex;max-width:none;width:100%;margin:0;gap:var(--rw-gap);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0;overscroll-behavior-x:contain}
+#real-world .scene-card-grid::-webkit-scrollbar{display:none}
+#real-world .scene-card-grid>.task-card{flex:0 0 var(--scene-width);min-width:0;scroll-snap-align:start;scroll-snap-stop:always}
+#real-world .scene-card-grid .task-caption{min-height:82px}
+#real-world .scene-card-grid.is-dragging{scroll-snap-type:none;cursor:grabbing;user-select:none}
+#real-world .scene-card-grid.is-dragging .task-card{cursor:grabbing}
+#real-world .realworld-error{color:var(--body);padding-block:24px}
+
+/* Both dexterous demos fit side by side above the phone layout. */
+@media(min-width:701px){
+ #real-world .dexterous-carousel .realworld-arrow { display:none; }
+}
+@media(max-width:1000px){
+ #real-world{--rw-padding:20px;--rw-gap:12px}
+ #real-world #generalization-grid .task-playback{font-size:10px;gap:2px 6px}
+}
+@media(max-width:700px){
+ #real-world{--rw-padding:12px;--rw-radius:12px}
+ .cinematic #real-world>.paper-section{padding-block:56px}
+ #real-world .section-heading{margin-bottom:28px}
+ #real-world .section-heading h2{font-size:clamp(28px,7.4vw,36px)}
+ #real-world .realworld-subheading{align-items:flex-start;flex-direction:column;gap:12px;min-height:0;margin-bottom:14px}
+ #real-world .realworld-subheading h3{font-size:23px}
+ #real-world .realworld-gallery,#real-world .realworld-long,#real-world .realworld-generalization{margin-top:32px}
+ #real-world .realworld-diverse{margin-top:0}
+ #real-world .sequence-footer{margin-top:12px;gap:4px 12px}
+ #real-world .sequence-footer h4{font-size:16px}
+ #real-world .generalization-switch>button{padding-inline:8px}
+ #real-world .comparison-toolbar{gap:8px;padding-bottom:12px;margin-bottom:14px}
+ #real-world .generalization-action-nav>button{flex:0 0 auto;padding-inline:10px;font-size:12px}
+ #real-world .comparison-replay{width:44px;padding:0}
+ #real-world .replay-label{display:none}
+ #real-world #generalization-grid{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none}
+ #real-world #generalization-grid::-webkit-scrollbar{display:none}
+ #real-world #generalization-grid>.comparison-card{flex:0 0 88%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always}
+ #real-world #generalization-grid .task-playback{font-size:11px}
+ #real-world .comparison-swipe-hint{display:flex;align-items:center;justify-content:flex-end;gap:8px;margin-top:12px;color:var(--muted);font-size:11px}
+ #real-world .comparison-swipe-hint>span{font-size:16px}
+ #real-world .scene-carousel {
+  --scene-width: 88%;
+  --scene-center: calc(88cqw * 9 / 32);
+ }
+ #real-world .scene-card-grid .task-caption{min-height:86px}
+ #real-world .task-caption h3{font-size:16px}
+ #real-world .diverse-task-grid .scene-caption-heading{gap:4px;align-items:flex-start}
+ #real-world .diverse-task-grid .task-caption h3{font-size:clamp(12px,3.4vw,16px);overflow-wrap:anywhere}
+ #real-world .diverse-task-grid .scene-open{font-size:13px}
+}
+@media(hover:none){#real-world .scene-open,#real-world .comparison-open{color:var(--red)}}
