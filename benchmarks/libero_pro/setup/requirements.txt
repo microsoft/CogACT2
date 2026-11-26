@@ -18,7 +18,7 @@ matplotlib==3.7.5
 tqdm==4.67.1
 # libero.lifelong.utils imports these when the evaluator loads control_seed.
 robomimic==0.2.0
-transformers==4.40.2
+transformers==5.10.1
 thop==0.1.1.post2209072238
 
 opencv-python==4.8.1.78
