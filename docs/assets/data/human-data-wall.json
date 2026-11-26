@@ -1,0 +1,104 @@
+[
+  [
+    {
+      "id": "01_ego4d_001974313_overlay",
+      "width": 682,
+      "height": 512,
+      "revision": "1cbc310a90ae",
+      "title": "Ego4D · 001974313"
+    },
+    {
+      "id": "03_ego4d_000168879_overlay",
+      "width": 682,
+      "height": 512,
+      "revision": "1ecc8540287c",
+      "title": "Ego4D · 000168879"
+    },
+    {
+      "id": "04_ego4d_001566503_overlay",
+      "width": 682,
+      "height": 512,
+      "revision": "cdca6b70ff6c",
+      "title": "Ego4D · 001566503"
+    },
+    {
+      "id": "05_ego4d_002008641_overlay",
+      "width": 682,
+      "height": 512,
+      "revision": "8dbf06f8f9ca",
+      "title": "Ego4D · 002008641"
+    },
+    {
+      "id": "06_ego4d_001859440_overlay",
+      "width": 682,
+      "height": 512,
+      "revision": "b156dbd65a2d",
+      "title": "Ego4D · 001859440"
+    },
+    {
+      "id": "07_ego4d_001520362_overlay",
+      "width": 682,
+      "height": 512,
+      "revision": "852506a2c158",
+      "title": "Ego4D · 001520362"
+    },
+    {
+      "id": "09_ego4d_000921226_overlay",
+      "width": 682,
+      "height": 512,
+      "revision": "175b74cc653e",
+      "title": "Ego4D · 000921226"
+    }
+  ],
+  [
+    {
+      "id": "11_ego4d_002258073_overlay",
+      "width": 682,
+      "height": 512,
+      "revision": "284ae1276577",
+      "title": "Ego4D · 002258073"
+    },
+    {
+      "id": "12_ego4d_002045447_overlay",
+      "width": 682,
+      "height": 512,
+      "revision": "11fe02bb200c",
+      "title": "Ego4D · 002045447"
+    },
+    {
+      "id": "13_ego4d_001392386_overlay",
+      "width": 682,
+      "height": 512,
+      "revision": "a49f1d71eb32",
+      "title": "Ego4D · 001392386"
+    },
+    {
+      "id": "14_ego4d_000316673_overlay",
+      "width": 682,
+      "height": 512,
+      "revision": "43fbf4168ab2",
+      "title": "Ego4D · 000316673"
+    },
+    {
+      "id": "15_ego4d_000495823_overlay",
+      "width": 682,
+      "height": 512,
+      "revision": "4bfb9e70300a",
+      "title": "Ego4D · 000495823"
+    },
+    {
+      "id": "17_ego4d_001376138_overlay",
+      "width": 682,
+      "height": 512,
+      "revision": "7e22a74e7069",
+      "title": "Ego4D · 001376138"
+    },
+    {
+      "id": "19_ego4d_001545777_overlay",
+      "width": 682,
+      "height": 512,
+      "revision": "cb07204eb3ae",
+      "title": "Ego4D · 001545777"
+    }
+  ]
+]
