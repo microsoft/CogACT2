@@ -36,14 +36,6 @@
       "autonomy": "Fully autonomous",
       "robot": "AGIBOT G1"
     },
-    "rw-tea-front": {
-      "title": "Make tea / front view",
-      "asset": "realworld/tea-front",
-      "speed": "4× speed",
-      "duration": 65.4,
-      "autonomy": "Fully autonomous",
-      "robot": "AGIBOT G1"
-    },
     "rw-laundry": {
       "title": "Laundry unloading",
       "asset": "realworld/laundry",
