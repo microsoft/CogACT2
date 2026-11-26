@@ -1,0 +1,26 @@
+# Simulation versions match libero-pro-eval / vla-eval v0.9.0.
+# Torch 2.1.0+cpu / torchvision 0.16.0+cpu are installed separately.
+numpy==1.24.4
+numba==0.58.1
+scipy==1.10.1
+mujoco==3.2.3
+robosuite==1.4.0
+bddl==1.0.1
+gym==0.26.2
+Pillow==13.0.0
+h5py==3.11.0
+PyYAML==6.0.3
+termcolor==2.4.0
+future==0.18.2
+easydict==1.9
+hydra-core==1.3.2
+matplotlib==3.7.5
+tqdm==4.67.1
+# libero.lifelong.utils imports these when the evaluator loads control_seed.
+robomimic==0.2.0
+transformers==4.40.2
+thop==0.1.1.post2209072238
+
+opencv-python==4.8.1.78
+imageio==2.37.2
+requests==2.32.5

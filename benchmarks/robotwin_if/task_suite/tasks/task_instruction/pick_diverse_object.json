@@ -1,0 +1,24 @@
+{
+    "full_description": "The scene contains four different objects from the same familiarity group. The robot picks up the object named in the instruction with one arm.",
+    "schema": "{A} names the target object and {a} specifies the arm. The seen and unseen arrays contain instruction templates. The episode seed selects the object familiarity group.",
+    "seen": [
+        "Grab {A} from the table with {a}",
+        "Use {a} to hold {A} from the table",
+        "Identify {A} and grab it with {a}",
+        "Grab {A} and lift it with {a}",
+        "Lift {A} from the table with {a}",
+        "Pick up {A} from the table carefully.",
+        "Use {a} to pick up {A} from the table.",
+        "Raise {A} from the table using the correct arm, {a}.",
+        "Grab {A} and lift it upward from the table.",
+        "Use the correct arm to pick up {A}.",
+        "Pick up {A} from the table using {a}.",
+        "Find {A} on the table and raise it using {a}."
+    ],
+    "unseen": [
+        "Pick up {A} using the correct arm",
+        "Pick up {A} carefully using {a}",
+        "Lift {A} from the table using {a}.",
+        "Grab {A} on the table and raise it."
+    ]
+}

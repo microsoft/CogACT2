@@ -1,0 +1,8 @@
+{
+  "url": "https://github.com/Lifelong-Robot-Learning/LIBERO.git",
+  "commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "checked_at": "2026-11-12",
+  "evaluation_entrypoint": "benchmarks.libero.evaluate.evaluate_episodes",
+  "upstream_environment": "libero.libero.envs.OffScreenRenderEnv",
+  "upstream_reference_metric": "libero.lifelong.metric.evaluate_one_task_success"
+}

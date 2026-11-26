@@ -1,0 +1,54 @@
+{
+  "checked_at": "2026-11-14",
+  "robotwin": {
+    "url": "https://github.com/RoboTwin-Platform/RoboTwin.git",
+    "commit": "ea8b21121ebb3cd201ff5b3fe361944ac94eda3f"
+  },
+  "xpolicylab": {
+    "url": "https://github.com/XPolicyLab/XPolicyLab.git",
+    "commit": "2d9145a41994d1039aa6dc732d573992a12b6ddb"
+  },
+  "robotwin_xpl_gitlink": "fa431ecd893ee706883e64fe5fe1464ec8cd928d",
+  "pytorch3d": {
+    "url": "https://github.com/facebookresearch/pytorch3d.git",
+    "commit": "75ebeeaea0908c5527e7b1e305fbc7681382db47"
+  },
+  "curobo": {
+    "url": "https://github.com/NVlabs/curobo.git",
+    "commit": "d64c4b005459db10c5dd867d8b30a87d5bda9bdb"
+  },
+  "assets": {
+    "repo": "TianxingChen/RoboTwin2.0",
+    "revision": "3dc3b798668feb99ac61cc9086d84cbcc3d79186",
+    "archives": {
+      "background_texture.zip": {
+        "size": 10970687027,
+        "sha256": "54ede0fb5b783e0faa2bc98720d3affd6ca3bb9280b225b48c1aafaf31473070"
+      },
+      "embodiments.zip": {
+        "size": 219847741,
+        "sha256": "85ffeff55a5066def5931224a85cfa3f8abaa1fbf779bd17789a7fb3f85bc789"
+      },
+      "objects.zip": {
+        "size": 3737778549,
+        "sha256": "6aa56b3cf1e1064f7c809308144da36b00815f8b137fef2d7e4de856f8becf27"
+      }
+    }
+  },
+  "backbone": {
+    "repo": "Alibaba-DAMO-Academy/RynnBrain1.1-2B",
+    "revision": "36069aa841fc58f500d307316cbfdf379777ce8a"
+  },
+  "official_patches": {
+    "mplib/planner.py": {
+      "before_sha256": "785f77233baf4159f3327b664fae2507572c189223a6075f42546c1133ddfa0e",
+      "after_sha256": "23c51d083ce1892e5fbd0e1473df432d1c33609e50bfac8bdf9e8bfcf6c2cf3c",
+      "substitutions": 1
+    },
+    "sapien/wrapper/urdf_loader.py": {
+      "before_sha256": "eabba86fe7d244ce8d469010f96914010a8883ea5835c86a8bc58be310510683",
+      "after_sha256": "13aad693f05663472a4f1b59ea34fb313db6ee2f1416fce19ad4830cfa588059",
+      "substitutions": 2
+    }
+  }
+}
