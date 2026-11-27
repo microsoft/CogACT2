@@ -1,0 +1,15 @@
+{
+  "url": "https://github.com/sylvestf/LIBERO-plus.git",
+  "commit": "4976dc30028e805ff8094b55501d532c48fec182",
+  "checked_at": "2026-11-14",
+  "evaluation_entrypoint": "benchmarks.libero_plus.evaluate.run",
+  "upstream_environment": "libero.libero.envs.OffScreenRenderEnv",
+  "upstream_reference_metric": "libero.lifelong.metric.evaluate_one_task_success",
+  "assets": {
+    "repo": "Sylvest/LIBERO-plus",
+    "revision": "dd2bd61b7d9a6fef1abc52d606e983b41886a149",
+    "filename": "assets.zip",
+    "sha256": "96764a4bfbdaea98d4411598caeab235458318fe0f549611b93d1a323027b3cf",
+    "size": 6395849578
+  }
+}

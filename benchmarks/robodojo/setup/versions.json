@@ -1,0 +1,18 @@
+{
+  "robodojo": {
+    "url": "https://github.com/robodojo-benchmark/RoboDojo.git",
+    "commit": "c3af1ac6ad7302c0c09d17f4b050fd3a5c68c921"
+  },
+  "xpolicylab": {
+    "url": "https://github.com/kooWZ/XPolicyLab.git",
+    "commit": "3236c26b7f474f68f4b2de1c1dd90df1cc4e4037"
+  },
+  "assets": {
+    "repo": "RoboDojo-Benchmark/RoboDojo",
+    "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6"
+  },
+  "backbone": {
+    "repo": "Alibaba-DAMO-Academy/RynnBrain1.1-2B",
+    "revision": "36069aa841fc58f500d307316cbfdf379777ce8a"
+  }
+}

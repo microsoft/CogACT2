@@ -1,0 +1,13 @@
+{
+  "url": "https://github.com/Zxy-MLlab/LIBERO-PRO.git",
+  "commit": "eafdb809426b13153aa1e4c42d6601844217dfec",
+  "checked_at": "2026-11-18",
+  "dataset": {
+    "repo": "zhouxueyang/LIBERO-Pro",
+    "revision": "c86fc3b8293185a6f373677018ff3e37f8391602"
+  },
+  "reference": {
+    "url": "https://github.com/v-xchen-v/libero-pro-eval.git",
+    "commit": "334386ff0098a56fe302ddc8bbe506a9ee240966"
+  }
+}
