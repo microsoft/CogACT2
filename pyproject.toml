@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = {file = "LICENCE.txt"}
 dependencies = [
-    "torch==2.6.0",
+    "torch==2.13.0",
     "torchvision==0.21.0",
     "transformers==5.12.1",
     "peft==0.18.1",
