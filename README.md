@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/arXiv-Paper-red?logo=arxiv&amp;logoColor=white" alt="arXiv">
-  <a href="https://microsoft.github.io/cogact2"><img src="https://img.shields.io/badge/Project_Page-Website-green?logo=googlechrome&amp;logoColor=white" alt="Project Page"></a>
+  <a href="https://microsoft.github.io/CogACT2"><img src="https://img.shields.io/badge/Project_Page-Website-green?logo=googlechrome&amp;logoColor=white" alt="Project Page"></a>
   <a href="https://huggingface.co/collections/microsoft/cogact2"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-blue" alt="Hugging Face Model"></a>
   <a href="LICENCE.txt"><img src="https://img.shields.io/badge/License-MIT-orange" alt="License: MIT"></a>
 </p>
