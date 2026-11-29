@@ -1,0 +1,14 @@
+CogACT2
+Copyright (c) Microsoft Corporation.
+
+This product includes software developed by third parties. See
+THIRD_PARTY_NOTICES.md for additional attribution and scope information.
+
+PyTorch3D rotation conversions
+Copyright (c) Meta Platforms, Inc. and affiliates. All rights reserved.
+https://github.com/facebookresearch/pytorch3d
+BSD-3-Clause license: THIRD_PARTY_NOTICES.md (PyTorch3D section)
+
+RoboTwin-Instr task suite
+Copyright (c) 2026 robotwin-if contributors
+MIT license: benchmarks/robotwin_instr/task_suite/LICENSE

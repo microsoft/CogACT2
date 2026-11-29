@@ -1,0 +1,38 @@
+{
+    "full_description": "Each scene contains an object to move, a reference object, and a distractor. Across three episodes in the same scene, the robot is asked to place the named object to the left of, to the right of, or on top of the reference object.",
+    "schema": "{A} identifies the object to move and {B} the reference object, each by color and type. {D} is 'to the left of', 'to the right of', or 'on top of'. When present, {a} specifies the left or right arm.",
+    "seen": [
+        "Use {a} to put {A} {D} {B}",
+        "Pick {A} up with {a} and place it {D} {B}",
+        "Move {A} {D} {B}",
+        "Lift {A} using {a} and set it {D} {B}",
+        "Grab {A} and place it {D} {B}",
+        "Take {A} with {a}, set it {D} {B}",
+        "Pick {A} up and position it {D} {B}",
+        "Using {a}, lift {A} and put it {D} {B}",
+        "Pick {A} with {a} and place it {D} {B}",
+        "Lift {A} and move it {D} {B}",
+        "Place {A} {D} {B}",
+        "Grab {A} with {a} and set it {D} {B}",
+        "Set {A} {D} {B} after picking it up",
+        "Use {a} to lift {A}, then set it {D} {B}",
+        "Move {A} to be {D} {B}",
+        "Grab {A} with {a} and position it {D} {B}",
+        "Lift {A}, then place it {D} {B}",
+        "Use {a} to grab {A} and put it {D} {B}",
+        "Pick up {A} and set it {D} {B}",
+        "With {a}, grab {A} and place it {D} {B}",
+        "Take {A} using {a}, set it {D} {B}",
+        "Put {A} {D} {B}",
+        "Use {a} to pick {A} up and place it {D} {B}",
+        "Carefully place {A} {D} {B}"
+    ],
+    "unseen": [
+        "Pick up {A} and move it {D} {B}",
+        "Grab {A} and set it {D} {B}",
+        "Lift {A} and set it {D} {B}",
+        "Use {a} to grab {A} and place it {D} {B}",
+        "Relocate {A} {D} {B}",
+        "Use {a} to pick up {A}, set it {D} {B}"
+    ]
+}
