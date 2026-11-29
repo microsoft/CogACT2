@@ -17,12 +17,14 @@ CogACT2 is a deliberately simple VLA model for generalist robot manipulation. Ou
 
 ## 🚩 News
 
-- **[2026-11-26]** 🚀 Released core code, evaluation pipeline, and fine-tuned checkpoints.
+- **[2026-11-26]** 🚀 Released core codebase, fine-tuned models, and evaluation pipelines.
 
 ### ⏳ Planned Releases
 
-- **[2026-12]** Fine-tuning code and pretrained checkpoints.
-- **[2026-12]** Pretraining code.
+- [x] Core codebase, fine-tuned models, and evaluation pipelines.
+- [ ] Pretrained model and fine-tuning code. [2026-12]
+- [ ] ImageAct code and data.
+- [ ] Robot camera calibration data and scripts.
 
 ## 📑 Contents
 
