@@ -1,0 +1,230 @@
+[
+  [
+    {
+      "id": "s2_0012",
+      "width": 640,
+      "height": 576,
+      "revision": "f4fa79a60070",
+      "title": "Rotate the gripper beside a soap dispenser",
+      "crop": {
+        "x": 40,
+        "y": 0,
+        "width": 558,
+        "height": 480
+      },
+      "instruction": "Rotate"
+    },
+    {
+      "id": "s0_0030",
+      "width": 640,
+      "height": 576,
+      "revision": "e96b63d23b21",
+      "title": "Touch the computer mouse",
+      "crop": {
+        "x": 0,
+        "y": 2,
+        "width": 640,
+        "height": 476
+      },
+      "instruction": "Touch surface point"
+    },
+    {
+      "id": "s1_0068",
+      "width": 640,
+      "height": 576,
+      "revision": "245954c4072c",
+      "title": "Touch the skateboard deck",
+      "crop": {
+        "x": 0,
+        "y": 26,
+        "width": 640,
+        "height": 428
+      },
+      "instruction": "Touch box center"
+    },
+    {
+      "id": "s3_0109",
+      "width": 640,
+      "height": 576,
+      "revision": "5466d2ec7d88",
+      "title": "Reach toward the wooden cabinet behind the suitcase",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 640,
+        "height": 480
+      },
+      "instruction": "Pick up"
+    },
+    {
+      "id": "s2_0050",
+      "width": 640,
+      "height": 576,
+      "revision": "532da01d0328",
+      "title": "Push an object near a bathroom sink",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 640,
+        "height": 480
+      },
+      "instruction": "Push"
+    },
+    {
+      "id": "s0_0076",
+      "width": 640,
+      "height": 576,
+      "revision": "0e4279c4fa54",
+      "title": "Touch the toy shelf",
+      "crop": {
+        "x": 0,
+        "y": 30,
+        "width": 640,
+        "height": 420
+      },
+      "instruction": "Touch box center"
+    },
+    {
+      "id": "s2_0026",
+      "width": 640,
+      "height": 576,
+      "revision": "8b545bb00d7b",
+      "title": "Touch the keyboard",
+      "crop": {
+        "x": 0,
+        "y": 24,
+        "width": 640,
+        "height": 432
+      },
+      "instruction": "Touch surface point"
+    },
+    {
+      "id": "s2_0098",
+      "width": 640,
+      "height": 576,
+      "revision": "806b8ea7d55e",
+      "title": "Pick up at the sink",
+      "crop": {
+        "x": 74,
+        "y": 0,
+        "width": 492,
+        "height": 480
+      },
+      "instruction": "Pick up"
+    }
+  ],
+  [
+    {
+      "id": "s2_0107",
+      "width": 640,
+      "height": 576,
+      "revision": "3101994c5920",
+      "title": "Approaching a target in a living room",
+      "crop": {
+        "x": 6,
+        "y": 0,
+        "width": 630,
+        "height": 480
+      },
+      "instruction": "Move to target pose w.r.t. object"
+    },
+    {
+      "id": "s2_0079",
+      "width": 640,
+      "height": 576,
+      "revision": "67b4135a256f",
+      "title": "Motion in front of a bookshelf",
+      "crop": {
+        "x": 46,
+        "y": 0,
+        "width": 548,
+        "height": 480
+      },
+      "instruction": "Change pose"
+    },
+    {
+      "id": "s1_0066",
+      "width": 640,
+      "height": 576,
+      "revision": "ff371622135f",
+      "title": "Touch the bottles on the counter",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 640,
+        "height": 480
+      },
+      "instruction": "Touch surface point"
+    },
+    {
+      "id": "s0_0056",
+      "width": 640,
+      "height": 576,
+      "revision": "2732c40997c2",
+      "title": "Rotate the gripper above a snack bag",
+      "crop": {
+        "x": 136,
+        "y": 0,
+        "width": 368,
+        "height": 480
+      },
+      "instruction": "Rotate"
+    },
+    {
+      "id": "s3_0007",
+      "width": 640,
+      "height": 576,
+      "revision": "fb0ad8be8dc4",
+      "title": "Approach the green bowl on the windowsill",
+      "crop": {
+        "x": 74,
+        "y": 0,
+        "width": 492,
+        "height": 480
+      },
+      "instruction": "Move to target pose w.r.t. object"
+    },
+    {
+      "id": "s1_0032",
+      "width": 640,
+      "height": 576,
+      "revision": "e92be3b7db24",
+      "title": "Free movement in a hallway",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "width": 640,
+        "height": 480
+      },
+      "instruction": "Change pose"
+    },
+    {
+      "id": "s0_0036",
+      "width": 640,
+      "height": 576,
+      "revision": "e0713ad49402",
+      "title": "Push against a kitchen cabinet",
+      "crop": {
+        "x": 74,
+        "y": 0,
+        "width": 494,
+        "height": 480
+      },
+      "instruction": "Push"
+    },
+    {
+      "id": "s3_0094",
+      "width": 640,
+      "height": 576,
+      "revision": "29e1014d2635",
+      "title": "Motion over a stovetop",
+      "crop": {
+        "x": 0,
+        "y": 20,
+        "width": 640,
+        "height": 440
+      },
+      "instruction": "Change pose"
+    }
+  ]
+]

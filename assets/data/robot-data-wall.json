@@ -1,0 +1,146 @@
+[
+  [
+    {
+      "id": "g1-835718",
+      "dataset": "AgiBotWorldBeta",
+      "environment": "Real",
+      "embodiment": "AGIBOT G1",
+      "width": 640,
+      "height": 480,
+      "calibration": "source",
+      "revision": "ff84142885e5"
+    },
+    {
+      "id": "v007",
+      "dataset": "InternData-A1",
+      "environment": "Sim",
+      "embodiment": "AGIBOT G1",
+      "width": 640,
+      "height": 360,
+      "calibration": "source",
+      "revision": "7aacb0548e25"
+    },
+    {
+      "id": "v057",
+      "dataset": "RoboChallenge",
+      "environment": "Real",
+      "embodiment": "ALOHA",
+      "width": 640,
+      "height": 480,
+      "calibration": "automatic",
+      "revision": "da570750c7fa"
+    },
+    {
+      "id": "v005",
+      "dataset": "InternData-A1",
+      "environment": "Sim",
+      "embodiment": "Franka Panda",
+      "width": 640,
+      "height": 480,
+      "calibration": "source",
+      "revision": "a027236d1390"
+    },
+    {
+      "id": "v035",
+      "dataset": "RoboCOIN",
+      "environment": "Real",
+      "embodiment": "AgileX Cobot Decoupled Magic",
+      "width": 640,
+      "height": 480,
+      "calibration": "automatic",
+      "revision": "b643ae01ae1b"
+    },
+    {
+      "id": "v081",
+      "dataset": "RoboMIND",
+      "environment": "Real",
+      "embodiment": "dual Franka FR3",
+      "width": 640,
+      "height": 360,
+      "calibration": "automatic",
+      "revision": "c90057e37c8a"
+    },
+    {
+      "id": "v055",
+      "dataset": "RoboCasa365",
+      "environment": "Sim",
+      "embodiment": "Franka Panda",
+      "width": 256,
+      "height": 256,
+      "calibration": "simulation",
+      "revision": "f9e86d961d0f"
+    }
+  ],
+  [
+    {
+      "id": "v071",
+      "dataset": "RoboMIND",
+      "environment": "Real",
+      "embodiment": "Franka Panda",
+      "width": 640,
+      "height": 480,
+      "calibration": "automatic",
+      "revision": "4177e8579406"
+    },
+    {
+      "id": "v033",
+      "dataset": "InternData-M1",
+      "environment": "Sim",
+      "embodiment": "Franka Panda",
+      "width": 640,
+      "height": 480,
+      "calibration": "manual",
+      "revision": "61c344e6bcf7"
+    },
+    {
+      "id": "v047",
+      "dataset": "RoboCOIN",
+      "environment": "Real",
+      "embodiment": "AgileX Cobot Magic",
+      "width": 640,
+      "height": 480,
+      "calibration": "automatic",
+      "revision": "4b4ded190504"
+    },
+    {
+      "id": "v013",
+      "dataset": "InternData-A1",
+      "environment": "Sim",
+      "embodiment": "ARX Lift-2",
+      "width": 640,
+      "height": 360,
+      "calibration": "source",
+      "revision": "55164909f55b"
+    },
+    {
+      "id": "v086",
+      "dataset": "RoboMIND2.0",
+      "environment": "Real",
+      "embodiment": "AgileX",
+      "width": 640,
+      "height": 480,
+      "calibration": "automatic",
+      "revision": "6c323a639e46"
+    },
+    {
+      "id": "v027",
+      "dataset": "InternData-M1",
+      "environment": "Sim",
+      "embodiment": "Franka Panda",
+      "width": 640,
+      "height": 480,
+      "calibration": "automatic",
+      "revision": "9aec2b4f5f8c"
+    },
+    {
+      "id": "v064",
+      "dataset": "RoboChallenge",
+      "environment": "Real",
+      "embodiment": "UR5",
+      "width": 640,
+      "height": 360,
+      "calibration": "manual",
+      "revision": "c6e7f22aa09d"
+    }
+  ]
+]

@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "clips": {
+    "rw-pick-place": {
+      "title": "Pick-pass-place",
+      "asset": "realworld/pick-place",
+      "speed": "6× speed",
+      "duration": 28.7,
+      "category": "HOUSEHOLD",
+      "autonomy": "Fully autonomous",
+      "robot": "AGIBOT G1"
+    },
+    "rw-optical-module": {
+      "title": "Optical module insertion and removal",
+      "asset": "realworld/optical-module",
+      "speed": "2× speed",
+      "duration": 47.8,
+      "category": "FACTORY",
+      "autonomy": "Fully autonomous",
+      "robot": "AGIBOT G2"
+    },
+    "rw-healthcare": {
+      "title": "Workpiece loading",
+      "asset": "realworld/healthcare",
+      "speed": "2× speed",
+      "duration": 55.667,
+      "category": "FACTORY",
+      "autonomy": "Fully autonomous",
+      "robot": "AGIBOT G2"
+    },
+    "rw-tea-multiview": {
+      "title": "Make tea / multi-view edit",
+      "asset": "realworld/tea-multiview",
+      "speed": "4× speed",
+      "duration": 63.3,
+      "autonomy": "Fully autonomous",
+      "robot": "AGIBOT G1"
+    },
+    "rw-laundry": {
+      "title": "Laundry unloading",
+      "asset": "realworld/laundry",
+      "speed": "2× speed",
+      "duration": 8.0,
+      "category": "HOUSEHOLD",
+      "autonomy": "Fully autonomous",
+      "robot": "AGIBOT G2",
+      "revision": "5c887e5768c9"
+    },
+    "rw-playing-card": {
+      "title": "Pick up a playing card",
+      "asset": "realworld/playing-card",
+      "speed": "2× speed",
+      "duration": 13.534,
+      "category": "DEXTEROUS",
+      "robot": "WUJI-1 Dexterous Hand"
+    },
+    "rw-bottle-cap": {
+      "title": "Bottle-cap unscrewing",
+      "asset": "realworld/bottle-cap",
+      "speed": "2× speed",
+      "duration": 10.834,
+      "category": "DEXTEROUS",
+      "robot": "WUJI-1 Dexterous Hand",
+      "revision": "fef30892fcf7"
+    },
+    "rw-pickup-1": {
+      "title": "Pick up the teapot / setting 1",
+      "asset": "realworld/pickup-1",
+      "speed": "2× speed",
+      "duration": 9.0,
+      "autonomy": "Fully autonomous",
+      "robot": "AGIBOT G1"
+    },
+    "rw-pickup-2": {
+      "title": "Pick up the teapot / setting 2",
+      "asset": "realworld/pickup-2",
+      "speed": "2× speed",
+      "duration": 4.066667,
+      "autonomy": "Fully autonomous",
+      "robot": "AGIBOT G1"
+    },
+    "rw-pickup-3": {
+      "title": "Pick up the teapot / setting 3",
+      "asset": "realworld/pickup-3",
+      "speed": "2× speed",
+      "duration": 6.266667,
+      "autonomy": "Fully autonomous",
+      "robot": "AGIBOT G1"
+    },
+    "rw-pour-1": {
+      "title": "Pour tea / setting 1",
+      "asset": "realworld/pour-1",
+      "speed": "2× speed",
+      "duration": 15.0,
+      "autonomy": "Fully autonomous",
+      "robot": "AGIBOT G1"
+    },
+    "rw-pour-2": {
+      "title": "Pour tea / setting 2",
+      "asset": "realworld/pour-2",
+      "speed": "2× speed",
+      "duration": 11.6,
+      "autonomy": "Fully autonomous",
+      "robot": "AGIBOT G1"
+    },
+    "rw-pour-3": {
+      "title": "Pour tea / setting 3",
+      "asset": "realworld/pour-3-aligned",
+      "speed": "2× speed",
+      "duration": 8.033333,
+      "autonomy": "Fully autonomous",
+      "robot": "AGIBOT G1"
+    },
+    "rw-water-1": {
+      "title": "Pour water / setting 1",
+      "asset": "realworld/water-1",
+      "speed": "2× speed",
+      "duration": 14.933333,
+      "autonomy": "Fully autonomous",
+      "robot": "AGIBOT G1"
+    },
+    "rw-water-2": {
+      "title": "Pour water / setting 2",
+      "asset": "realworld/water-2",
+      "speed": "2× speed",
+      "duration": 13.0,
+      "autonomy": "Fully autonomous",
+      "robot": "AGIBOT G1"
+    },
+    "rw-water-3": {
+      "title": "Pour water / setting 3",
+      "asset": "realworld/water-3",
+      "speed": "2× speed",
+      "duration": 15.966667,
+      "autonomy": "Fully autonomous",
+      "robot": "AGIBOT G1"
+    },
+    "rw-scoop-1": {
+      "title": "Scoop tea leaves / setting 1",
+      "asset": "realworld/scoop-1",
+      "speed": "2× speed",
+      "duration": 4.133333,
+      "autonomy": "Fully autonomous",
+      "robot": "AGIBOT G1"
+    },
+    "rw-scoop-2": {
+      "title": "Scoop tea leaves / setting 2",
+      "asset": "realworld/scoop-2",
+      "speed": "2× speed",
+      "duration": 5.5,
+      "autonomy": "Fully autonomous",
+      "width": 1162,
+      "height": 720,
+      "robot": "AGIBOT G1"
+    },
+    "rw-scoop-3": {
+      "title": "Scoop tea leaves / setting 3",
+      "asset": "realworld/scoop-3",
+      "speed": "2× speed",
+      "duration": 4.8,
+      "autonomy": "Fully autonomous",
+      "robot": "AGIBOT G1"
+    },
+    "rw-unseen-cup": {
+      "title": "Unseen teacup",
+      "asset": "realworld/pour-3",
+      "speed": "2× speed",
+      "duration": 9.033333,
+      "autonomy": "Fully autonomous",
+      "robot": "AGIBOT G1"
+    },
+    "rw-unseen-pot": {
+      "title": "Unseen teapot",
+      "asset": "realworld/unseen-pot",
+      "speed": "2× speed",
+      "duration": 7.567,
+      "autonomy": "Fully autonomous",
+      "robot": "AGIBOT G1"
+    },
+    "rw-unseen-spoon": {
+      "title": "Unseen teaspoon",
+      "asset": "realworld/unseen-spoon",
+      "speed": "2× speed",
+      "duration": 4.366667,
+      "autonomy": "Fully autonomous",
+      "robot": "AGIBOT G1"
+    },
+    "rw-functional-grasping": {
+      "title": "Functional grasping",
+      "asset": "realworld/functional-grasping",
+      "speed": "2× speed",
+      "duration": 20.134,
+      "robot": "AGIBOT G1",
+      "revision": "f3fa600411b2"
+    },
+    "rw-pour": {
+      "title": "Pouring",
+      "asset": "realworld/pour",
+      "speed": "2× speed",
+      "duration": 44.034,
+      "robot": "AGIBOT G1",
+      "revision": "82736390148a"
+    }
+  },
+  "scenes": [
+    "rw-pick-place",
+    "rw-functional-grasping",
+    "rw-pour",
+    "rw-laundry",
+    "rw-healthcare",
+    "rw-optical-module",
+    "rw-bottle-cap",
+    "rw-playing-card"
+  ],
+  "views": [
+    "rw-tea-multiview"
+  ],
+  "generalization": {
+    "objects": [
+      "rw-unseen-spoon",
+      "rw-unseen-pot",
+      "rw-unseen-cup"
+    ],
+    "setups": {
+      "scoop": [
+        "rw-scoop-1",
+        "rw-scoop-2",
+        "rw-scoop-3"
+      ],
+      "pickup": [
+        "rw-pickup-1",
+        "rw-pickup-2",
+        "rw-pickup-3"
+      ],
+      "water": [
+        "rw-water-1",
+        "rw-water-2",
+        "rw-water-3"
+      ],
+      "pour": [
+        "rw-pour-1",
+        "rw-pour-2",
+        "rw-pour-3"
+      ]
+    },
+    "alignment": {
+      "speed": "unchanged",
+      "playback": "start together; hold finished clips until group restart",
+      "cut_units": "seconds in the supplied accelerated files"
+    }
+  }
+}
