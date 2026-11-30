@@ -190,9 +190,9 @@
       "title": "Functional grasping",
       "asset": "realworld/functional-grasping",
       "speed": "2× speed",
-      "duration": 20.6,
+      "duration": 23.3,
       "robot": "AGIBOT G1",
-      "revision": "e633184aa337"
+      "revision": "d3f27decf0b0"
     },
     "rw-pour": {
       "title": "Pouring",
