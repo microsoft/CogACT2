@@ -48,7 +48,7 @@ for base in DIMENSIONS["Generalization"]:
 
 CFG_BASELINE = "all_masked"
 CFG_SCALE = 1.0  # Disables guidance, including vision-only CFG.
-REQUIRE_EMA = True  # The shared release loader strictly loads weights_ema.pt.
+REQUIRE_EMA = False  # The RoboDojo release provides standard weights.pt.
 ROBOT_CHUNK = 30
 EXECUTE_STEPS = 20  # Execute this prefix of the predicted chunk before replanning.
 
@@ -63,7 +63,7 @@ DATASET = "UnifiedV2EpisodicDataset"
 CAMERAS = ("cam_head", "cam_left_wrist", "cam_right_wrist")
 IMAGE_TYPES = ("IMAGE_HISTORY_HEAD", "IMAGE_HEAD", "IMAGE_LEFT", "IMAGE_RIGHT", "IMAGE_INITIAL_HEAD")
 HISTORY_OFFSET = -CONTROL_HZ  # HEAD observation one second before the current control frame.
-RESIZE_SHORT_EDGE = 256
+RESIZE_SHORT_EDGE = 288
 AUXILIARY_ROWS = 21  # The service drops these rows before returning the robot chunk.
 
 # Options passed to CogACTService at startup.

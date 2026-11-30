@@ -16,7 +16,7 @@ def main(argv=None):
     settings = getattr(protocol, "model_settings", protocol)
     options, batching = inference.serving_options(args, protocol.MODEL_OPTIONS,
                                                  getattr(protocol, "SERVER_OPTIONS", None))
-    checkpoint = inference.verify_checkpoint(args.checkpoint)
+    checkpoint = inference.verify_checkpoint(args.checkpoint, use_ema=protocol.EXPECTED_MODEL_CONFIG["ema"])
     settings.validate_checkpoint(checkpoint)
     inference.serve(
         checkpoint, settings.BACKBONE_PIN, options, image_types=settings.IMAGE_TYPES, host=args.host, port=args.port,

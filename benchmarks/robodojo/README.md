@@ -44,9 +44,10 @@ The cap applies per task and seed.
   and 25 randomized layouts. Each remaining task uses 50 layouts.
 - **Actions.** At 25 Hz, the policy uses the current head and wrist views, the
   first head-camera frame and the head-camera frame from one second earlier.
-  It uses EMA weights with guidance disabled (CFG 1.0) and executes 20 of 30
-  predicted dual-arm targets before replanning. Set `--exec-steps N` to choose
-  1–30 targets. [Model settings](protocol.py)
+  The model resizes all five images to a short edge of 288 pixels and uses
+  standard weights (`weights.pt`) with guidance disabled (CFG 1.0). The policy
+  executes 20 of 30 predicted dual-arm targets before replanning.
+  Set `--exec-steps N` to choose 1–30 targets. [Model settings](protocol.py)
 - **Score.** `observed_success_rate` is the fraction of episodes that succeeded.
   `observed_score` averages per-episode credit on a 0–100 scale. Full-suite
   scores give each of the five dimensions equal weight. Native episode records

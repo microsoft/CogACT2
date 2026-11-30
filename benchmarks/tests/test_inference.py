@@ -142,6 +142,17 @@ class CheckpointTest(unittest.TestCase):
                 self.assertEqual(inference.verify_checkpoint(source), local)
                 download.assert_called_once_with(repo_id=repo_id, allow_patterns=list(inference.CHECKPOINT_FILES))
 
+    def test_robodojo_hub_download_selects_standard_weights(self):
+        from benchmarks.robodojo import protocol
+
+        repo_id = "microsoft/CogACT2-RoboDojo"
+        (self.root / "weights_ema.pt").rename(self.root / "weights.pt")
+        with patch("huggingface_hub.snapshot_download", return_value=str(self.root)) as download:
+            checkpoint = inference.verify_checkpoint(repo_id, use_ema=protocol.EXPECTED_MODEL_CONFIG["ema"])
+        self.assertIn("weights.pt", checkpoint.hashes)
+        self.assertIn("weights.pt", download.call_args.kwargs["allow_patterns"])
+        self.assertNotIn("weights_ema.pt", download.call_args.kwargs["allow_patterns"])
+
     def test_repo_shaped_local_directory_and_explicit_missing_path_stay_local(self):
         self.addCleanup(os.chdir, Path.cwd())
         os.chdir(self.root)
@@ -407,11 +418,11 @@ class CheckpointTest(unittest.TestCase):
                  patch("builtins.print"):
                 service = load.return_value.__enter__.return_value
                 service.first_frame = first_frame
-                service._native_resize_short_edge = 256
+                service._native_resize_short_edge = protocol.EXPECTED_MODEL_CONFIG.get("resize_short_edge")
                 source = "https://huggingface.co/microsoft/CogACT2-LIBERO" if benchmark == "libero" else str(self.root)
                 benchmark_server.main(["--protocol", name, "--checkpoint", source, "--port", "5678", *cli])
                 self.assertEqual(protocol.DEFAULT_SIM_WORKERS, 1)
-                verify.assert_called_once_with(source)
+                verify.assert_called_once_with(source, use_ema=(benchmark != "robodojo"))
                 validate.assert_called_once_with(checkpoint)
                 load.assert_called_once_with(checkpoint, settings.BACKBONE_PIN, effective)
                 model_metadata.assert_called_once_with(checkpoint, load.return_value.__enter__.return_value,
@@ -420,7 +431,7 @@ class CheckpointTest(unittest.TestCase):
                 self.assertEqual(metadata.call_count, 1)
                 self.assertEqual(metadata.call_args.args[0], Path(protocol.__file__).resolve().parent)
                 create.assert_called_once_with(load.return_value.__enter__.return_value, {
-                    **(dict(first_frame=first_frame, requires_observation_frame_id=True, resize_short_edge=256)
+                    **(dict(first_frame=first_frame, requires_observation_frame_id=True, resize_short_edge=288)
                        if first_frame else {}),
                     "image_types": list(settings.IMAGE_TYPES),
                     "history_offset": settings.HISTORY_OFFSET,

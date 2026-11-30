@@ -86,9 +86,10 @@ curl -fsS http://127.0.0.1:5600/infer \
 
 For example, the released LIBERO checkpoint uses two historical views (head, right wrist) followed by the two current views in the same order. It uses the state from 30 control steps earlier. During the first 30 steps the adapter uses the first observation for history. The recorded request includes the four images, matching intrinsics, current state and historical state. [Sample observation](../benchmarks/libero/sample_observation.json.gz)
 
-For the released RoboDojo checkpoint, use the following view order for both
-`--image-types` and the request. Keep the head image and calibration from frame 0
-on the client and include them as `IMAGE_INITIAL_HEAD` on every prediction.
+For the released RoboDojo checkpoint, start `cogact-infer` with `--weights standard`.
+Use the following view order for both `--image-types` and the request. Keep the
+head image and calibration from frame 0 on the client and include them as
+`IMAGE_INITIAL_HEAD` on every prediction.
 At control frame `n`, the history image comes from frame `max(0, n - 25)`,
 the three current views come from frame `n`, and `observation_frame_id` is `n`.
 Each request can be replayed independently.

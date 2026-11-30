@@ -125,10 +125,18 @@ class FirstFrameTests(unittest.TestCase):
         service = object.__new__(CogACTService)
         service.dataset_class = protocol.DATASET
         service.first_frame = dict(enable=True)
-        service.configs = {"train_dataset": {"datasets_params": {"common": {"resize_short_edge": 256}}}}
+        service.configs = {"train_dataset": {"datasets_params": {
+            "common": {"action_space": "camera"},
+            protocol.DATASET: {"resize_short_edge": protocol.RESIZE_SHORT_EDGE},
+        }}}
+        service._configure_dataset_params()
         service.image_size = service._resolve_image_size(None)
-        img = Image.fromarray(np.zeros((480, 640, 3), np.uint8))
-        self.assertEqual(service.preprocess_image([[img]])[0][0].size, (352, 256))
+        # History and first-frame images follow the same resize as the live views.
+        sizes = [(640, 480), (640, 480), (300, 480), (300, 480), (640, 480)]
+        images = [Image.new("RGB", size) for size in sizes]
+        resized = service.preprocess_image([images])[0]
+        self.assertEqual([image.size for image in resized],
+                         [(384, 288), (384, 288), (288, 448), (288, 448), (384, 288)])
         ids = torch.tensor([[F.IMAGE_INITIAL_HEAD, F.IMAGE_HISTORY_HEAD, F.IMAGE_HEAD]] * 3)
         patch = torch.zeros((*ids.shape, 2), dtype=torch.int64)
         positions = build_rope_pos_id_3d(ids, patch, 512, history_t_minus_one=True,
