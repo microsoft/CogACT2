@@ -567,37 +567,12 @@
               "source_marker": "*"
             },
             {
-              "model": "VLAct",
-              "source_name": "VLAct",
-              "reported_size_b": 4.5,
-              "value": 80.5,
-              "ours": false,
-              "source_reference": 80
-            },
-            {
-              "model": "Fast-WAM",
-              "source_name": "Fast-WAM*",
-              "reported_size_b": 6.2,
-              "value": 77.8,
-              "ours": false,
-              "source_reference": 86,
-              "source_marker": "*"
-            },
-            {
               "model": "Spatial Forcing",
               "source_name": "Spatial Forcing",
               "reported_size_b": 7.7,
               "value": 77.2,
               "ours": false,
               "source_reference": 37
-            },
-            {
-              "model": "UniWAM",
-              "source_name": "UniWAM",
-              "reported_size_b": 8.2,
-              "value": 75.1,
-              "ours": false,
-              "source_reference": 65
             },
             {
               "model": "π0.5",
@@ -624,29 +599,12 @@
               "source_reference": 23
             },
             {
-              "model": "X-VLA",
-              "source_name": "X-VLA",
-              "reported_size_b": 0.9,
-              "value": 68.0,
-              "ours": false,
-              "source_reference": 94
-            },
-            {
               "model": "GigaBrain-0.7-BaseVLA",
               "source_name": "GigaBrain-0.7-BaseVLA",
               "reported_size_b": 3.5,
               "value": 66.8,
               "ours": false,
               "source_reference": 22
-            },
-            {
-              "model": "AHA-WAM",
-              "source_name": "AHA-WAM*",
-              "reported_size_b": 7.5,
-              "value": 64.3,
-              "ours": false,
-              "source_reference": 9,
-              "source_marker": "*"
             },
             {
               "model": "GR00T-N1.7",
@@ -672,7 +630,7 @@
           ],
           "y_tick_step": 10,
           "xlim": [
-            0,
+            1.5,
             9
           ],
           "compact_figure": "assets/charts/compact/robotwin-clean-only-cln-labeled.svg"
@@ -826,14 +784,6 @@
               "source_reference": 85
             },
             {
-              "model": "UniWAM",
-              "source_name": "UniWAM",
-              "reported_size_b": 8.2,
-              "value": 71.7,
-              "ours": false,
-              "source_reference": 65
-            },
-            {
               "model": "OpenWAM-α",
               "source_name": "OpenWAM-α",
               "reported_size_b": 6.2,
@@ -891,32 +841,6 @@
               "source_reference": 23
             },
             {
-              "model": "X-VLA",
-              "source_name": "X-VLA",
-              "reported_size_b": 0.9,
-              "value": 44.5,
-              "ours": false,
-              "source_reference": 94
-            },
-            {
-              "model": "Fast-WAM",
-              "source_name": "Fast-WAM*",
-              "reported_size_b": 6.2,
-              "value": 39.9,
-              "ours": false,
-              "source_reference": 86,
-              "source_marker": "*"
-            },
-            {
-              "model": "AHA-WAM",
-              "source_name": "AHA-WAM*",
-              "reported_size_b": 7.5,
-              "value": 33.8,
-              "ours": false,
-              "source_reference": 9,
-              "source_marker": "*"
-            },
-            {
               "model": "GR00T-N1.7",
               "source_name": "GR00T-N1.7",
               "reported_size_b": 3.1,
@@ -940,7 +864,7 @@
           ],
           "y_tick_step": 10,
           "xlim": [
-            0,
+            1.5,
             9
           ],
           "compact_figure": "assets/charts/compact/robotwin-clean-only-avg-labeled.svg"
@@ -1102,14 +1026,6 @@
               "source_reference": 15
             },
             {
-              "model": "LingBot-VA 2.0",
-              "source_name": "LingBot-VA 2.0",
-              "reported_size_b": 13.6,
-              "value": 93.8,
-              "ours": false,
-              "source_reference": 91
-            },
-            {
               "model": "OpenWAM-α",
               "source_name": "OpenWAM-α",
               "reported_size_b": 6.2,
@@ -1124,15 +1040,6 @@
               "value": 93.7,
               "ours": false,
               "source_reference": 85
-            },
-            {
-              "model": "AHA-WAM",
-              "source_name": "AHA-WAM*",
-              "reported_size_b": 7.5,
-              "value": 93.4,
-              "ours": false,
-              "source_reference": 9,
-              "source_marker": "*"
             },
             {
               "model": "InternW0",
@@ -1151,14 +1058,6 @@
               "source_reference": 39
             },
             {
-              "model": "VLAct",
-              "source_name": "VLAct",
-              "reported_size_b": 4.5,
-              "value": 92.5,
-              "ours": false,
-              "source_reference": 80
-            },
-            {
               "model": "Fast-WAM",
               "source_name": "Fast-WAM*",
               "reported_size_b": 6.2,
@@ -1166,14 +1065,6 @@
               "ours": false,
               "source_reference": 86,
               "source_marker": "*"
-            },
-            {
-              "model": "Hy-Embodied-0.5",
-              "source_name": "Hy-Embodied-0.5",
-              "reported_size_b": 4.5,
-              "value": 90.9,
-              "ours": false,
-              "source_reference": 90
             },
             {
               "model": "Being-H0.7",
@@ -1231,8 +1122,8 @@
           ],
           "y_tick_step": 5,
           "xlim": [
-            2,
-            14
+            1.5,
+            9
           ],
           "compact_figure": "assets/charts/compact/robotwin-clean-random-cln-labeled.svg"
         },
@@ -1276,29 +1167,12 @@
               "source_reference": 71
             },
             {
-              "model": "LingBot-VA 2.0",
-              "source_name": "LingBot-VA 2.0",
-              "reported_size_b": 13.6,
-              "value": 93.4,
-              "ours": false,
-              "source_reference": 91
-            },
-            {
               "model": "InternW0",
               "source_name": "InternW0",
               "reported_size_b": 7.6,
               "value": 93.0,
               "ours": false,
               "source_reference": 10
-            },
-            {
-              "model": "AHA-WAM",
-              "source_name": "AHA-WAM*",
-              "reported_size_b": 7.5,
-              "value": 92.2,
-              "ours": false,
-              "source_reference": 9,
-              "source_marker": "*"
             },
             {
               "model": "Fast-WAM",
@@ -1316,22 +1190,6 @@
               "value": 91.5,
               "ours": false,
               "source_reference": 39
-            },
-            {
-              "model": "VLAct",
-              "source_name": "VLAct",
-              "reported_size_b": 4.5,
-              "value": 90.8,
-              "ours": false,
-              "source_reference": 80
-            },
-            {
-              "model": "Hy-Embodied-0.5",
-              "source_name": "Hy-Embodied-0.5",
-              "reported_size_b": 4.5,
-              "value": 90.1,
-              "ours": false,
-              "source_reference": 90
             },
             {
               "model": "Being-H0.7",
@@ -1389,8 +1247,8 @@
           ],
           "y_tick_step": 5,
           "xlim": [
-            2,
-            14
+            1.5,
+            9
           ],
           "compact_figure": "assets/charts/compact/robotwin-clean-random-rnd-labeled.svg"
         },

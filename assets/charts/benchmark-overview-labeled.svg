@@ -1133,82 +1133,69 @@
    <g id="robotwin-clean-only-cln--matplotlib.axis_1">
     <g id="robotwin-clean-only-cln--xtick_1">
      <g id="robotwin-clean-only-cln--line2d_1">
-      <path d="M 86.832 377.712 L 86.832 17.568 " clip-path="url(#robotwin-clean-only-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
+      <path d="M 136.0368 377.712 L 136.0368 17.568 " clip-path="url(#robotwin-clean-only-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
      <g id="robotwin-clean-only-cln--line2d_2">
       <defs>
        <path id="robotwin-clean-only-cln--m1ed09e7bcb" d="M 0 0 L 0 4 " style="stroke: #24364a; stroke-width: 0.8" />
       </defs>
       <g>
-       <use xlink:href="#robotwin-clean-only-cln--m1ed09e7bcb" x="86.832" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
+       <use xlink:href="#robotwin-clean-only-cln--m1ed09e7bcb" x="136.0368" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
      <g id="robotwin-clean-only-cln--text_1">
-      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="86.832" y="394.572" transform="rotate(-0 86.832 394.572)">0</text>
+      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="136.0368" y="394.572" transform="rotate(-0 136.0368 394.572)">2</text>
      </g>
     </g>
     <g id="robotwin-clean-only-cln--xtick_2">
      <g id="robotwin-clean-only-cln--line2d_3">
-      <path d="M 250.848 377.712 L 250.848 17.568 " clip-path="url(#robotwin-clean-only-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
+      <path d="M 332.856 377.712 L 332.856 17.568 " clip-path="url(#robotwin-clean-only-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
      <g id="robotwin-clean-only-cln--line2d_4">
       <g>
-       <use xlink:href="#robotwin-clean-only-cln--m1ed09e7bcb" x="250.848" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
+       <use xlink:href="#robotwin-clean-only-cln--m1ed09e7bcb" x="332.856" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
      <g id="robotwin-clean-only-cln--text_2">
-      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="250.848" y="394.572" transform="rotate(-0 250.848 394.572)">2</text>
+      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="332.856" y="394.572" transform="rotate(-0 332.856 394.572)">4</text>
      </g>
     </g>
     <g id="robotwin-clean-only-cln--xtick_3">
      <g id="robotwin-clean-only-cln--line2d_5">
-      <path d="M 414.864 377.712 L 414.864 17.568 " clip-path="url(#robotwin-clean-only-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
+      <path d="M 529.6752 377.712 L 529.6752 17.568 " clip-path="url(#robotwin-clean-only-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
      <g id="robotwin-clean-only-cln--line2d_6">
       <g>
-       <use xlink:href="#robotwin-clean-only-cln--m1ed09e7bcb" x="414.864" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
+       <use xlink:href="#robotwin-clean-only-cln--m1ed09e7bcb" x="529.6752" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
      <g id="robotwin-clean-only-cln--text_3">
-      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="414.864" y="394.572" transform="rotate(-0 414.864 394.572)">4</text>
+      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="529.6752" y="394.572" transform="rotate(-0 529.6752 394.572)">6</text>
      </g>
     </g>
     <g id="robotwin-clean-only-cln--xtick_4">
      <g id="robotwin-clean-only-cln--line2d_7">
-      <path d="M 578.88 377.712 L 578.88 17.568 " clip-path="url(#robotwin-clean-only-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
+      <path d="M 726.4944 377.712 L 726.4944 17.568 " clip-path="url(#robotwin-clean-only-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
      <g id="robotwin-clean-only-cln--line2d_8">
       <g>
-       <use xlink:href="#robotwin-clean-only-cln--m1ed09e7bcb" x="578.88" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
+       <use xlink:href="#robotwin-clean-only-cln--m1ed09e7bcb" x="726.4944" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
      <g id="robotwin-clean-only-cln--text_4">
-      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="578.88" y="394.572" transform="rotate(-0 578.88 394.572)">6</text>
+      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="726.4944" y="394.572" transform="rotate(-0 726.4944 394.572)">8</text>
      </g>
     </g>
-    <g id="robotwin-clean-only-cln--xtick_5">
-     <g id="robotwin-clean-only-cln--line2d_9">
-      <path d="M 742.896 377.712 L 742.896 17.568 " clip-path="url(#robotwin-clean-only-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
-     </g>
-     <g id="robotwin-clean-only-cln--line2d_10">
-      <g>
-       <use xlink:href="#robotwin-clean-only-cln--m1ed09e7bcb" x="742.896" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
-      </g>
-     </g>
-     <g id="robotwin-clean-only-cln--text_5">
-      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="742.896" y="394.572" transform="rotate(-0 742.896 394.572)">8</text>
-     </g>
-    </g>
-    <g id="robotwin-clean-only-cln--text_6">
+    <g id="robotwin-clean-only-cln--text_5">
      <text style="font-size: 18px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle" x="455.868" y="416.398875" transform="rotate(-0 455.868 416.398875)">Model size (B)</text>
     </g>
    </g>
    <g id="robotwin-clean-only-cln--matplotlib.axis_2">
     <g id="robotwin-clean-only-cln--ytick_1">
-     <g id="robotwin-clean-only-cln--line2d_11">
+     <g id="robotwin-clean-only-cln--line2d_9">
       <path d="M 86.832 316.555472 L 824.904 316.555472 " clip-path="url(#robotwin-clean-only-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
-     <g id="robotwin-clean-only-cln--line2d_12">
+     <g id="robotwin-clean-only-cln--line2d_10">
       <defs>
        <path id="robotwin-clean-only-cln--m29f0100b8c" d="M 0 0 L -4 0 " style="stroke: #24364a; stroke-width: 0.8" />
       </defs>
@@ -1216,63 +1203,63 @@
        <use xlink:href="#robotwin-clean-only-cln--m29f0100b8c" x="86.832" y="316.555472" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
-     <g id="robotwin-clean-only-cln--text_7">
+     <g id="robotwin-clean-only-cln--text_6">
       <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="79.332" y="321.235472" transform="rotate(-0 79.332 321.235472)">50</text>
      </g>
     </g>
     <g id="robotwin-clean-only-cln--ytick_2">
-     <g id="robotwin-clean-only-cln--line2d_13">
+     <g id="robotwin-clean-only-cln--line2d_11">
       <path d="M 86.832 248.603774 L 824.904 248.603774 " clip-path="url(#robotwin-clean-only-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
-     <g id="robotwin-clean-only-cln--line2d_14">
+     <g id="robotwin-clean-only-cln--line2d_12">
       <g>
        <use xlink:href="#robotwin-clean-only-cln--m29f0100b8c" x="86.832" y="248.603774" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
-     <g id="robotwin-clean-only-cln--text_8">
+     <g id="robotwin-clean-only-cln--text_7">
       <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="79.332" y="253.283774" transform="rotate(-0 79.332 253.283774)">60</text>
      </g>
     </g>
     <g id="robotwin-clean-only-cln--ytick_3">
-     <g id="robotwin-clean-only-cln--line2d_15">
+     <g id="robotwin-clean-only-cln--line2d_13">
       <path d="M 86.832 180.652075 L 824.904 180.652075 " clip-path="url(#robotwin-clean-only-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
-     <g id="robotwin-clean-only-cln--line2d_16">
+     <g id="robotwin-clean-only-cln--line2d_14">
       <g>
        <use xlink:href="#robotwin-clean-only-cln--m29f0100b8c" x="86.832" y="180.652075" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
-     <g id="robotwin-clean-only-cln--text_9">
+     <g id="robotwin-clean-only-cln--text_8">
       <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="79.332" y="185.332075" transform="rotate(-0 79.332 185.332075)">70</text>
      </g>
     </g>
     <g id="robotwin-clean-only-cln--ytick_4">
-     <g id="robotwin-clean-only-cln--line2d_17">
+     <g id="robotwin-clean-only-cln--line2d_15">
       <path d="M 86.832 112.700377 L 824.904 112.700377 " clip-path="url(#robotwin-clean-only-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
-     <g id="robotwin-clean-only-cln--line2d_18">
+     <g id="robotwin-clean-only-cln--line2d_16">
       <g>
        <use xlink:href="#robotwin-clean-only-cln--m29f0100b8c" x="86.832" y="112.700377" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
-     <g id="robotwin-clean-only-cln--text_10">
+     <g id="robotwin-clean-only-cln--text_9">
       <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="79.332" y="117.380377" transform="rotate(-0 79.332 117.380377)">80</text>
      </g>
     </g>
     <g id="robotwin-clean-only-cln--ytick_5">
-     <g id="robotwin-clean-only-cln--line2d_19">
+     <g id="robotwin-clean-only-cln--line2d_17">
       <path d="M 86.832 44.748679 L 824.904 44.748679 " clip-path="url(#robotwin-clean-only-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
-     <g id="robotwin-clean-only-cln--line2d_20">
+     <g id="robotwin-clean-only-cln--line2d_18">
       <g>
        <use xlink:href="#robotwin-clean-only-cln--m29f0100b8c" x="86.832" y="44.748679" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
-     <g id="robotwin-clean-only-cln--text_11">
+     <g id="robotwin-clean-only-cln--text_10">
       <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="79.332" y="49.428679" transform="rotate(-0 79.332 49.428679)">90</text>
      </g>
     </g>
-    <g id="robotwin-clean-only-cln--text_12">
+    <g id="robotwin-clean-only-cln--text_11">
      <text style="font-size: 18px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle" x="51.772" y="197.64" transform="rotate(-90 51.772 197.64)">Success rate (%)</text>
     </g>
    </g>
@@ -1287,12 +1274,12 @@
      <path id="robotwin-clean-only-cln--ma983c5e746" d="M 0 -4.873397 L -4.873397 4.873397 L 4.873397 4.873397 z " style="stroke: #ffffff; stroke-width: 0.7" />
     </defs>
     <g clip-path="url(#robotwin-clean-only-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-cln--ma983c5e746" x="792.1008" y="44.748679" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-only-cln--ma983c5e746" x="785.54016" y="44.748679" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-only-cln--marker-2">
     <g clip-path="url(#robotwin-clean-only-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-cln--ma983c5e746" x="595.2816" y="48.825781" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-only-cln--ma983c5e746" x="549.35712" y="48.825781" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-only-cln--marker-3">
@@ -1300,67 +1287,42 @@
      <path id="robotwin-clean-only-cln--mf08c9a11ba" d="M 0 4.873397 C 1.29244 4.873397 2.532119 4.359905 3.446012 3.446012 C 4.359905 2.532119 4.873397 1.29244 4.873397 0 C 4.873397 -1.29244 4.359905 -2.532119 3.446012 -3.446012 C 2.532119 -4.359905 1.29244 -4.873397 0 -4.873397 C -1.29244 -4.873397 -2.532119 -4.359905 -3.446012 -3.446012 C -4.359905 -2.532119 -4.873397 -1.29244 -4.873397 0 C -4.873397 1.29244 -4.359905 2.532119 -3.446012 3.446012 C -2.532119 4.359905 -1.29244 4.873397 0 4.873397 z " style="stroke: #ffffff; stroke-width: 0.7" />
     </defs>
     <g clip-path="url(#robotwin-clean-only-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-cln--mf08c9a11ba" x="488.6712" y="80.763079" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-only-cln--mf08c9a11ba" x="421.42464" y="80.763079" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-only-cln--marker-4">
     <g clip-path="url(#robotwin-clean-only-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-cln--ma983c5e746" x="595.2816" y="102.507623" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-only-cln--ma983c5e746" x="549.35712" y="102.507623" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-only-cln--marker-5">
     <g clip-path="url(#robotwin-clean-only-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-cln--mf08c9a11ba" x="455.868" y="109.302792" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-only-cln--mf08c9a11ba" x="696.97152" y="131.726853" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-only-cln--marker-6">
     <g clip-path="url(#robotwin-clean-only-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-cln--ma983c5e746" x="595.2816" y="127.649751" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-only-cln--mf08c9a11ba" x="273.81024" y="159.587049" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-only-cln--marker-7">
     <g clip-path="url(#robotwin-clean-only-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-cln--mf08c9a11ba" x="718.2936" y="131.726853" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-only-cln--mf08c9a11ba" x="490.31136" y="175.895457" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-only-cln--marker-8">
     <g clip-path="url(#robotwin-clean-only-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-cln--ma983c5e746" x="759.2976" y="145.996709" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-only-cln--ma983c5e746" x="450.94752" y="180.652075" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-only-cln--marker-9">
     <g clip-path="url(#robotwin-clean-only-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-cln--mf08c9a11ba" x="365.6592" y="159.587049" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-only-cln--mf08c9a11ba" x="283.6512" y="202.396619" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-only-cln--marker-10">
     <g clip-path="url(#robotwin-clean-only-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-cln--mf08c9a11ba" x="546.0768" y="175.895457" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
-    </g>
-   </g>
-   <g id="robotwin-clean-only-cln--marker-11">
-    <g clip-path="url(#robotwin-clean-only-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-cln--ma983c5e746" x="513.2736" y="180.652075" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
-    </g>
-   </g>
-   <g id="robotwin-clean-only-cln--marker-12">
-    <g clip-path="url(#robotwin-clean-only-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-cln--mf08c9a11ba" x="160.6392" y="194.242415" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
-    </g>
-   </g>
-   <g id="robotwin-clean-only-cln--marker-13">
-    <g clip-path="url(#robotwin-clean-only-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-cln--mf08c9a11ba" x="373.86" y="202.396619" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
-    </g>
-   </g>
-   <g id="robotwin-clean-only-cln--marker-14">
-    <g clip-path="url(#robotwin-clean-only-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-cln--ma983c5e746" x="701.892" y="219.384543" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
-    </g>
-   </g>
-   <g id="robotwin-clean-only-cln--marker-15">
-    <g clip-path="url(#robotwin-clean-only-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-cln--mf08c9a11ba" x="341.0568" y="360.044558" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-only-cln--mf08c9a11ba" x="244.28736" y="360.044558" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-only-cln--marker-0">
@@ -1368,11 +1330,11 @@
      <path id="robotwin-clean-only-cln--mab860e9137" d="M 0 6.892024 C 1.827786 6.892024 3.580957 6.165837 4.873397 4.873397 C 6.165837 3.580957 6.892024 1.827786 6.892024 0 C 6.892024 -1.827786 6.165837 -3.580957 4.873397 -4.873397 C 3.580957 -6.165837 1.827786 -6.892024 0 -6.892024 C -1.827786 -6.892024 -3.580957 -6.165837 -4.873397 -4.873397 C -6.165837 -3.580957 -6.892024 -1.827786 -6.892024 0 C -6.892024 1.827786 -6.165837 3.580957 -4.873397 4.873397 C -3.580957 6.165837 -1.827786 6.892024 0 6.892024 z " style="stroke: #ffffff; stroke-width: 0.7" />
     </defs>
     <g clip-path="url(#robotwin-clean-only-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-cln--mab860e9137" x="283.6512" y="42.030611" style="fill: #ea5a2e; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-only-cln--mab860e9137" x="175.40064" y="42.030611" style="fill: #ea5a2e; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-only-cln--legend_1">
-    <g id="robotwin-clean-only-cln--line2d_21">
+    <g id="robotwin-clean-only-cln--line2d_19">
      <defs>
       <path id="robotwin-clean-only-cln--med6a0aa6fe" d="M 0 3 C 0.795609 3 1.55874 2.683901 2.12132 2.12132 C 2.683901 1.55874 3 0.795609 3 0 C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 C 1.55874 -2.683901 0.795609 -3 0 -3 C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 C -2.683901 -1.55874 -3 -0.795609 -3 0 C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 C -1.55874 2.683901 -0.795609 3 0 3 z " style="stroke: #388fcc" />
      </defs>
@@ -1380,10 +1342,10 @@
       <use xlink:href="#robotwin-clean-only-cln--med6a0aa6fe" x="849.77508" y="29.208" style="fill: #388fcc; stroke: #388fcc" />
      </g>
     </g>
-    <g id="robotwin-clean-only-cln--text_13">
+    <g id="robotwin-clean-only-cln--text_12">
      <text style="font-size: 12px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start" x="861.17508" y="33.408" transform="rotate(-0 861.17508 33.408)">VLA</text>
     </g>
-    <g id="robotwin-clean-only-cln--line2d_22">
+    <g id="robotwin-clean-only-cln--line2d_20">
      <defs>
       <path id="robotwin-clean-only-cln--mc8e52f2ed6" d="M 0 -3 L -3 3 L 3 3 z " style="stroke: #3eabcc; stroke-linejoin: miter" />
      </defs>
@@ -1391,10 +1353,10 @@
       <use xlink:href="#robotwin-clean-only-cln--mc8e52f2ed6" x="849.77508" y="53.15925" style="fill: #3eabcc; stroke: #3eabcc; stroke-linejoin: miter" />
      </g>
     </g>
-    <g id="robotwin-clean-only-cln--text_14">
+    <g id="robotwin-clean-only-cln--text_13">
      <text style="font-size: 12px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start" x="861.17508" y="57.35925" transform="rotate(-0 861.17508 57.35925)">WAM (Video)</text>
     </g>
-    <g id="robotwin-clean-only-cln--line2d_23">
+    <g id="robotwin-clean-only-cln--line2d_21">
      <defs>
       <path id="robotwin-clean-only-cln--mc742ce90ab" d="M 0 3 C 0.795609 3 1.55874 2.683901 2.12132 2.12132 C 2.683901 1.55874 3 0.795609 3 0 C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 C 1.55874 -2.683901 0.795609 -3 0 -3 C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 C -2.683901 -1.55874 -3 -0.795609 -3 0 C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 C -1.55874 2.683901 -0.795609 3 0 3 z " style="stroke: #ea5a2e" />
      </defs>
@@ -1402,105 +1364,75 @@
       <use xlink:href="#robotwin-clean-only-cln--mc742ce90ab" x="849.77508" y="76.43925" style="fill: #ea5a2e; stroke: #ea5a2e" />
      </g>
     </g>
-    <g id="robotwin-clean-only-cln--text_15">
+    <g id="robotwin-clean-only-cln--text_14">
      <text style="font-size: 12px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start" x="861.17508" y="80.63925" transform="rotate(-0 861.17508 80.63925)">CogACT2</text>
     </g>
    </g>
    <g id="robotwin-clean-only-cln--patch_5">
-    <path d="M 294.155786 42.030611 Q 291.153926 42.030611 288.152066 42.030611 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+    <path d="M 185.905226 42.030611 Q 182.903366 42.030611 179.901506 42.030611 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
    </g>
    <g id="robotwin-clean-only-cln--model-0">
-    <text style="font-size: 16px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #ea5a2e" x="297.6512" y="46.661861" transform="rotate(-0 297.6512 46.661861)">CogACT2 (90.4%)</text>
+    <text style="font-size: 16px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #ea5a2e" x="189.40064" y="46.661861" transform="rotate(-0 189.40064 46.661861)">CogACT2 (90.4%)</text>
    </g>
    <g id="robotwin-clean-only-cln--patch_6">
-    <path d="M 384.364413 202.396619 Q 381.362603 202.396619 378.360792 202.396619 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-only-cln--model-13">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="387.86" y="205.934392" transform="rotate(-0 387.86 205.934392)">GigaBrain-0.7-BaseVLA</text>
-   </g>
-   <g id="robotwin-clean-only-cln--patch_7">
-    <path d="M 499.174731 80.763079 Q 496.173172 80.763079 493.171614 80.763079 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-only-cln--model-3">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="502.6712" y="84.388079" transform="rotate(-0 502.6712 84.388079)">Qwen-RobotManip</text>
-   </g>
-   <g id="robotwin-clean-only-cln--patch_8">
-    <path d="M 687.548994 137.546021 Q 700.708901 135.055187 713.868809 132.564353 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-only-cln--model-7">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="704.2936" y="150.264626" transform="rotate(-0 704.2936 150.264626)">Spatial Forcing</text>
-   </g>
-   <g id="robotwin-clean-only-cln--patch_9">
-    <path d="M 781.604996 44.748679 Q 784.601784 44.748679 787.598572 44.748679 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-only-cln--model-1">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="778.1008" y="48.373679" transform="rotate(-0 778.1008 48.373679)">InternW0-Δ</text>
-   </g>
-   <g id="robotwin-clean-only-cln--patch_10">
-    <path d="M 351.553043 360.044558 Q 348.55613 360.044558 345.559217 360.044558 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-only-cln--model-15">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="355.0568" y="363.669558" transform="rotate(-0 355.0568 363.669558)">GR00T-N1.7</text>
-   </g>
-   <g id="robotwin-clean-only-cln--patch_11">
-    <path d="M 584.785887 48.825781 Q 587.782649 48.825781 590.77941 48.825781 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-only-cln--model-2">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="581.2816" y="52.450781" transform="rotate(-0 581.2816 52.450781)">OpenWAM-α</text>
-   </g>
-   <g id="robotwin-clean-only-cln--patch_12">
-    <path d="M 613.969602 121.905488 Q 606.77682 124.116384 599.584038 126.32728 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-only-cln--model-6">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="609.2816" y="116.274751" transform="rotate(-0 609.2816 116.274751)">Fast-WAM</text>
-   </g>
-   <g id="robotwin-clean-only-cln--patch_13">
-    <path d="M 556.573569 175.895457 Q 553.573943 175.895457 550.574317 175.895457 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-only-cln--model-10">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="560.0768" y="179.520457" transform="rotate(-0 560.0768 179.520457)">ABot-M0</text>
-   </g>
-   <g id="robotwin-clean-only-cln--patch_14">
-    <path d="M 712.388769 219.384543 Q 709.389143 219.384543 706.389517 219.384543 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-only-cln--model-14">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="715.892" y="223.009543" transform="rotate(-0 715.892 223.009543)">AHA-WAM</text>
-   </g>
-   <g id="robotwin-clean-only-cln--patch_15">
-    <path d="M 584.786548 102.507623 Q 587.783121 102.507623 590.779694 102.507623 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-only-cln--model-4">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="581.2816" y="106.132623" transform="rotate(-0 581.2816 106.132623)">4D-WAM</text>
-   </g>
-   <g id="robotwin-clean-only-cln--patch_16">
-    <path d="M 759.2976 132.313543 Q 759.2976 136.905221 759.2976 141.496899 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-only-cln--model-8">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="759.2976" y="125.621709" transform="rotate(-0 759.2976 125.621709)">UniWAM</text>
-   </g>
-   <g id="robotwin-clean-only-cln--patch_17">
-    <path d="M 466.362161 109.302792 Q 463.365842 109.302792 460.369523 109.302792 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-only-cln--model-5">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="469.868" y="112.927792" transform="rotate(-0 469.868 112.927792)">VLAct</text>
-   </g>
-   <g id="robotwin-clean-only-cln--patch_18">
-    <path d="M 502.779439 180.652075 Q 505.775758 180.652075 508.772077 180.652075 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-only-cln--model-11">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="499.2736" y="184.277075" transform="rotate(-0 499.2736 184.277075)">X-WAM</text>
-   </g>
-   <g id="robotwin-clean-only-cln--patch_19">
-    <path d="M 171.133361 194.242415 Q 168.137042 194.242415 165.140723 194.242415 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-only-cln--model-12">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="174.6392" y="197.867415" transform="rotate(-0 174.6392 197.867415)">X-VLA</text>
-   </g>
-   <g id="robotwin-clean-only-cln--patch_20">
-    <path d="M 376.163134 159.587049 Q 373.16146 159.587049 370.159787 159.587049 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+    <path d="M 294.155613 202.396619 Q 291.153803 202.396619 288.151992 202.396619 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
    </g>
    <g id="robotwin-clean-only-cln--model-9">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="379.6592" y="163.212049" transform="rotate(-0 379.6592 163.212049)">π0.5</text>
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="297.6512" y="205.934392" transform="rotate(-0 297.6512 205.934392)">GigaBrain-0.7-BaseVLA</text>
+   </g>
+   <g id="robotwin-clean-only-cln--patch_7">
+    <path d="M 431.928171 80.763079 Q 428.926612 80.763079 425.925054 80.763079 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-clean-only-cln--model-3">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="435.42464" y="84.388079" transform="rotate(-0 435.42464 84.388079)">Qwen-RobotManip</text>
+   </g>
+   <g id="robotwin-clean-only-cln--patch_8">
+    <path d="M 686.467989 131.726853 Q 689.469548 131.726853 692.471106 131.726853 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-clean-only-cln--model-5">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="682.97152" y="135.264626" transform="rotate(-0 682.97152 135.264626)">Spatial Forcing</text>
+   </g>
+   <g id="robotwin-clean-only-cln--patch_9">
+    <path d="M 775.044356 44.748679 Q 778.041144 44.748679 781.037932 44.748679 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-clean-only-cln--model-1">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="771.54016" y="48.373679" transform="rotate(-0 771.54016 48.373679)">InternW0-Δ</text>
+   </g>
+   <g id="robotwin-clean-only-cln--patch_10">
+    <path d="M 254.783603 360.044558 Q 251.78669 360.044558 248.789777 360.044558 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-clean-only-cln--model-10">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="258.28736" y="363.669558" transform="rotate(-0 258.28736 363.669558)">GR00T-N1.7</text>
+   </g>
+   <g id="robotwin-clean-only-cln--patch_11">
+    <path d="M 559.852833 48.825781 Q 556.856071 48.825781 553.85931 48.825781 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-clean-only-cln--model-2">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="563.35712" y="52.450781" transform="rotate(-0 563.35712 52.450781)">OpenWAM-α</text>
+   </g>
+   <g id="robotwin-clean-only-cln--patch_12">
+    <path d="M 500.808129 175.895457 Q 497.808503 175.895457 494.808877 175.895457 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-clean-only-cln--model-7">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="504.31136" y="179.520457" transform="rotate(-0 504.31136 179.520457)">ABot-M0</text>
+   </g>
+   <g id="robotwin-clean-only-cln--patch_13">
+    <path d="M 559.852172 102.507623 Q 556.855599 102.507623 553.859026 102.507623 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-clean-only-cln--model-4">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="563.35712" y="106.132623" transform="rotate(-0 563.35712 106.132623)">4D-WAM</text>
+   </g>
+   <g id="robotwin-clean-only-cln--patch_14">
+    <path d="M 440.453359 180.652075 Q 443.449678 180.652075 446.445997 180.652075 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-clean-only-cln--model-8">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="436.94752" y="184.277075" transform="rotate(-0 436.94752 184.277075)">X-WAM</text>
+   </g>
+   <g id="robotwin-clean-only-cln--patch_15">
+    <path d="M 284.314174 159.587049 Q 281.3125 159.587049 278.310827 159.587049 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-clean-only-cln--model-6">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="287.81024" y="163.212049" transform="rotate(-0 287.81024 163.212049)">π0.5</text>
    </g>
   </g>
  </g>
@@ -1888,82 +1820,69 @@
    <g id="robotwin-clean-only-avg--matplotlib.axis_1">
     <g id="robotwin-clean-only-avg--xtick_1">
      <g id="robotwin-clean-only-avg--line2d_1">
-      <path d="M 86.832 377.712 L 86.832 17.568 " clip-path="url(#robotwin-clean-only-avg--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
+      <path d="M 136.0368 377.712 L 136.0368 17.568 " clip-path="url(#robotwin-clean-only-avg--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
      <g id="robotwin-clean-only-avg--line2d_2">
       <defs>
        <path id="robotwin-clean-only-avg--m1ed09e7bcb" d="M 0 0 L 0 4 " style="stroke: #24364a; stroke-width: 0.8" />
       </defs>
       <g>
-       <use xlink:href="#robotwin-clean-only-avg--m1ed09e7bcb" x="86.832" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
+       <use xlink:href="#robotwin-clean-only-avg--m1ed09e7bcb" x="136.0368" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
      <g id="robotwin-clean-only-avg--text_1">
-      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="86.832" y="394.572" transform="rotate(-0 86.832 394.572)">0</text>
+      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="136.0368" y="394.572" transform="rotate(-0 136.0368 394.572)">2</text>
      </g>
     </g>
     <g id="robotwin-clean-only-avg--xtick_2">
      <g id="robotwin-clean-only-avg--line2d_3">
-      <path d="M 250.848 377.712 L 250.848 17.568 " clip-path="url(#robotwin-clean-only-avg--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
+      <path d="M 332.856 377.712 L 332.856 17.568 " clip-path="url(#robotwin-clean-only-avg--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
      <g id="robotwin-clean-only-avg--line2d_4">
       <g>
-       <use xlink:href="#robotwin-clean-only-avg--m1ed09e7bcb" x="250.848" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
+       <use xlink:href="#robotwin-clean-only-avg--m1ed09e7bcb" x="332.856" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
      <g id="robotwin-clean-only-avg--text_2">
-      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="250.848" y="394.572" transform="rotate(-0 250.848 394.572)">2</text>
+      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="332.856" y="394.572" transform="rotate(-0 332.856 394.572)">4</text>
      </g>
     </g>
     <g id="robotwin-clean-only-avg--xtick_3">
      <g id="robotwin-clean-only-avg--line2d_5">
-      <path d="M 414.864 377.712 L 414.864 17.568 " clip-path="url(#robotwin-clean-only-avg--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
+      <path d="M 529.6752 377.712 L 529.6752 17.568 " clip-path="url(#robotwin-clean-only-avg--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
      <g id="robotwin-clean-only-avg--line2d_6">
       <g>
-       <use xlink:href="#robotwin-clean-only-avg--m1ed09e7bcb" x="414.864" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
+       <use xlink:href="#robotwin-clean-only-avg--m1ed09e7bcb" x="529.6752" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
      <g id="robotwin-clean-only-avg--text_3">
-      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="414.864" y="394.572" transform="rotate(-0 414.864 394.572)">4</text>
+      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="529.6752" y="394.572" transform="rotate(-0 529.6752 394.572)">6</text>
      </g>
     </g>
     <g id="robotwin-clean-only-avg--xtick_4">
      <g id="robotwin-clean-only-avg--line2d_7">
-      <path d="M 578.88 377.712 L 578.88 17.568 " clip-path="url(#robotwin-clean-only-avg--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
+      <path d="M 726.4944 377.712 L 726.4944 17.568 " clip-path="url(#robotwin-clean-only-avg--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
      <g id="robotwin-clean-only-avg--line2d_8">
       <g>
-       <use xlink:href="#robotwin-clean-only-avg--m1ed09e7bcb" x="578.88" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
+       <use xlink:href="#robotwin-clean-only-avg--m1ed09e7bcb" x="726.4944" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
      <g id="robotwin-clean-only-avg--text_4">
-      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="578.88" y="394.572" transform="rotate(-0 578.88 394.572)">6</text>
+      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="726.4944" y="394.572" transform="rotate(-0 726.4944 394.572)">8</text>
      </g>
     </g>
-    <g id="robotwin-clean-only-avg--xtick_5">
-     <g id="robotwin-clean-only-avg--line2d_9">
-      <path d="M 742.896 377.712 L 742.896 17.568 " clip-path="url(#robotwin-clean-only-avg--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
-     </g>
-     <g id="robotwin-clean-only-avg--line2d_10">
-      <g>
-       <use xlink:href="#robotwin-clean-only-avg--m1ed09e7bcb" x="742.896" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
-      </g>
-     </g>
-     <g id="robotwin-clean-only-avg--text_5">
-      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="742.896" y="394.572" transform="rotate(-0 742.896 394.572)">8</text>
-     </g>
-    </g>
-    <g id="robotwin-clean-only-avg--text_6">
+    <g id="robotwin-clean-only-avg--text_5">
      <text style="font-size: 18px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle" x="455.868" y="416.398875" transform="rotate(-0 455.868 416.398875)">Model size (B)</text>
     </g>
    </g>
    <g id="robotwin-clean-only-avg--matplotlib.axis_2">
     <g id="robotwin-clean-only-avg--ytick_1">
-     <g id="robotwin-clean-only-avg--line2d_11">
+     <g id="robotwin-clean-only-avg--line2d_9">
       <path d="M 86.832 377.712 L 824.904 377.712 " clip-path="url(#robotwin-clean-only-avg--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
-     <g id="robotwin-clean-only-avg--line2d_12">
+     <g id="robotwin-clean-only-avg--line2d_10">
       <defs>
        <path id="robotwin-clean-only-avg--m29f0100b8c" d="M 0 0 L -4 0 " style="stroke: #24364a; stroke-width: 0.8" />
       </defs>
@@ -1971,76 +1890,76 @@
        <use xlink:href="#robotwin-clean-only-avg--m29f0100b8c" x="86.832" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
-     <g id="robotwin-clean-only-avg--text_7">
+     <g id="robotwin-clean-only-avg--text_6">
       <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="79.332" y="382.392" transform="rotate(-0 79.332 382.392)">30</text>
      </g>
     </g>
     <g id="robotwin-clean-only-avg--ytick_2">
-     <g id="robotwin-clean-only-avg--line2d_13">
+     <g id="robotwin-clean-only-avg--line2d_11">
       <path d="M 86.832 313.400571 L 824.904 313.400571 " clip-path="url(#robotwin-clean-only-avg--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
-     <g id="robotwin-clean-only-avg--line2d_14">
+     <g id="robotwin-clean-only-avg--line2d_12">
       <g>
        <use xlink:href="#robotwin-clean-only-avg--m29f0100b8c" x="86.832" y="313.400571" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
-     <g id="robotwin-clean-only-avg--text_8">
+     <g id="robotwin-clean-only-avg--text_7">
       <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="79.332" y="318.080571" transform="rotate(-0 79.332 318.080571)">40</text>
      </g>
     </g>
     <g id="robotwin-clean-only-avg--ytick_3">
-     <g id="robotwin-clean-only-avg--line2d_15">
+     <g id="robotwin-clean-only-avg--line2d_13">
       <path d="M 86.832 249.089143 L 824.904 249.089143 " clip-path="url(#robotwin-clean-only-avg--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
-     <g id="robotwin-clean-only-avg--line2d_16">
+     <g id="robotwin-clean-only-avg--line2d_14">
       <g>
        <use xlink:href="#robotwin-clean-only-avg--m29f0100b8c" x="86.832" y="249.089143" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
-     <g id="robotwin-clean-only-avg--text_9">
+     <g id="robotwin-clean-only-avg--text_8">
       <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="79.332" y="253.769143" transform="rotate(-0 79.332 253.769143)">50</text>
      </g>
     </g>
     <g id="robotwin-clean-only-avg--ytick_4">
-     <g id="robotwin-clean-only-avg--line2d_17">
+     <g id="robotwin-clean-only-avg--line2d_15">
       <path d="M 86.832 184.777714 L 824.904 184.777714 " clip-path="url(#robotwin-clean-only-avg--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
-     <g id="robotwin-clean-only-avg--line2d_18">
+     <g id="robotwin-clean-only-avg--line2d_16">
       <g>
        <use xlink:href="#robotwin-clean-only-avg--m29f0100b8c" x="86.832" y="184.777714" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
-     <g id="robotwin-clean-only-avg--text_10">
+     <g id="robotwin-clean-only-avg--text_9">
       <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="79.332" y="189.457714" transform="rotate(-0 79.332 189.457714)">60</text>
      </g>
     </g>
     <g id="robotwin-clean-only-avg--ytick_5">
-     <g id="robotwin-clean-only-avg--line2d_19">
+     <g id="robotwin-clean-only-avg--line2d_17">
       <path d="M 86.832 120.466286 L 824.904 120.466286 " clip-path="url(#robotwin-clean-only-avg--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
-     <g id="robotwin-clean-only-avg--line2d_20">
+     <g id="robotwin-clean-only-avg--line2d_18">
       <g>
        <use xlink:href="#robotwin-clean-only-avg--m29f0100b8c" x="86.832" y="120.466286" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
-     <g id="robotwin-clean-only-avg--text_11">
+     <g id="robotwin-clean-only-avg--text_10">
       <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="79.332" y="125.146286" transform="rotate(-0 79.332 125.146286)">70</text>
      </g>
     </g>
     <g id="robotwin-clean-only-avg--ytick_6">
-     <g id="robotwin-clean-only-avg--line2d_21">
+     <g id="robotwin-clean-only-avg--line2d_19">
       <path d="M 86.832 56.154857 L 824.904 56.154857 " clip-path="url(#robotwin-clean-only-avg--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
-     <g id="robotwin-clean-only-avg--line2d_22">
+     <g id="robotwin-clean-only-avg--line2d_20">
       <g>
        <use xlink:href="#robotwin-clean-only-avg--m29f0100b8c" x="86.832" y="56.154857" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
-     <g id="robotwin-clean-only-avg--text_12">
+     <g id="robotwin-clean-only-avg--text_11">
       <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="79.332" y="60.834857" transform="rotate(-0 79.332 60.834857)">80</text>
      </g>
     </g>
-    <g id="robotwin-clean-only-avg--text_13">
+    <g id="robotwin-clean-only-avg--text_12">
      <text style="font-size: 18px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle" x="51.772" y="197.64" transform="rotate(-90 51.772 197.64)">Success rate (%)</text>
     </g>
    </g>
@@ -2055,7 +1974,7 @@
      <path id="robotwin-clean-only-avg--ma983c5e746" d="M 0 -4.873397 L -4.873397 4.873397 L 4.873397 4.873397 z " style="stroke: #ffffff; stroke-width: 0.7" />
     </defs>
     <g clip-path="url(#robotwin-clean-only-avg--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-avg--ma983c5e746" x="792.1008" y="49.723714" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-only-avg--ma983c5e746" x="785.54016" y="49.723714" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-only-avg--marker-2">
@@ -2063,67 +1982,47 @@
      <path id="robotwin-clean-only-avg--mf08c9a11ba" d="M 0 4.873397 C 1.29244 4.873397 2.532119 4.359905 3.446012 3.446012 C 4.359905 2.532119 4.873397 1.29244 4.873397 0 C 4.873397 -1.29244 4.359905 -2.532119 3.446012 -3.446012 C 2.532119 -4.359905 1.29244 -4.873397 0 -4.873397 C -1.29244 -4.873397 -2.532119 -4.359905 -3.446012 -3.446012 C -4.359905 -2.532119 -4.873397 -1.29244 -4.873397 0 C -4.873397 1.29244 -4.359905 2.532119 -3.446012 3.446012 C -2.532119 4.359905 -1.29244 4.873397 0 4.873397 z " style="stroke: #ffffff; stroke-width: 0.7" />
     </defs>
     <g clip-path="url(#robotwin-clean-only-avg--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-avg--mf08c9a11ba" x="488.6712" y="74.805171" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-only-avg--mf08c9a11ba" x="421.42464" y="74.805171" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-only-avg--marker-3">
     <g clip-path="url(#robotwin-clean-only-avg--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-avg--ma983c5e746" x="759.2976" y="109.533343" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-only-avg--ma983c5e746" x="549.35712" y="126.897429" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-only-avg--marker-4">
     <g clip-path="url(#robotwin-clean-only-avg--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-avg--ma983c5e746" x="595.2816" y="126.897429" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-only-avg--mf08c9a11ba" x="283.6512" y="137.187257" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-only-avg--marker-5">
     <g clip-path="url(#robotwin-clean-only-avg--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-avg--mf08c9a11ba" x="373.86" y="137.187257" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-only-avg--ma983c5e746" x="549.35712" y="173.844771" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-only-avg--marker-6">
     <g clip-path="url(#robotwin-clean-only-avg--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-avg--ma983c5e746" x="595.2816" y="173.844771" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-only-avg--mf08c9a11ba" x="273.81024" y="181.562143" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-only-avg--marker-7">
     <g clip-path="url(#robotwin-clean-only-avg--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-avg--mf08c9a11ba" x="365.6592" y="181.562143" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-only-avg--mf08c9a11ba" x="490.31136" y="227.223257" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-only-avg--marker-8">
     <g clip-path="url(#robotwin-clean-only-avg--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-avg--mf08c9a11ba" x="546.0768" y="227.223257" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-only-avg--mf08c9a11ba" x="696.97152" y="236.226857" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-only-avg--marker-9">
     <g clip-path="url(#robotwin-clean-only-avg--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-avg--mf08c9a11ba" x="718.2936" y="236.226857" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-only-avg--ma983c5e746" x="450.94752" y="262.594543" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-only-avg--marker-10">
     <g clip-path="url(#robotwin-clean-only-avg--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-avg--ma983c5e746" x="513.2736" y="262.594543" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
-    </g>
-   </g>
-   <g id="robotwin-clean-only-avg--marker-11">
-    <g clip-path="url(#robotwin-clean-only-avg--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-avg--mf08c9a11ba" x="160.6392" y="284.460429" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
-    </g>
-   </g>
-   <g id="robotwin-clean-only-avg--marker-12">
-    <g clip-path="url(#robotwin-clean-only-avg--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-avg--ma983c5e746" x="595.2816" y="314.043686" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
-    </g>
-   </g>
-   <g id="robotwin-clean-only-avg--marker-13">
-    <g clip-path="url(#robotwin-clean-only-avg--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-avg--ma983c5e746" x="701.892" y="353.273657" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
-    </g>
-   </g>
-   <g id="robotwin-clean-only-avg--marker-14">
-    <g clip-path="url(#robotwin-clean-only-avg--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-avg--mf08c9a11ba" x="341.0568" y="363.563486" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-only-avg--mf08c9a11ba" x="244.28736" y="363.563486" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-only-avg--marker-0">
@@ -2131,11 +2030,11 @@
      <path id="robotwin-clean-only-avg--mab860e9137" d="M 0 6.892024 C 1.827786 6.892024 3.580957 6.165837 4.873397 4.873397 C 6.165837 3.580957 6.892024 1.827786 6.892024 0 C 6.892024 -1.827786 6.165837 -3.580957 4.873397 -4.873397 C 3.580957 -6.165837 1.827786 -6.892024 0 -6.892024 C -1.827786 -6.892024 -3.580957 -6.165837 -4.873397 -4.873397 C -6.165837 -3.580957 -6.892024 -1.827786 -6.892024 0 C -6.892024 1.827786 -6.165837 3.580957 -4.873397 4.873397 C -3.580957 6.165837 -1.827786 6.892024 0 6.892024 z " style="stroke: #ffffff; stroke-width: 0.7" />
     </defs>
     <g clip-path="url(#robotwin-clean-only-avg--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-only-avg--mab860e9137" x="283.6512" y="42.006343" style="fill: #ea5a2e; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-only-avg--mab860e9137" x="175.40064" y="42.006343" style="fill: #ea5a2e; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-only-avg--legend_1">
-    <g id="robotwin-clean-only-avg--line2d_23">
+    <g id="robotwin-clean-only-avg--line2d_21">
      <defs>
       <path id="robotwin-clean-only-avg--med6a0aa6fe" d="M 0 3 C 0.795609 3 1.55874 2.683901 2.12132 2.12132 C 2.683901 1.55874 3 0.795609 3 0 C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 C 1.55874 -2.683901 0.795609 -3 0 -3 C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 C -2.683901 -1.55874 -3 -0.795609 -3 0 C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 C -1.55874 2.683901 -0.795609 3 0 3 z " style="stroke: #388fcc" />
      </defs>
@@ -2143,10 +2042,10 @@
       <use xlink:href="#robotwin-clean-only-avg--med6a0aa6fe" x="849.77508" y="29.208" style="fill: #388fcc; stroke: #388fcc" />
      </g>
     </g>
-    <g id="robotwin-clean-only-avg--text_14">
+    <g id="robotwin-clean-only-avg--text_13">
      <text style="font-size: 12px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start" x="861.17508" y="33.408" transform="rotate(-0 861.17508 33.408)">VLA</text>
     </g>
-    <g id="robotwin-clean-only-avg--line2d_24">
+    <g id="robotwin-clean-only-avg--line2d_22">
      <defs>
       <path id="robotwin-clean-only-avg--mc8e52f2ed6" d="M 0 -3 L -3 3 L 3 3 z " style="stroke: #3eabcc; stroke-linejoin: miter" />
      </defs>
@@ -2154,10 +2053,10 @@
       <use xlink:href="#robotwin-clean-only-avg--mc8e52f2ed6" x="849.77508" y="53.15925" style="fill: #3eabcc; stroke: #3eabcc; stroke-linejoin: miter" />
      </g>
     </g>
-    <g id="robotwin-clean-only-avg--text_15">
+    <g id="robotwin-clean-only-avg--text_14">
      <text style="font-size: 12px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start" x="861.17508" y="57.35925" transform="rotate(-0 861.17508 57.35925)">WAM (Video)</text>
     </g>
-    <g id="robotwin-clean-only-avg--line2d_25">
+    <g id="robotwin-clean-only-avg--line2d_23">
      <defs>
       <path id="robotwin-clean-only-avg--mc742ce90ab" d="M 0 3 C 0.795609 3 1.55874 2.683901 2.12132 2.12132 C 2.683901 1.55874 3 0.795609 3 0 C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 C 1.55874 -2.683901 0.795609 -3 0 -3 C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 C -2.683901 -1.55874 -3 -0.795609 -3 0 C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 C -1.55874 2.683901 -0.795609 3 0 3 z " style="stroke: #ea5a2e" />
      </defs>
@@ -2165,99 +2064,75 @@
       <use xlink:href="#robotwin-clean-only-avg--mc742ce90ab" x="849.77508" y="76.43925" style="fill: #ea5a2e; stroke: #ea5a2e" />
      </g>
     </g>
-    <g id="robotwin-clean-only-avg--text_16">
+    <g id="robotwin-clean-only-avg--text_15">
      <text style="font-size: 12px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start" x="861.17508" y="80.63925" transform="rotate(-0 861.17508 80.63925)">CogACT2</text>
     </g>
    </g>
    <g id="robotwin-clean-only-avg--patch_5">
-    <path d="M 294.155786 42.006343 Q 291.153926 42.006343 288.152066 42.006343 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+    <path d="M 185.905226 42.006343 Q 182.903366 42.006343 179.901506 42.006343 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
    </g>
    <g id="robotwin-clean-only-avg--model-0">
-    <text style="font-size: 16px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #ea5a2e" x="297.6512" y="46.637593" transform="rotate(-0 297.6512 46.637593)">CogACT2 (82.2%)</text>
+    <text style="font-size: 16px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #ea5a2e" x="189.40064" y="46.637593" transform="rotate(-0 189.40064 46.637593)">CogACT2 (82.2%)</text>
    </g>
    <g id="robotwin-clean-only-avg--patch_6">
-    <path d="M 384.364413 137.187257 Q 381.362603 137.187257 378.360792 137.187257 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-only-avg--model-5">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="387.86" y="140.725031" transform="rotate(-0 387.86 140.725031)">GigaBrain-0.7-BaseVLA</text>
-   </g>
-   <g id="robotwin-clean-only-avg--patch_7">
-    <path d="M 499.174731 74.805171 Q 496.173172 74.805171 493.171614 74.805171 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-only-avg--model-2">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="502.6712" y="78.430171" transform="rotate(-0 502.6712 78.430171)">Qwen-RobotManip</text>
-   </g>
-   <g id="robotwin-clean-only-avg--patch_8">
-    <path d="M 707.790069 236.226857 Q 710.791628 236.226857 713.793186 236.226857 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-only-avg--model-9">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="704.2936" y="239.764631" transform="rotate(-0 704.2936 239.764631)">Spatial Forcing</text>
-   </g>
-   <g id="robotwin-clean-only-avg--patch_9">
-    <path d="M 781.604996 49.723714 Q 784.601784 49.723714 787.598572 49.723714 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-only-avg--model-1">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="778.1008" y="53.348714" transform="rotate(-0 778.1008 53.348714)">InternW0-Δ</text>
-   </g>
-   <g id="robotwin-clean-only-avg--patch_10">
-    <path d="M 363.313774 357.757318 Q 354.362895 360.09233 345.412016 362.427342 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-only-avg--model-14">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="355.0568" y="352.188486" transform="rotate(-0 355.0568 352.188486)">GR00T-N1.7</text>
-   </g>
-   <g id="robotwin-clean-only-avg--patch_11">
-    <path d="M 605.777313 126.897429 Q 602.780551 126.897429 599.78379 126.897429 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+    <path d="M 294.155613 137.187257 Q 291.153803 137.187257 288.151992 137.187257 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
    </g>
    <g id="robotwin-clean-only-avg--model-4">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="609.2816" y="130.522429" transform="rotate(-0 609.2816 130.522429)">OpenWAM-α</text>
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="297.6512" y="140.725031" transform="rotate(-0 297.6512 140.725031)">GigaBrain-0.7-BaseVLA</text>
    </g>
-   <g id="robotwin-clean-only-avg--patch_12">
-    <path d="M 605.784914 314.043686 Q 602.783418 314.043686 599.781921 314.043686 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   <g id="robotwin-clean-only-avg--patch_7">
+    <path d="M 431.928171 74.805171 Q 428.926612 74.805171 425.925054 74.805171 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
    </g>
-   <g id="robotwin-clean-only-avg--model-12">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="609.2816" y="317.668686" transform="rotate(-0 609.2816 317.668686)">Fast-WAM</text>
+   <g id="robotwin-clean-only-avg--model-2">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="435.42464" y="78.430171" transform="rotate(-0 435.42464 78.430171)">Qwen-RobotManip</text>
    </g>
-   <g id="robotwin-clean-only-avg--patch_13">
-    <path d="M 535.580031 227.223257 Q 538.579657 227.223257 541.579283 227.223257 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   <g id="robotwin-clean-only-avg--patch_8">
+    <path d="M 686.467989 236.226857 Q 689.469548 236.226857 692.471106 236.226857 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
    </g>
    <g id="robotwin-clean-only-avg--model-8">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="532.0768" y="230.848257" transform="rotate(-0 532.0768 230.848257)">ABot-M0</text>
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="682.97152" y="239.764631" transform="rotate(-0 682.97152 239.764631)">Spatial Forcing</text>
    </g>
-   <g id="robotwin-clean-only-avg--patch_14">
-    <path d="M 712.388769 353.273657 Q 709.389143 353.273657 706.389517 353.273657 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   <g id="robotwin-clean-only-avg--patch_9">
+    <path d="M 775.044356 49.723714 Q 778.041144 49.723714 781.037932 49.723714 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
    </g>
-   <g id="robotwin-clean-only-avg--model-13">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="715.892" y="356.898657" transform="rotate(-0 715.892 356.898657)">AHA-WAM</text>
+   <g id="robotwin-clean-only-avg--model-1">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="771.54016" y="53.348714" transform="rotate(-0 771.54016 53.348714)">InternW0-Δ</text>
    </g>
-   <g id="robotwin-clean-only-avg--patch_15">
-    <path d="M 744.173361 103.875897 Q 749.628943 105.916638 755.084525 107.95738 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-only-avg--model-3">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="745.2976" y="98.158343" transform="rotate(-0 745.2976 98.158343)">UniWAM</text>
-   </g>
-   <g id="robotwin-clean-only-avg--patch_16">
-    <path d="M 605.776652 173.844771 Q 602.780079 173.844771 599.783506 173.844771 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-only-avg--model-6">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="609.2816" y="177.469771" transform="rotate(-0 609.2816 177.469771)">4D-WAM</text>
-   </g>
-   <g id="robotwin-clean-only-avg--patch_17">
-    <path d="M 523.767761 262.594543 Q 520.771442 262.594543 517.775123 262.594543 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   <g id="robotwin-clean-only-avg--patch_10">
+    <path d="M 266.544334 357.757318 Q 257.593455 360.09233 248.642576 362.427342 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
    </g>
    <g id="robotwin-clean-only-avg--model-10">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="527.2736" y="266.219543" transform="rotate(-0 527.2736 266.219543)">X-WAM</text>
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="258.28736" y="352.188486" transform="rotate(-0 258.28736 352.188486)">GR00T-N1.7</text>
    </g>
-   <g id="robotwin-clean-only-avg--patch_18">
-    <path d="M 171.133361 284.460429 Q 168.137042 284.460429 165.140723 284.460429 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   <g id="robotwin-clean-only-avg--patch_11">
+    <path d="M 559.852833 126.897429 Q 556.856071 126.897429 553.85931 126.897429 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
    </g>
-   <g id="robotwin-clean-only-avg--model-11">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="174.6392" y="288.085429" transform="rotate(-0 174.6392 288.085429)">X-VLA</text>
+   <g id="robotwin-clean-only-avg--model-3">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="563.35712" y="130.522429" transform="rotate(-0 563.35712 130.522429)">OpenWAM-α</text>
    </g>
-   <g id="robotwin-clean-only-avg--patch_19">
-    <path d="M 376.163134 181.562143 Q 373.16146 181.562143 370.159787 181.562143 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   <g id="robotwin-clean-only-avg--patch_12">
+    <path d="M 479.814591 227.223257 Q 482.814217 227.223257 485.813843 227.223257 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
    </g>
    <g id="robotwin-clean-only-avg--model-7">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="379.6592" y="185.187143" transform="rotate(-0 379.6592 185.187143)">π0.5</text>
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="476.31136" y="230.848257" transform="rotate(-0 476.31136 230.848257)">ABot-M0</text>
+   </g>
+   <g id="robotwin-clean-only-avg--patch_13">
+    <path d="M 559.852172 173.844771 Q 556.855599 173.844771 553.859026 173.844771 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-clean-only-avg--model-5">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="563.35712" y="177.469771" transform="rotate(-0 563.35712 177.469771)">4D-WAM</text>
+   </g>
+   <g id="robotwin-clean-only-avg--patch_14">
+    <path d="M 461.441681 262.594543 Q 458.445362 262.594543 455.449043 262.594543 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-clean-only-avg--model-9">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="464.94752" y="266.219543" transform="rotate(-0 464.94752 266.219543)">X-WAM</text>
+   </g>
+   <g id="robotwin-clean-only-avg--patch_15">
+    <path d="M 284.314174 181.562143 Q 281.3125 181.562143 278.310827 181.562143 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-clean-only-avg--model-6">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="287.81024" y="185.187143" transform="rotate(-0 287.81024 185.187143)">π0.5</text>
    </g>
   </g>
  </g>
@@ -2295,108 +2170,69 @@
    <g id="robotwin-clean-random-clean-random-cln--matplotlib.axis_1">
     <g id="robotwin-clean-random-clean-random-cln--xtick_1">
      <g id="robotwin-clean-random-clean-random-cln--line2d_1">
-      <path d="M 86.832 377.712 L 86.832 17.568 " clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
+      <path d="M 136.0368 377.712 L 136.0368 17.568 " clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
      <g id="robotwin-clean-random-clean-random-cln--line2d_2">
       <defs>
        <path id="robotwin-clean-random-clean-random-cln--m1ed09e7bcb" d="M 0 0 L 0 4 " style="stroke: #24364a; stroke-width: 0.8" />
       </defs>
       <g>
-       <use xlink:href="#robotwin-clean-random-clean-random-cln--m1ed09e7bcb" x="86.832" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
+       <use xlink:href="#robotwin-clean-random-clean-random-cln--m1ed09e7bcb" x="136.0368" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
      <g id="robotwin-clean-random-clean-random-cln--text_1">
-      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="86.832" y="394.572" transform="rotate(-0 86.832 394.572)">2</text>
+      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="136.0368" y="394.572" transform="rotate(-0 136.0368 394.572)">2</text>
      </g>
     </g>
     <g id="robotwin-clean-random-clean-random-cln--xtick_2">
      <g id="robotwin-clean-random-clean-random-cln--line2d_3">
-      <path d="M 209.844 377.712 L 209.844 17.568 " clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
-     </g>
-     <g id="robotwin-clean-random-clean-random-cln--line2d_4">
-      <g>
-       <use xlink:href="#robotwin-clean-random-clean-random-cln--m1ed09e7bcb" x="209.844" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
-      </g>
-     </g>
-     <g id="robotwin-clean-random-clean-random-cln--text_2">
-      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="209.844" y="394.572" transform="rotate(-0 209.844 394.572)">4</text>
-     </g>
-    </g>
-    <g id="robotwin-clean-random-clean-random-cln--xtick_3">
-     <g id="robotwin-clean-random-clean-random-cln--line2d_5">
       <path d="M 332.856 377.712 L 332.856 17.568 " clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
-     <g id="robotwin-clean-random-clean-random-cln--line2d_6">
+     <g id="robotwin-clean-random-clean-random-cln--line2d_4">
       <g>
        <use xlink:href="#robotwin-clean-random-clean-random-cln--m1ed09e7bcb" x="332.856" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
+     <g id="robotwin-clean-random-clean-random-cln--text_2">
+      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="332.856" y="394.572" transform="rotate(-0 332.856 394.572)">4</text>
+     </g>
+    </g>
+    <g id="robotwin-clean-random-clean-random-cln--xtick_3">
+     <g id="robotwin-clean-random-clean-random-cln--line2d_5">
+      <path d="M 529.6752 377.712 L 529.6752 17.568 " clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
+     </g>
+     <g id="robotwin-clean-random-clean-random-cln--line2d_6">
+      <g>
+       <use xlink:href="#robotwin-clean-random-clean-random-cln--m1ed09e7bcb" x="529.6752" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
+      </g>
+     </g>
      <g id="robotwin-clean-random-clean-random-cln--text_3">
-      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="332.856" y="394.572" transform="rotate(-0 332.856 394.572)">6</text>
+      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="529.6752" y="394.572" transform="rotate(-0 529.6752 394.572)">6</text>
      </g>
     </g>
     <g id="robotwin-clean-random-clean-random-cln--xtick_4">
      <g id="robotwin-clean-random-clean-random-cln--line2d_7">
-      <path d="M 455.868 377.712 L 455.868 17.568 " clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
+      <path d="M 726.4944 377.712 L 726.4944 17.568 " clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
      <g id="robotwin-clean-random-clean-random-cln--line2d_8">
       <g>
-       <use xlink:href="#robotwin-clean-random-clean-random-cln--m1ed09e7bcb" x="455.868" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
+       <use xlink:href="#robotwin-clean-random-clean-random-cln--m1ed09e7bcb" x="726.4944" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
      <g id="robotwin-clean-random-clean-random-cln--text_4">
-      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="455.868" y="394.572" transform="rotate(-0 455.868 394.572)">8</text>
+      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="726.4944" y="394.572" transform="rotate(-0 726.4944 394.572)">8</text>
      </g>
     </g>
-    <g id="robotwin-clean-random-clean-random-cln--xtick_5">
-     <g id="robotwin-clean-random-clean-random-cln--line2d_9">
-      <path d="M 578.88 377.712 L 578.88 17.568 " clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
-     </g>
-     <g id="robotwin-clean-random-clean-random-cln--line2d_10">
-      <g>
-       <use xlink:href="#robotwin-clean-random-clean-random-cln--m1ed09e7bcb" x="578.88" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
-      </g>
-     </g>
-     <g id="robotwin-clean-random-clean-random-cln--text_5">
-      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="578.88" y="394.572" transform="rotate(-0 578.88 394.572)">10</text>
-     </g>
-    </g>
-    <g id="robotwin-clean-random-clean-random-cln--xtick_6">
-     <g id="robotwin-clean-random-clean-random-cln--line2d_11">
-      <path d="M 701.892 377.712 L 701.892 17.568 " clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
-     </g>
-     <g id="robotwin-clean-random-clean-random-cln--line2d_12">
-      <g>
-       <use xlink:href="#robotwin-clean-random-clean-random-cln--m1ed09e7bcb" x="701.892" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
-      </g>
-     </g>
-     <g id="robotwin-clean-random-clean-random-cln--text_6">
-      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="701.892" y="394.572" transform="rotate(-0 701.892 394.572)">12</text>
-     </g>
-    </g>
-    <g id="robotwin-clean-random-clean-random-cln--xtick_7">
-     <g id="robotwin-clean-random-clean-random-cln--line2d_13">
-      <path d="M 824.904 377.712 L 824.904 17.568 " clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
-     </g>
-     <g id="robotwin-clean-random-clean-random-cln--line2d_14">
-      <g>
-       <use xlink:href="#robotwin-clean-random-clean-random-cln--m1ed09e7bcb" x="824.904" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
-      </g>
-     </g>
-     <g id="robotwin-clean-random-clean-random-cln--text_7">
-      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="824.904" y="394.572" transform="rotate(-0 824.904 394.572)">14</text>
-     </g>
-    </g>
-    <g id="robotwin-clean-random-clean-random-cln--text_8">
+    <g id="robotwin-clean-random-clean-random-cln--text_5">
      <text style="font-size: 18px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle" x="455.868" y="416.398875" transform="rotate(-0 455.868 416.398875)">Model size (B)</text>
     </g>
    </g>
    <g id="robotwin-clean-random-clean-random-cln--matplotlib.axis_2">
     <g id="robotwin-clean-random-clean-random-cln--ytick_1">
-     <g id="robotwin-clean-random-clean-random-cln--line2d_15">
+     <g id="robotwin-clean-random-clean-random-cln--line2d_9">
       <path d="M 86.832 304.046182 L 824.904 304.046182 " clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
-     <g id="robotwin-clean-random-clean-random-cln--line2d_16">
+     <g id="robotwin-clean-random-clean-random-cln--line2d_10">
       <defs>
        <path id="robotwin-clean-random-clean-random-cln--m29f0100b8c" d="M 0 0 L -4 0 " style="stroke: #24364a; stroke-width: 0.8" />
       </defs>
@@ -2404,50 +2240,50 @@
        <use xlink:href="#robotwin-clean-random-clean-random-cln--m29f0100b8c" x="86.832" y="304.046182" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
-     <g id="robotwin-clean-random-clean-random-cln--text_9">
+     <g id="robotwin-clean-random-clean-random-cln--text_6">
       <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="79.332" y="308.726182" transform="rotate(-0 79.332 308.726182)">80</text>
      </g>
     </g>
     <g id="robotwin-clean-random-clean-random-cln--ytick_2">
-     <g id="robotwin-clean-random-clean-random-cln--line2d_17">
+     <g id="robotwin-clean-random-clean-random-cln--line2d_11">
       <path d="M 86.832 222.195273 L 824.904 222.195273 " clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
-     <g id="robotwin-clean-random-clean-random-cln--line2d_18">
+     <g id="robotwin-clean-random-clean-random-cln--line2d_12">
       <g>
        <use xlink:href="#robotwin-clean-random-clean-random-cln--m29f0100b8c" x="86.832" y="222.195273" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
-     <g id="robotwin-clean-random-clean-random-cln--text_10">
+     <g id="robotwin-clean-random-clean-random-cln--text_7">
       <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="79.332" y="226.875273" transform="rotate(-0 79.332 226.875273)">85</text>
      </g>
     </g>
     <g id="robotwin-clean-random-clean-random-cln--ytick_3">
-     <g id="robotwin-clean-random-clean-random-cln--line2d_19">
+     <g id="robotwin-clean-random-clean-random-cln--line2d_13">
       <path d="M 86.832 140.344364 L 824.904 140.344364 " clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
-     <g id="robotwin-clean-random-clean-random-cln--line2d_20">
+     <g id="robotwin-clean-random-clean-random-cln--line2d_14">
       <g>
        <use xlink:href="#robotwin-clean-random-clean-random-cln--m29f0100b8c" x="86.832" y="140.344364" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
-     <g id="robotwin-clean-random-clean-random-cln--text_11">
+     <g id="robotwin-clean-random-clean-random-cln--text_8">
       <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="79.332" y="145.024364" transform="rotate(-0 79.332 145.024364)">90</text>
      </g>
     </g>
     <g id="robotwin-clean-random-clean-random-cln--ytick_4">
-     <g id="robotwin-clean-random-clean-random-cln--line2d_21">
+     <g id="robotwin-clean-random-clean-random-cln--line2d_15">
       <path d="M 86.832 58.493455 L 824.904 58.493455 " clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
-     <g id="robotwin-clean-random-clean-random-cln--line2d_22">
+     <g id="robotwin-clean-random-clean-random-cln--line2d_16">
       <g>
        <use xlink:href="#robotwin-clean-random-clean-random-cln--m29f0100b8c" x="86.832" y="58.493455" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
-     <g id="robotwin-clean-random-clean-random-cln--text_12">
+     <g id="robotwin-clean-random-clean-random-cln--text_9">
       <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="79.332" y="63.173455" transform="rotate(-0 79.332 63.173455)">95</text>
      </g>
     </g>
-    <g id="robotwin-clean-random-clean-random-cln--text_13">
+    <g id="robotwin-clean-random-clean-random-cln--text_10">
      <text style="font-size: 18px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle" x="51.772" y="197.64" transform="rotate(-90 51.772 197.64)">Success rate (%)</text>
     </g>
    </g>
@@ -2462,80 +2298,60 @@
      <path id="robotwin-clean-random-clean-random-cln--ma983c5e746" d="M 0 -4.873397 L -4.873397 4.873397 L 4.873397 4.873397 z " style="stroke: #ffffff; stroke-width: 0.7" />
     </defs>
     <g clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-cln--ma983c5e746" x="271.35" y="74.863636" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-random-clean-random-cln--ma983c5e746" x="431.2656" y="74.863636" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-random-clean-random-cln--marker-2">
     <g clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-cln--ma983c5e746" x="800.3016" y="78.137673" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-random-clean-random-cln--ma983c5e746" x="549.35712" y="79.774691" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-random-clean-random-cln--marker-3">
-    <g clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-cln--ma983c5e746" x="345.1572" y="79.774691" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
-    </g>
-   </g>
-   <g id="robotwin-clean-random-clean-random-cln--marker-4">
     <defs>
      <path id="robotwin-clean-random-clean-random-cln--mf08c9a11ba" d="M 0 4.873397 C 1.29244 4.873397 2.532119 4.359905 3.446012 3.446012 C 4.359905 2.532119 4.873397 1.29244 4.873397 0 C 4.873397 -1.29244 4.359905 -2.532119 3.446012 -3.446012 C 2.532119 -4.359905 1.29244 -4.873397 0 -4.873397 C -1.29244 -4.873397 -2.532119 -4.359905 -3.446012 -3.446012 C -4.359905 -2.532119 -4.873397 -1.29244 -4.873397 0 C -4.873397 1.29244 -4.359905 2.532119 -3.446012 3.446012 C -2.532119 4.359905 -1.29244 4.873397 0 4.873397 z " style="stroke: #ffffff; stroke-width: 0.7" />
     </defs>
     <g clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-cln--mf08c9a11ba" x="265.1994" y="79.774691" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-random-clean-random-cln--mf08c9a11ba" x="421.42464" y="79.774691" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
+    </g>
+   </g>
+   <g id="robotwin-clean-random-clean-random-cln--marker-4">
+    <g clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)">
+     <use xlink:href="#robotwin-clean-random-clean-random-cln--ma983c5e746" x="687.13056" y="87.959782" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-random-clean-random-cln--marker-5">
     <g clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-cln--ma983c5e746" x="425.115" y="84.685745" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-random-clean-random-cln--ma983c5e746" x="480.4704" y="92.870836" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-random-clean-random-cln--marker-6">
     <g clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-cln--ma983c5e746" x="431.2656" y="87.959782" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-random-clean-random-cln--ma983c5e746" x="549.35712" y="109.241018" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-random-clean-random-cln--marker-7">
     <g clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-cln--ma983c5e746" x="302.103" y="92.870836" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-random-clean-random-cln--mf08c9a11ba" x="234.4464" y="137.070327" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-random-clean-random-cln--marker-8">
     <g clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-cln--mf08c9a11ba" x="240.597" y="99.418909" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-random-clean-random-cln--ma983c5e746" x="746.17632" y="161.6256" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-random-clean-random-cln--marker-9">
     <g clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-cln--ma983c5e746" x="345.1572" y="109.241018" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-random-clean-random-cln--mf08c9a11ba" x="352.53792" y="163.262618" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-random-clean-random-cln--marker-10">
     <g clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-cln--mf08c9a11ba" x="240.597" y="125.6112" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-random-clean-random-cln--mf08c9a11ba" x="490.31136" y="204.188073" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-random-clean-random-cln--marker-11">
     <g clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-cln--mf08c9a11ba" x="148.338" y="137.070327" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
-    </g>
-   </g>
-   <g id="robotwin-clean-random-clean-random-cln--marker-12">
-    <g clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-cln--ma983c5e746" x="468.1692" y="161.6256" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
-    </g>
-   </g>
-   <g id="robotwin-clean-random-clean-random-cln--marker-13">
-    <g clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-cln--mf08c9a11ba" x="222.1452" y="163.262618" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
-    </g>
-   </g>
-   <g id="robotwin-clean-random-clean-random-cln--marker-14">
-    <g clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-cln--mf08c9a11ba" x="308.2536" y="204.188073" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
-    </g>
-   </g>
-   <g id="robotwin-clean-random-clean-random-cln--marker-15">
-    <g clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-cln--mf08c9a11ba" x="172.9404" y="259.846691" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-random-clean-random-cln--mf08c9a11ba" x="273.81024" y="259.846691" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-random-clean-random-cln--marker-0">
@@ -2543,11 +2359,11 @@
      <path id="robotwin-clean-random-clean-random-cln--mab860e9137" d="M 0 6.892024 C 1.827786 6.892024 3.580957 6.165837 4.873397 4.873397 C 6.165837 3.580957 6.892024 1.827786 6.892024 0 C 6.892024 -1.827786 6.165837 -3.580957 4.873397 -4.873397 C 3.580957 -6.165837 1.827786 -6.892024 0 -6.892024 C -1.827786 -6.892024 -3.580957 -6.165837 -4.873397 -4.873397 C -6.165837 -3.580957 -6.892024 -1.827786 -6.892024 0 C -6.892024 1.827786 -6.165837 3.580957 -4.873397 4.873397 C -3.580957 6.165837 -1.827786 6.892024 0 6.892024 z " style="stroke: #ffffff; stroke-width: 0.7" />
     </defs>
     <g clip-path="url(#robotwin-clean-random-clean-random-cln--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-cln--mab860e9137" x="111.4344" y="43.760291" style="fill: #ea5a2e; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-random-clean-random-cln--mab860e9137" x="175.40064" y="43.760291" style="fill: #ea5a2e; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-random-clean-random-cln--legend_1">
-    <g id="robotwin-clean-random-clean-random-cln--line2d_23">
+    <g id="robotwin-clean-random-clean-random-cln--line2d_17">
      <defs>
       <path id="robotwin-clean-random-clean-random-cln--med6a0aa6fe" d="M 0 3 C 0.795609 3 1.55874 2.683901 2.12132 2.12132 C 2.683901 1.55874 3 0.795609 3 0 C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 C 1.55874 -2.683901 0.795609 -3 0 -3 C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 C -2.683901 -1.55874 -3 -0.795609 -3 0 C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 C -1.55874 2.683901 -0.795609 3 0 3 z " style="stroke: #388fcc" />
      </defs>
@@ -2555,10 +2371,10 @@
       <use xlink:href="#robotwin-clean-random-clean-random-cln--med6a0aa6fe" x="849.77508" y="29.208" style="fill: #388fcc; stroke: #388fcc" />
      </g>
     </g>
-    <g id="robotwin-clean-random-clean-random-cln--text_14">
+    <g id="robotwin-clean-random-clean-random-cln--text_11">
      <text style="font-size: 12px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start" x="861.17508" y="33.408" transform="rotate(-0 861.17508 33.408)">VLA</text>
     </g>
-    <g id="robotwin-clean-random-clean-random-cln--line2d_24">
+    <g id="robotwin-clean-random-clean-random-cln--line2d_18">
      <defs>
       <path id="robotwin-clean-random-clean-random-cln--mc8e52f2ed6" d="M 0 -3 L -3 3 L 3 3 z " style="stroke: #3eabcc; stroke-linejoin: miter" />
      </defs>
@@ -2566,10 +2382,10 @@
       <use xlink:href="#robotwin-clean-random-clean-random-cln--mc8e52f2ed6" x="849.77508" y="53.15925" style="fill: #3eabcc; stroke: #3eabcc; stroke-linejoin: miter" />
      </g>
     </g>
-    <g id="robotwin-clean-random-clean-random-cln--text_15">
+    <g id="robotwin-clean-random-clean-random-cln--text_12">
      <text style="font-size: 12px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start" x="861.17508" y="57.35925" transform="rotate(-0 861.17508 57.35925)">WAM (Video)</text>
     </g>
-    <g id="robotwin-clean-random-clean-random-cln--line2d_25">
+    <g id="robotwin-clean-random-clean-random-cln--line2d_19">
      <defs>
       <path id="robotwin-clean-random-clean-random-cln--mc742ce90ab" d="M 0 3 C 0.795609 3 1.55874 2.683901 2.12132 2.12132 C 2.683901 1.55874 3 0.795609 3 0 C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 C 1.55874 -2.683901 0.795609 -3 0 -3 C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 C -2.683901 -1.55874 -3 -0.795609 -3 0 C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 C -1.55874 2.683901 -0.795609 3 0 3 z " style="stroke: #ea5a2e" />
      </defs>
@@ -2577,105 +2393,81 @@
       <use xlink:href="#robotwin-clean-random-clean-random-cln--mc742ce90ab" x="849.77508" y="76.43925" style="fill: #ea5a2e; stroke: #ea5a2e" />
      </g>
     </g>
-    <g id="robotwin-clean-random-clean-random-cln--text_16">
+    <g id="robotwin-clean-random-clean-random-cln--text_13">
      <text style="font-size: 12px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start" x="861.17508" y="80.63925" transform="rotate(-0 861.17508 80.63925)">CogACT2</text>
     </g>
    </g>
    <g id="robotwin-clean-random-clean-random-cln--patch_5">
-    <path d="M 121.938986 43.760291 Q 118.937126 43.760291 115.935266 43.760291 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+    <path d="M 185.905226 43.760291 Q 182.903366 43.760291 179.901506 43.760291 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
    </g>
    <g id="robotwin-clean-random-clean-random-cln--model-0">
-    <text style="font-size: 16px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #ea5a2e" x="125.4344" y="48.391541" transform="rotate(-0 125.4344 48.391541)">CogACT2 (95.9%)</text>
+    <text style="font-size: 16px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #ea5a2e" x="189.40064" y="48.391541" transform="rotate(-0 189.40064 48.391541)">CogACT2 (95.9%)</text>
    </g>
    <g id="robotwin-clean-random-clean-random-cln--patch_6">
-    <path d="M 254.695869 79.774691 Q 257.697428 79.774691 260.698986 79.774691 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-random-clean-random-cln--model-4">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="251.1994" y="83.399691" transform="rotate(-0 251.1994 83.399691)">Qwen-RobotManip</text>
-   </g>
-   <g id="robotwin-clean-random-clean-random-cln--patch_7">
-    <path d="M 251.100531 125.6112 Q 248.098972 125.6112 245.097414 125.6112 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-random-clean-random-cln--model-10">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="254.597" y="129.2362" transform="rotate(-0 254.597 129.2362)">Hy-Embodied-0.5</text>
-   </g>
-   <g id="robotwin-clean-random-clean-random-cln--patch_8">
-    <path d="M 789.79843 78.137673 Q 792.799885 78.137673 795.80134 78.137673 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-random-clean-random-cln--model-2">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="786.3016" y="81.675446" transform="rotate(-0 786.3016 81.675446)">LingBot-VA 2.0</text>
-   </g>
-   <g id="robotwin-clean-random-clean-random-cln--patch_9">
-    <path d="M 232.648832 163.262618 Q 229.647245 163.262618 226.645658 163.262618 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-random-clean-random-cln--model-13">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="236.1452" y="166.800392" transform="rotate(-0 236.1452 166.800392)">LingBot-VLA</text>
-   </g>
-   <g id="robotwin-clean-random-clean-random-cln--patch_10">
-    <path d="M 344.115232 66.567526 Q 325.015616 78.525546 305.916 90.483567 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-random-clean-random-cln--model-7">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="316.103" y="60.40861" transform="rotate(-0 316.103 60.40861)">LingBot-VA</text>
-   </g>
-   <g id="robotwin-clean-random-clean-random-cln--patch_11">
-    <path d="M 148.338 123.473733 Q 148.338 128.023082 148.338 132.57243 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-random-clean-random-cln--model-11">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="148.338" y="116.608101" transform="rotate(-0 148.338 116.608101)">Being-H0.7</text>
-   </g>
-   <g id="robotwin-clean-random-clean-random-cln--patch_12">
-    <path d="M 178.772643 161.023852 Q 223.415621 119.47537 268.058599 77.926889 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-random-clean-random-cln--model-1">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="207.35" y="174.488636" transform="rotate(-0 207.35 174.488636)">ABot-M0.5</text>
-   </g>
-   <g id="robotwin-clean-random-clean-random-cln--patch_13">
-    <path d="M 391.076616 139.767206 Q 369.483224 111.556004 347.889831 83.344802 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+    <path d="M 410.921109 79.774691 Q 413.922668 79.774691 416.924226 79.774691 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
    </g>
    <g id="robotwin-clean-random-clean-random-cln--model-3">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="359.1572" y="153.399691" transform="rotate(-0 359.1572 153.399691)">OpenWAM-α</text>
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="407.42464" y="83.399691" transform="rotate(-0 407.42464 83.399691)">Qwen-RobotManip</text>
    </g>
-   <g id="robotwin-clean-random-clean-random-cln--patch_14">
-    <path d="M 441.768914 87.959782 Q 438.767418 87.959782 435.765921 87.959782 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-random-clean-random-cln--model-6">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="445.2656" y="91.584782" transform="rotate(-0 445.2656 91.584782)">InternW0</text>
-   </g>
-   <g id="robotwin-clean-random-clean-random-cln--patch_15">
-    <path d="M 405.655131 109.241018 Q 377.656745 109.241018 349.658358 109.241018 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   <g id="robotwin-clean-random-clean-random-cln--patch_7">
+    <path d="M 363.041552 163.262618 Q 360.039965 163.262618 357.038378 163.262618 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
    </g>
    <g id="robotwin-clean-random-clean-random-cln--model-9">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="409.1572" y="112.866018" transform="rotate(-0 409.1572 112.866018)">Fast-WAM</text>
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="366.53792" y="166.800392" transform="rotate(-0 366.53792 166.800392)">LingBot-VLA</text>
    </g>
-   <g id="robotwin-clean-random-clean-random-cln--patch_16">
-    <path d="M 451.918972 70.213409 Q 440.498164 76.379875 429.077355 82.546341 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   <g id="robotwin-clean-random-clean-random-cln--patch_8">
+    <path d="M 458.545974 98.590252 Q 467.331 96.298506 476.116025 94.00676 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
    </g>
    <g id="robotwin-clean-random-clean-random-cln--model-5">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="439.115" y="64.310745" transform="rotate(-0 439.115 64.310745)">AHA-WAM</text>
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="466.4704" y="111.40861" transform="rotate(-0 466.4704 111.40861)">LingBot-VA</text>
    </g>
-   <g id="robotwin-clean-random-clean-random-cln--patch_17">
-    <path d="M 318.750369 204.188073 Q 315.750743 204.188073 312.751117 204.188073 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   <g id="robotwin-clean-random-clean-random-cln--patch_9">
+    <path d="M 244.942643 137.070327 Q 241.94573 137.070327 238.948817 137.070327 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
    </g>
-   <g id="robotwin-clean-random-clean-random-cln--model-14">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="322.2536" y="207.813073" transform="rotate(-0 322.2536 207.813073)">ABot-M0</text>
+   <g id="robotwin-clean-random-clean-random-cln--model-7">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="248.4464" y="140.608101" transform="rotate(-0 248.4464 140.608101)">Being-H0.7</text>
    </g>
-   <g id="robotwin-clean-random-clean-random-cln--patch_18">
-    <path d="M 214.656933 125.540375 Q 226.042127 114.075564 237.427321 102.610753 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   <g id="robotwin-clean-random-clean-random-cln--patch_10">
+    <path d="M 441.762342 74.863636 Q 438.762724 74.863636 435.763105 74.863636 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-clean-random-clean-random-cln--model-1">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="445.2656" y="78.488636" transform="rotate(-0 445.2656 78.488636)">ABot-M0.5</text>
+   </g>
+   <g id="robotwin-clean-random-clean-random-cln--patch_11">
+    <path d="M 559.852833 79.774691 Q 556.856071 79.774691 553.85931 79.774691 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-clean-random-clean-random-cln--model-2">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="563.35712" y="83.399691" transform="rotate(-0 563.35712 83.399691)">OpenWAM-α</text>
+   </g>
+   <g id="robotwin-clean-random-clean-random-cln--patch_12">
+    <path d="M 697.633874 87.959782 Q 694.632378 87.959782 691.630881 87.959782 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-clean-random-clean-random-cln--model-4">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="701.13056" y="91.584782" transform="rotate(-0 701.13056 91.584782)">InternW0</text>
+   </g>
+   <g id="robotwin-clean-random-clean-random-cln--patch_13">
+    <path d="M 559.860434 109.241018 Q 556.858938 109.241018 553.857441 109.241018 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-clean-random-clean-random-cln--model-6">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="563.35712" y="112.866018" transform="rotate(-0 563.35712 112.866018)">Fast-WAM</text>
+   </g>
+   <g id="robotwin-clean-random-clean-random-cln--patch_14">
+    <path d="M 500.808129 204.188073 Q 497.808503 204.188073 494.808877 204.188073 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-clean-random-clean-random-cln--model-10">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="504.31136" y="207.813073" transform="rotate(-0 504.31136 207.813073)">ABot-M0</text>
+   </g>
+   <g id="robotwin-clean-random-clean-random-cln--patch_15">
+    <path d="M 756.670481 161.6256 Q 753.674162 161.6256 750.677843 161.6256 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
    </g>
    <g id="robotwin-clean-random-clean-random-cln--model-8">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="226.597" y="139.043909" transform="rotate(-0 226.597 139.043909)">VLAct</text>
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="760.17632" y="165.2506" transform="rotate(-0 760.17632 165.2506)">Motus</text>
    </g>
-   <g id="robotwin-clean-random-clean-random-cln--patch_19">
-    <path d="M 478.663361 161.6256 Q 475.667042 161.6256 472.670723 161.6256 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   <g id="robotwin-clean-random-clean-random-cln--patch_16">
+    <path d="M 284.314174 259.846691 Q 281.3125 259.846691 278.310827 259.846691 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
    </g>
-   <g id="robotwin-clean-random-clean-random-cln--model-12">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="482.1692" y="165.2506" transform="rotate(-0 482.1692 165.2506)">Motus</text>
-   </g>
-   <g id="robotwin-clean-random-clean-random-cln--patch_20">
-    <path d="M 183.444334 259.846691 Q 180.44266 259.846691 177.440987 259.846691 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-random-clean-random-cln--model-15">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="186.9404" y="263.471691" transform="rotate(-0 186.9404 263.471691)">π0.5</text>
+   <g id="robotwin-clean-random-clean-random-cln--model-11">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="287.81024" y="263.471691" transform="rotate(-0 287.81024 263.471691)">π0.5</text>
    </g>
   </g>
  </g>
@@ -2713,108 +2505,69 @@
    <g id="robotwin-clean-random-clean-random-rnd--matplotlib.axis_1">
     <g id="robotwin-clean-random-clean-random-rnd--xtick_1">
      <g id="robotwin-clean-random-clean-random-rnd--line2d_1">
-      <path d="M 86.832 377.712 L 86.832 17.568 " clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
+      <path d="M 136.0368 377.712 L 136.0368 17.568 " clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
      <g id="robotwin-clean-random-clean-random-rnd--line2d_2">
       <defs>
        <path id="robotwin-clean-random-clean-random-rnd--m1ed09e7bcb" d="M 0 0 L 0 4 " style="stroke: #24364a; stroke-width: 0.8" />
       </defs>
       <g>
-       <use xlink:href="#robotwin-clean-random-clean-random-rnd--m1ed09e7bcb" x="86.832" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
+       <use xlink:href="#robotwin-clean-random-clean-random-rnd--m1ed09e7bcb" x="136.0368" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
      <g id="robotwin-clean-random-clean-random-rnd--text_1">
-      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="86.832" y="394.572" transform="rotate(-0 86.832 394.572)">2</text>
+      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="136.0368" y="394.572" transform="rotate(-0 136.0368 394.572)">2</text>
      </g>
     </g>
     <g id="robotwin-clean-random-clean-random-rnd--xtick_2">
      <g id="robotwin-clean-random-clean-random-rnd--line2d_3">
-      <path d="M 209.844 377.712 L 209.844 17.568 " clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
-     </g>
-     <g id="robotwin-clean-random-clean-random-rnd--line2d_4">
-      <g>
-       <use xlink:href="#robotwin-clean-random-clean-random-rnd--m1ed09e7bcb" x="209.844" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
-      </g>
-     </g>
-     <g id="robotwin-clean-random-clean-random-rnd--text_2">
-      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="209.844" y="394.572" transform="rotate(-0 209.844 394.572)">4</text>
-     </g>
-    </g>
-    <g id="robotwin-clean-random-clean-random-rnd--xtick_3">
-     <g id="robotwin-clean-random-clean-random-rnd--line2d_5">
       <path d="M 332.856 377.712 L 332.856 17.568 " clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
-     <g id="robotwin-clean-random-clean-random-rnd--line2d_6">
+     <g id="robotwin-clean-random-clean-random-rnd--line2d_4">
       <g>
        <use xlink:href="#robotwin-clean-random-clean-random-rnd--m1ed09e7bcb" x="332.856" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
+     <g id="robotwin-clean-random-clean-random-rnd--text_2">
+      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="332.856" y="394.572" transform="rotate(-0 332.856 394.572)">4</text>
+     </g>
+    </g>
+    <g id="robotwin-clean-random-clean-random-rnd--xtick_3">
+     <g id="robotwin-clean-random-clean-random-rnd--line2d_5">
+      <path d="M 529.6752 377.712 L 529.6752 17.568 " clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
+     </g>
+     <g id="robotwin-clean-random-clean-random-rnd--line2d_6">
+      <g>
+       <use xlink:href="#robotwin-clean-random-clean-random-rnd--m1ed09e7bcb" x="529.6752" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
+      </g>
+     </g>
      <g id="robotwin-clean-random-clean-random-rnd--text_3">
-      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="332.856" y="394.572" transform="rotate(-0 332.856 394.572)">6</text>
+      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="529.6752" y="394.572" transform="rotate(-0 529.6752 394.572)">6</text>
      </g>
     </g>
     <g id="robotwin-clean-random-clean-random-rnd--xtick_4">
      <g id="robotwin-clean-random-clean-random-rnd--line2d_7">
-      <path d="M 455.868 377.712 L 455.868 17.568 " clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
+      <path d="M 726.4944 377.712 L 726.4944 17.568 " clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
      <g id="robotwin-clean-random-clean-random-rnd--line2d_8">
       <g>
-       <use xlink:href="#robotwin-clean-random-clean-random-rnd--m1ed09e7bcb" x="455.868" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
+       <use xlink:href="#robotwin-clean-random-clean-random-rnd--m1ed09e7bcb" x="726.4944" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
      <g id="robotwin-clean-random-clean-random-rnd--text_4">
-      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="455.868" y="394.572" transform="rotate(-0 455.868 394.572)">8</text>
+      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="726.4944" y="394.572" transform="rotate(-0 726.4944 394.572)">8</text>
      </g>
     </g>
-    <g id="robotwin-clean-random-clean-random-rnd--xtick_5">
-     <g id="robotwin-clean-random-clean-random-rnd--line2d_9">
-      <path d="M 578.88 377.712 L 578.88 17.568 " clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
-     </g>
-     <g id="robotwin-clean-random-clean-random-rnd--line2d_10">
-      <g>
-       <use xlink:href="#robotwin-clean-random-clean-random-rnd--m1ed09e7bcb" x="578.88" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
-      </g>
-     </g>
-     <g id="robotwin-clean-random-clean-random-rnd--text_5">
-      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="578.88" y="394.572" transform="rotate(-0 578.88 394.572)">10</text>
-     </g>
-    </g>
-    <g id="robotwin-clean-random-clean-random-rnd--xtick_6">
-     <g id="robotwin-clean-random-clean-random-rnd--line2d_11">
-      <path d="M 701.892 377.712 L 701.892 17.568 " clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
-     </g>
-     <g id="robotwin-clean-random-clean-random-rnd--line2d_12">
-      <g>
-       <use xlink:href="#robotwin-clean-random-clean-random-rnd--m1ed09e7bcb" x="701.892" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
-      </g>
-     </g>
-     <g id="robotwin-clean-random-clean-random-rnd--text_6">
-      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="701.892" y="394.572" transform="rotate(-0 701.892 394.572)">12</text>
-     </g>
-    </g>
-    <g id="robotwin-clean-random-clean-random-rnd--xtick_7">
-     <g id="robotwin-clean-random-clean-random-rnd--line2d_13">
-      <path d="M 824.904 377.712 L 824.904 17.568 " clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
-     </g>
-     <g id="robotwin-clean-random-clean-random-rnd--line2d_14">
-      <g>
-       <use xlink:href="#robotwin-clean-random-clean-random-rnd--m1ed09e7bcb" x="824.904" y="377.712" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
-      </g>
-     </g>
-     <g id="robotwin-clean-random-clean-random-rnd--text_7">
-      <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="824.904" y="394.572" transform="rotate(-0 824.904 394.572)">14</text>
-     </g>
-    </g>
-    <g id="robotwin-clean-random-clean-random-rnd--text_8">
+    <g id="robotwin-clean-random-clean-random-rnd--text_5">
      <text style="font-size: 18px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle" x="455.868" y="416.398875" transform="rotate(-0 455.868 416.398875)">Model size (B)</text>
     </g>
    </g>
    <g id="robotwin-clean-random-clean-random-rnd--matplotlib.axis_2">
     <g id="robotwin-clean-random-clean-random-rnd--ytick_1">
-     <g id="robotwin-clean-random-clean-random-rnd--line2d_15">
+     <g id="robotwin-clean-random-clean-random-rnd--line2d_9">
       <path d="M 86.832 304.046182 L 824.904 304.046182 " clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
-     <g id="robotwin-clean-random-clean-random-rnd--line2d_16">
+     <g id="robotwin-clean-random-clean-random-rnd--line2d_10">
       <defs>
        <path id="robotwin-clean-random-clean-random-rnd--m29f0100b8c" d="M 0 0 L -4 0 " style="stroke: #24364a; stroke-width: 0.8" />
       </defs>
@@ -2822,50 +2575,50 @@
        <use xlink:href="#robotwin-clean-random-clean-random-rnd--m29f0100b8c" x="86.832" y="304.046182" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
-     <g id="robotwin-clean-random-clean-random-rnd--text_9">
+     <g id="robotwin-clean-random-clean-random-rnd--text_6">
       <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="79.332" y="308.726182" transform="rotate(-0 79.332 308.726182)">80</text>
      </g>
     </g>
     <g id="robotwin-clean-random-clean-random-rnd--ytick_2">
-     <g id="robotwin-clean-random-clean-random-rnd--line2d_17">
+     <g id="robotwin-clean-random-clean-random-rnd--line2d_11">
       <path d="M 86.832 222.195273 L 824.904 222.195273 " clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
-     <g id="robotwin-clean-random-clean-random-rnd--line2d_18">
+     <g id="robotwin-clean-random-clean-random-rnd--line2d_12">
       <g>
        <use xlink:href="#robotwin-clean-random-clean-random-rnd--m29f0100b8c" x="86.832" y="222.195273" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
-     <g id="robotwin-clean-random-clean-random-rnd--text_10">
+     <g id="robotwin-clean-random-clean-random-rnd--text_7">
       <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="79.332" y="226.875273" transform="rotate(-0 79.332 226.875273)">85</text>
      </g>
     </g>
     <g id="robotwin-clean-random-clean-random-rnd--ytick_3">
-     <g id="robotwin-clean-random-clean-random-rnd--line2d_19">
+     <g id="robotwin-clean-random-clean-random-rnd--line2d_13">
       <path d="M 86.832 140.344364 L 824.904 140.344364 " clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
-     <g id="robotwin-clean-random-clean-random-rnd--line2d_20">
+     <g id="robotwin-clean-random-clean-random-rnd--line2d_14">
       <g>
        <use xlink:href="#robotwin-clean-random-clean-random-rnd--m29f0100b8c" x="86.832" y="140.344364" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
-     <g id="robotwin-clean-random-clean-random-rnd--text_11">
+     <g id="robotwin-clean-random-clean-random-rnd--text_8">
       <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="79.332" y="145.024364" transform="rotate(-0 79.332 145.024364)">90</text>
      </g>
     </g>
     <g id="robotwin-clean-random-clean-random-rnd--ytick_4">
-     <g id="robotwin-clean-random-clean-random-rnd--line2d_21">
+     <g id="robotwin-clean-random-clean-random-rnd--line2d_15">
       <path d="M 86.832 58.493455 L 824.904 58.493455 " clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)" style="fill: none; stroke-dasharray: 2.1,2.1; stroke-dashoffset: 0; stroke: #bfcbd4; stroke-opacity: 0.7; stroke-width: 0.7" />
      </g>
-     <g id="robotwin-clean-random-clean-random-rnd--line2d_22">
+     <g id="robotwin-clean-random-clean-random-rnd--line2d_16">
       <g>
        <use xlink:href="#robotwin-clean-random-clean-random-rnd--m29f0100b8c" x="86.832" y="58.493455" style="fill: #24364a; stroke: #24364a; stroke-width: 0.8" />
       </g>
      </g>
-     <g id="robotwin-clean-random-clean-random-rnd--text_12">
+     <g id="robotwin-clean-random-clean-random-rnd--text_9">
       <text style="font-size: 13px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="79.332" y="63.173455" transform="rotate(-0 79.332 63.173455)">95</text>
      </g>
     </g>
-    <g id="robotwin-clean-random-clean-random-rnd--text_13">
+    <g id="robotwin-clean-random-clean-random-rnd--text_10">
      <text style="font-size: 18px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle" x="51.772" y="197.64" transform="rotate(-90 51.772 197.64)">Success rate (%)</text>
     </g>
    </g>
@@ -2880,7 +2633,7 @@
      <path id="robotwin-clean-random-clean-random-rnd--ma983c5e746" d="M 0 -4.873397 L -4.873397 4.873397 L 4.873397 4.873397 z " style="stroke: #ffffff; stroke-width: 0.7" />
     </defs>
     <g clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-rnd--ma983c5e746" x="271.35" y="71.5896" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-random-clean-random-rnd--ma983c5e746" x="431.2656" y="71.5896" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-random-clean-random-rnd--marker-2">
@@ -2888,72 +2641,52 @@
      <path id="robotwin-clean-random-clean-random-rnd--mf08c9a11ba" d="M 0 4.873397 C 1.29244 4.873397 2.532119 4.359905 3.446012 3.446012 C 4.359905 2.532119 4.873397 1.29244 4.873397 0 C 4.873397 -1.29244 4.359905 -2.532119 3.446012 -3.446012 C 2.532119 -4.359905 1.29244 -4.873397 0 -4.873397 C -1.29244 -4.873397 -2.532119 -4.359905 -3.446012 -3.446012 C -4.359905 -2.532119 -4.873397 -1.29244 -4.873397 0 C -4.873397 1.29244 -4.359905 2.532119 -3.446012 3.446012 C -2.532119 4.359905 -1.29244 4.873397 0 4.873397 z " style="stroke: #ffffff; stroke-width: 0.7" />
     </defs>
     <g clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-rnd--mf08c9a11ba" x="265.1994" y="74.863636" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-random-clean-random-rnd--mf08c9a11ba" x="421.42464" y="74.863636" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-random-clean-random-rnd--marker-3">
     <g clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-rnd--ma983c5e746" x="345.1572" y="83.048727" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-random-clean-random-rnd--ma983c5e746" x="549.35712" y="83.048727" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-random-clean-random-rnd--marker-4">
     <g clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-rnd--ma983c5e746" x="800.3016" y="84.685745" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-random-clean-random-rnd--ma983c5e746" x="687.13056" y="91.233818" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-random-clean-random-rnd--marker-5">
     <g clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-rnd--ma983c5e746" x="431.2656" y="91.233818" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-random-clean-random-rnd--ma983c5e746" x="549.35712" y="110.878036" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-random-clean-random-rnd--marker-6">
     <g clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-rnd--ma983c5e746" x="425.115" y="104.329964" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-random-clean-random-rnd--ma983c5e746" x="480.4704" y="115.789091" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-random-clean-random-rnd--marker-7">
     <g clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-rnd--ma983c5e746" x="345.1572" y="110.878036" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-random-clean-random-rnd--mf08c9a11ba" x="234.4464" y="146.892436" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-random-clean-random-rnd--marker-8">
     <g clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-rnd--ma983c5e746" x="302.103" y="115.789091" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-random-clean-random-rnd--ma983c5e746" x="746.17632" y="189.454909" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-random-clean-random-rnd--marker-9">
     <g clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-rnd--mf08c9a11ba" x="240.597" y="127.248218" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-random-clean-random-rnd--mf08c9a11ba" x="352.53792" y="194.365964" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-random-clean-random-rnd--marker-10">
     <g clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-rnd--mf08c9a11ba" x="240.597" y="138.707345" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-random-clean-random-rnd--mf08c9a11ba" x="490.31136" y="220.558255" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-random-clean-random-rnd--marker-11">
     <g clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-rnd--mf08c9a11ba" x="148.338" y="146.892436" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
-    </g>
-   </g>
-   <g id="robotwin-clean-random-clean-random-rnd--marker-12">
-    <g clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-rnd--ma983c5e746" x="468.1692" y="189.454909" style="fill: #3eabcc; stroke: #ffffff; stroke-width: 0.7" />
-    </g>
-   </g>
-   <g id="robotwin-clean-random-clean-random-rnd--marker-13">
-    <g clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-rnd--mf08c9a11ba" x="222.1452" y="194.365964" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
-    </g>
-   </g>
-   <g id="robotwin-clean-random-clean-random-rnd--marker-14">
-    <g clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-rnd--mf08c9a11ba" x="308.2536" y="220.558255" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
-    </g>
-   </g>
-   <g id="robotwin-clean-random-clean-random-rnd--marker-15">
-    <g clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-rnd--mf08c9a11ba" x="172.9404" y="356.430764" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-random-clean-random-rnd--mf08c9a11ba" x="273.81024" y="356.430764" style="fill: #388fcc; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-random-clean-random-rnd--marker-0">
@@ -2961,11 +2694,11 @@
      <path id="robotwin-clean-random-clean-random-rnd--mab860e9137" d="M 0 6.892024 C 1.827786 6.892024 3.580957 6.165837 4.873397 4.873397 C 6.165837 3.580957 6.892024 1.827786 6.892024 0 C 6.892024 -1.827786 6.165837 -3.580957 4.873397 -4.873397 C 3.580957 -6.165837 1.827786 -6.892024 0 -6.892024 C -1.827786 -6.892024 -3.580957 -6.165837 -4.873397 -4.873397 C -6.165837 -3.580957 -6.892024 -1.827786 -6.892024 0 C -6.892024 1.827786 -6.165837 3.580957 -4.873397 4.873397 C -3.580957 6.165837 -1.827786 6.892024 0 6.892024 z " style="stroke: #ffffff; stroke-width: 0.7" />
     </defs>
     <g clip-path="url(#robotwin-clean-random-clean-random-rnd--p804bf681c0)">
-     <use xlink:href="#robotwin-clean-random-clean-random-rnd--mab860e9137" x="111.4344" y="61.767491" style="fill: #ea5a2e; stroke: #ffffff; stroke-width: 0.7" />
+     <use xlink:href="#robotwin-clean-random-clean-random-rnd--mab860e9137" x="175.40064" y="61.767491" style="fill: #ea5a2e; stroke: #ffffff; stroke-width: 0.7" />
     </g>
    </g>
    <g id="robotwin-clean-random-clean-random-rnd--legend_1">
-    <g id="robotwin-clean-random-clean-random-rnd--line2d_23">
+    <g id="robotwin-clean-random-clean-random-rnd--line2d_17">
      <defs>
       <path id="robotwin-clean-random-clean-random-rnd--med6a0aa6fe" d="M 0 3 C 0.795609 3 1.55874 2.683901 2.12132 2.12132 C 2.683901 1.55874 3 0.795609 3 0 C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 C 1.55874 -2.683901 0.795609 -3 0 -3 C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 C -2.683901 -1.55874 -3 -0.795609 -3 0 C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 C -1.55874 2.683901 -0.795609 3 0 3 z " style="stroke: #388fcc" />
      </defs>
@@ -2973,10 +2706,10 @@
       <use xlink:href="#robotwin-clean-random-clean-random-rnd--med6a0aa6fe" x="849.77508" y="29.208" style="fill: #388fcc; stroke: #388fcc" />
      </g>
     </g>
-    <g id="robotwin-clean-random-clean-random-rnd--text_14">
+    <g id="robotwin-clean-random-clean-random-rnd--text_11">
      <text style="font-size: 12px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start" x="861.17508" y="33.408" transform="rotate(-0 861.17508 33.408)">VLA</text>
     </g>
-    <g id="robotwin-clean-random-clean-random-rnd--line2d_24">
+    <g id="robotwin-clean-random-clean-random-rnd--line2d_18">
      <defs>
       <path id="robotwin-clean-random-clean-random-rnd--mc8e52f2ed6" d="M 0 -3 L -3 3 L 3 3 z " style="stroke: #3eabcc; stroke-linejoin: miter" />
      </defs>
@@ -2984,10 +2717,10 @@
       <use xlink:href="#robotwin-clean-random-clean-random-rnd--mc8e52f2ed6" x="849.77508" y="53.15925" style="fill: #3eabcc; stroke: #3eabcc; stroke-linejoin: miter" />
      </g>
     </g>
-    <g id="robotwin-clean-random-clean-random-rnd--text_15">
+    <g id="robotwin-clean-random-clean-random-rnd--text_12">
      <text style="font-size: 12px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start" x="861.17508" y="57.35925" transform="rotate(-0 861.17508 57.35925)">WAM (Video)</text>
     </g>
-    <g id="robotwin-clean-random-clean-random-rnd--line2d_25">
+    <g id="robotwin-clean-random-clean-random-rnd--line2d_19">
      <defs>
       <path id="robotwin-clean-random-clean-random-rnd--mc742ce90ab" d="M 0 3 C 0.795609 3 1.55874 2.683901 2.12132 2.12132 C 2.683901 1.55874 3 0.795609 3 0 C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 C 1.55874 -2.683901 0.795609 -3 0 -3 C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 C -2.683901 -1.55874 -3 -0.795609 -3 0 C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 C -1.55874 2.683901 -0.795609 3 0 3 z " style="stroke: #ea5a2e" />
      </defs>
@@ -2995,105 +2728,81 @@
       <use xlink:href="#robotwin-clean-random-clean-random-rnd--mc742ce90ab" x="849.77508" y="76.43925" style="fill: #ea5a2e; stroke: #ea5a2e" />
      </g>
     </g>
-    <g id="robotwin-clean-random-clean-random-rnd--text_16">
+    <g id="robotwin-clean-random-clean-random-rnd--text_13">
      <text style="font-size: 12px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start" x="861.17508" y="80.63925" transform="rotate(-0 861.17508 80.63925)">CogACT2</text>
     </g>
    </g>
    <g id="robotwin-clean-random-clean-random-rnd--patch_5">
-    <path d="M 136.652193 57.369039 Q 126.261243 59.181414 115.870294 60.993789 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+    <path d="M 185.905226 61.767491 Q 182.903366 61.767491 179.901506 61.767491 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
    </g>
    <g id="robotwin-clean-random-clean-random-rnd--model-0">
-    <text style="font-size: 16px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #ea5a2e" x="125.4344" y="51.398741" transform="rotate(-0 125.4344 51.398741)">CogACT2 (94.8%)</text>
+    <text style="font-size: 16px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #ea5a2e" x="189.40064" y="66.398741" transform="rotate(-0 189.40064 66.398741)">CogACT2 (94.8%)</text>
    </g>
    <g id="robotwin-clean-random-clean-random-rnd--patch_6">
-    <path d="M 233.996995 80.769454 Q 247.387138 78.235042 260.777282 75.70063 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+    <path d="M 390.222235 80.769454 Q 403.612378 78.235042 417.002522 75.70063 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
    </g>
    <g id="robotwin-clean-random-clean-random-rnd--model-2">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="251.1994" y="93.488636" transform="rotate(-0 251.1994 93.488636)">Qwen-RobotManip</text>
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="407.42464" y="93.488636" transform="rotate(-0 407.42464 93.488636)">Qwen-RobotManip</text>
    </g>
    <g id="robotwin-clean-random-clean-random-rnd--patch_7">
-    <path d="M 251.100531 138.707345 Q 248.098972 138.707345 245.097414 138.707345 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-random-clean-random-rnd--model-10">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="254.597" y="142.332345" transform="rotate(-0 254.597 142.332345)">Hy-Embodied-0.5</text>
-   </g>
-   <g id="robotwin-clean-random-clean-random-rnd--patch_8">
-    <path d="M 789.79843 84.685745 Q 792.799885 84.685745 795.80134 84.685745 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-random-clean-random-rnd--model-4">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="786.3016" y="88.223519" transform="rotate(-0 786.3016 88.223519)">LingBot-VA 2.0</text>
-   </g>
-   <g id="robotwin-clean-random-clean-random-rnd--patch_9">
-    <path d="M 232.648832 194.365964 Q 229.647245 194.365964 226.645658 194.365964 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-random-clean-random-rnd--model-13">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="236.1452" y="197.903737" transform="rotate(-0 236.1452 197.903737)">LingBot-VLA</text>
-   </g>
-   <g id="robotwin-clean-random-clean-random-rnd--patch_10">
-    <path d="M 302.103 157.384512 Q 302.103 138.837433 302.103 120.290353 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-random-clean-random-rnd--model-8">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: middle; fill: #24364a" x="302.103" y="171.326864" transform="rotate(-0 302.103 171.326864)">LingBot-VA</text>
-   </g>
-   <g id="robotwin-clean-random-clean-random-rnd--patch_11">
-    <path d="M 170.262426 152.611852 Q 161.4774 150.320106 152.692375 148.02836 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-random-clean-random-rnd--model-11">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="162.338" y="165.43021" transform="rotate(-0 162.338 165.43021)">Being-H0.7</text>
-   </g>
-   <g id="robotwin-clean-random-clean-random-rnd--patch_12">
-    <path d="M 291.821537 65.81212 Q 283.751123 68.089753 275.68071 70.367387 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-random-clean-random-rnd--model-1">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="285.35" y="60.2146" transform="rotate(-0 285.35 60.2146)">ABot-M0.5</text>
-   </g>
-   <g id="robotwin-clean-random-clean-random-rnd--patch_13">
-    <path d="M 371.553744 77.189715 Q 360.551425 79.631804 349.549105 82.073894 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-random-clean-random-rnd--model-3">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="373.1572" y="71.673727" transform="rotate(-0 373.1572 71.673727)">OpenWAM-α</text>
-   </g>
-   <g id="robotwin-clean-random-clean-random-rnd--patch_14">
-    <path d="M 441.768914 91.233818 Q 438.767418 91.233818 435.765921 91.233818 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-random-clean-random-rnd--model-5">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="445.2656" y="94.858818" transform="rotate(-0 445.2656 94.858818)">InternW0</text>
-   </g>
-   <g id="robotwin-clean-random-clean-random-rnd--patch_15">
-    <path d="M 326.469198 105.133773 Q 333.66198 107.34467 340.854762 109.555566 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-random-clean-random-rnd--model-7">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="331.1572" y="99.503036" transform="rotate(-0 331.1572 99.503036)">Fast-WAM</text>
-   </g>
-   <g id="robotwin-clean-random-clean-random-rnd--patch_16">
-    <path d="M 442.023073 110.035725 Q 435.701122 107.902333 429.37917 105.768941 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-random-clean-random-rnd--model-6">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="439.115" y="122.954964" transform="rotate(-0 439.115 122.954964)">AHA-WAM</text>
-   </g>
-   <g id="robotwin-clean-random-clean-random-rnd--patch_17">
-    <path d="M 318.750369 220.558255 Q 315.750743 220.558255 312.751117 220.558255 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
-   </g>
-   <g id="robotwin-clean-random-clean-random-rnd--model-14">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="322.2536" y="224.183255" transform="rotate(-0 322.2536 224.183255)">ABot-M0</text>
-   </g>
-   <g id="robotwin-clean-random-clean-random-rnd--patch_18">
-    <path d="M 230.102839 127.248218 Q 233.099158 127.248218 236.095477 127.248218 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+    <path d="M 363.041552 194.365964 Q 360.039965 194.365964 357.038378 194.365964 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
    </g>
    <g id="robotwin-clean-random-clean-random-rnd--model-9">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="226.597" y="130.873218" transform="rotate(-0 226.597 130.873218)">VLAct</text>
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="366.53792" y="197.903737" transform="rotate(-0 366.53792 197.903737)">LingBot-VLA</text>
    </g>
-   <g id="robotwin-clean-random-clean-random-rnd--patch_19">
-    <path d="M 478.663361 189.454909 Q 475.667042 189.454909 472.670723 189.454909 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   <g id="robotwin-clean-random-clean-random-rnd--patch_8">
+    <path d="M 469.974157 115.789091 Q 472.97107 115.789091 475.967983 115.789091 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
    </g>
-   <g id="robotwin-clean-random-clean-random-rnd--model-12">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="482.1692" y="193.079909" transform="rotate(-0 482.1692 193.079909)">Motus</text>
+   <g id="robotwin-clean-random-clean-random-rnd--model-6">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: end; fill: #24364a" x="466.4704" y="119.326864" transform="rotate(-0 466.4704 119.326864)">LingBot-VA</text>
    </g>
-   <g id="robotwin-clean-random-clean-random-rnd--patch_20">
-    <path d="M 183.444334 356.430764 Q 180.44266 356.430764 177.440987 356.430764 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   <g id="robotwin-clean-random-clean-random-rnd--patch_9">
+    <path d="M 244.942643 146.892436 Q 241.94573 146.892436 238.948817 146.892436 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
    </g>
-   <g id="robotwin-clean-random-clean-random-rnd--model-15">
-    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="186.9404" y="360.055764" transform="rotate(-0 186.9404 360.055764)">π0.5</text>
+   <g id="robotwin-clean-random-clean-random-rnd--model-7">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="248.4464" y="150.43021" transform="rotate(-0 248.4464 150.43021)">Being-H0.7</text>
+   </g>
+   <g id="robotwin-clean-random-clean-random-rnd--patch_10">
+    <path d="M 441.762342 71.5896 Q 438.762724 71.5896 435.763105 71.5896 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-clean-random-clean-random-rnd--model-1">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="445.2656" y="75.2146" transform="rotate(-0 445.2656 75.2146)">ABot-M0.5</text>
+   </g>
+   <g id="robotwin-clean-random-clean-random-rnd--patch_11">
+    <path d="M 559.852833 83.048727 Q 556.856071 83.048727 553.85931 83.048727 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-clean-random-clean-random-rnd--model-3">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="563.35712" y="86.673727" transform="rotate(-0 563.35712 86.673727)">OpenWAM-α</text>
+   </g>
+   <g id="robotwin-clean-random-clean-random-rnd--patch_12">
+    <path d="M 697.633874 91.233818 Q 694.632378 91.233818 691.630881 91.233818 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-clean-random-clean-random-rnd--model-4">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="701.13056" y="94.858818" transform="rotate(-0 701.13056 94.858818)">InternW0</text>
+   </g>
+   <g id="robotwin-clean-random-clean-random-rnd--patch_13">
+    <path d="M 559.860434 110.878036 Q 556.858938 110.878036 553.857441 110.878036 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-clean-random-clean-random-rnd--model-5">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="563.35712" y="114.503036" transform="rotate(-0 563.35712 114.503036)">Fast-WAM</text>
+   </g>
+   <g id="robotwin-clean-random-clean-random-rnd--patch_14">
+    <path d="M 500.808129 220.558255 Q 497.808503 220.558255 494.808877 220.558255 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-clean-random-clean-random-rnd--model-10">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="504.31136" y="224.183255" transform="rotate(-0 504.31136 224.183255)">ABot-M0</text>
+   </g>
+   <g id="robotwin-clean-random-clean-random-rnd--patch_15">
+    <path d="M 756.670481 189.454909 Q 753.674162 189.454909 750.677843 189.454909 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-clean-random-clean-random-rnd--model-8">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="760.17632" y="193.079909" transform="rotate(-0 760.17632 193.079909)">Motus</text>
+   </g>
+   <g id="robotwin-clean-random-clean-random-rnd--patch_16">
+    <path d="M 284.314174 356.430764 Q 281.3125 356.430764 278.310827 356.430764 " style="fill: none; stroke-dasharray: 1.3,1.3; stroke-dashoffset: 0; stroke: #728290; stroke-width: 0.65; stroke-linecap: round" />
+   </g>
+   <g id="robotwin-clean-random-clean-random-rnd--model-11">
+    <text style="font-size: 14.5px; font-family: 'DM Mono', 'DejaVu Sans'; text-anchor: start; fill: #24364a" x="287.81024" y="360.055764" transform="rotate(-0 287.81024 360.055764)">π0.5</text>
    </g>
   </g>
  </g>
