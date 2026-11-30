@@ -1,7 +1,7 @@
 <h1 align="center">CogACT2:<br>Pretraining Simple Vision-Language-Action Models<br>for Strong and Generalizable Robotic Manipulation</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/arXiv-Paper-red?logo=arxiv&amp;logoColor=white" alt="arXiv">
+  <a href="https://arxiv.org/abs/2611.37948"><img src="https://img.shields.io/badge/arXiv-Paper-red?logo=arxiv&amp;logoColor=white" alt="arXiv"></a>
   <a href="https://microsoft.github.io/CogACT2"><img src="https://img.shields.io/badge/Project_Page-Website-green?logo=googlechrome&amp;logoColor=white" alt="Project Page"></a>
   <a href="https://huggingface.co/collections/microsoft/cogact2"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-blue" alt="Hugging Face Model"></a>
   <a href="LICENCE.txt"><img src="https://img.shields.io/badge/License-MIT-orange" alt="License: MIT"></a>
@@ -119,8 +119,9 @@ For environment setup, evaluation commands, and scoring, see the [benchmark eval
 @article{liang2026cogact2,
   title={CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation},
   author={Yaobo Liang and Lin Luo and Chengtang Yao and Zhenhua Liu and Xi Chen and Sicheng Xu and Xingyuming Liu and Qingwen Yang and Huizhi Liang and Lingyu Kong and Zili Lin and Huanshuo Dong and Zhiyan Zhang and Qixiu Li and ZhiYuan Feng and Yuchen Lin and Yizhong Zhang and Hao Chen and Lijun Sun and Chenren Xu and Ziqing GU and Xin Jin and Baining Guo and Jiaolong Yang},
-  journal={},
-  year={2026}
+  journal={arXiv preprint arXiv:2611.37948},
+  year={2026},
+  url={https://arxiv.org/abs/2611.37948}
 }
 ```
 
