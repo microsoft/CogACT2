@@ -105,7 +105,7 @@ body{background:var(--page-a);padding-left:0}
 .copy-bibtex svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.6}
 .bibtex-box pre{margin:0;padding:24px 25px 28px;white-space:pre-wrap;overflow-wrap:anywhere;tab-size:2}
 .bibtex-box code{font-family:var(--mono);font-size:15px;line-height:1.9;color:#344b62;white-space:inherit}
-.bibtex-title,.bibtex-author{display:inline-grid;width:100%;vertical-align:top;grid-template-columns:max-content minmax(0,1fr)}
+.bibtex-field{display:inline-grid;width:100%;vertical-align:top;grid-template-columns:max-content minmax(0,1fr)}
 .copy-feedback{display:block;min-height:23px;margin-top:8px;font-size:14px;color:#42745c}
 @media(max-width:1199px){.floating-toc:before{display:none}}
 @media(max-width:600px){.citation-section{padding-top:25px}.citation-heading h2{font-size:26px}.bibtex-toolbar{padding:12px 14px}.bibtex-box pre{padding:18px 15px 22px}.bibtex-box code{font-size:14px;line-height:1.85}.copy-bibtex{font-size:14px;min-height:42px;padding:8px 10px}}
