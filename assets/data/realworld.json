@@ -173,9 +173,10 @@
       "title": "Unseen teapot",
       "asset": "realworld/unseen-pot",
       "speed": "2× speed",
-      "duration": 7.567,
+      "duration": 4.0,
       "autonomy": "Fully autonomous",
-      "robot": "AGIBOT G1"
+      "robot": "AGIBOT G1",
+      "revision": "9d216d318e06"
     },
     "rw-unseen-spoon": {
       "title": "Unseen teaspoon",
@@ -189,9 +190,9 @@
       "title": "Functional grasping",
       "asset": "realworld/functional-grasping",
       "speed": "2× speed",
-      "duration": 20.134,
+      "duration": 20.6,
       "robot": "AGIBOT G1",
-      "revision": "f3fa600411b2"
+      "revision": "e633184aa337"
     },
     "rw-pour": {
       "title": "Pouring",

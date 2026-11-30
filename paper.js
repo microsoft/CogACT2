@@ -348,7 +348,7 @@ function initDataVideoWall(area) {
      video.style.top = `${-100 * y / height}%`;
     }
     tile.addEventListener('click', () => {
-     const dialogTitle = kind === 'imageact' ? (clip.instruction || title) : title;
+     const dialogTitle = kind === 'imageact' ? (clip.instructionText || clip.instruction || title) : title;
      startModal(tile, dialogTitle, kicker);
      if (calibration) {
       const note = document.createElement('small');

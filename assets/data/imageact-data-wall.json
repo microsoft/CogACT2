@@ -12,7 +12,8 @@
         "width": 558,
         "height": 480
       },
-      "instruction": "Rotate"
+      "instruction": "Rotate",
+      "instructionText": "Approaching from the right side, bring your right gripper to the soap dispenser, close it, and turn 60 degrees clockwise."
     },
     {
       "id": "s0_0030",
@@ -26,7 +27,8 @@
         "width": 640,
         "height": 476
       },
-      "instruction": "Touch surface point"
+      "instruction": "Touch surface point",
+      "instructionText": "Touch the point (0.8512, 0.7892) on the dark gray mouse."
     },
     {
       "id": "s1_0068",
@@ -40,7 +42,8 @@
         "width": 640,
         "height": 428
       },
-      "instruction": "Touch box center"
+      "instruction": "Touch box center",
+      "instructionText": "Move the gripper to the center of the skateboard."
     },
     {
       "id": "s3_0109",
@@ -54,7 +57,8 @@
         "width": 640,
         "height": 480
       },
-      "instruction": "Pick up"
+      "instruction": "Pick up",
+      "instructionText": "From the right side, grab the black remote placed on the table carefully with your right hand. Use a vertical gripper opening."
     },
     {
       "id": "s2_0050",
@@ -68,7 +72,8 @@
         "width": 640,
         "height": 480
       },
-      "instruction": "Push"
+      "instruction": "Push",
+      "instructionText": "Beginning above the object's top face, bring your right gripper to the basket, close it, and push 15 cm toward the object's center."
     },
     {
       "id": "s0_0076",
@@ -82,7 +87,8 @@
         "width": 640,
         "height": 420
       },
-      "instruction": "Touch box center"
+      "instruction": "Touch box center",
+      "instructionText": "Touch the center of the plate."
     },
     {
       "id": "s2_0026",
@@ -96,7 +102,8 @@
         "width": 640,
         "height": 432
       },
-      "instruction": "Touch surface point"
+      "instruction": "Touch surface point",
+      "instructionText": "Touch the computer keyboard at (0.5011, 0.6117)."
     },
     {
       "id": "s2_0098",
@@ -110,7 +117,8 @@
         "width": 492,
         "height": 480
       },
-      "instruction": "Pick up"
+      "instruction": "Pick up",
+      "instructionText": "Approaching from above, grab the shelf carefully with your right hand."
     }
   ],
   [
@@ -126,7 +134,8 @@
         "width": 630,
         "height": 480
       },
-      "instruction": "Move to target pose w.r.t. object"
+      "instruction": "Move to target pose w.r.t. object",
+      "instructionText": "Now move your right hand to the center of the top face of the bunch of sheets on the table, keeping the jaws oriented left to right."
     },
     {
       "id": "s2_0079",
@@ -140,7 +149,8 @@
         "width": 548,
         "height": 480
       },
-      "instruction": "Change pose"
+      "instruction": "Change pose",
+      "instructionText": "Use your left gripper to rotate 90 degrees counterclockwise about its forward axis, viewed from behind the gripper."
     },
     {
       "id": "s1_0066",
@@ -154,7 +164,8 @@
         "width": 640,
         "height": 480
       },
-      "instruction": "Touch surface point"
+      "instruction": "Touch surface point",
+      "instructionText": "Touch the point (0.5660, 0.6480) on the wooden shelf with sake bottles."
     },
     {
       "id": "s0_0056",
@@ -168,7 +179,8 @@
         "width": 368,
         "height": 480
       },
-      "instruction": "Rotate"
+      "instruction": "Rotate",
+      "instructionText": "With a left-side approach, use your left hand to grasp the bag on the shelf, then rotate it 45 degrees counterclockwise."
     },
     {
       "id": "s3_0007",
@@ -182,7 +194,8 @@
         "width": 492,
         "height": 480
       },
-      "instruction": "Move to target pose w.r.t. object"
+      "instruction": "Move to target pose w.r.t. object",
+      "instructionText": "Please bring your right gripper to the middle of the front surface of the collection of fruits placed in a green bowl, keeping the fingers oriented left to right, stopping with the gripper right at the surface."
     },
     {
       "id": "s1_0032",
@@ -196,7 +209,8 @@
         "width": 640,
         "height": 480
       },
-      "instruction": "Change pose"
+      "instruction": "Change pose",
+      "instructionText": "Use your right gripper to rotate 60 degrees clockwise about its forward axis, viewed from behind the gripper."
     },
     {
       "id": "s0_0036",
@@ -210,7 +224,8 @@
         "width": 494,
         "height": 480
       },
-      "instruction": "Push"
+      "instruction": "Push",
+      "instructionText": "Starting on the right side of the object, bring your right gripper to the boxes, close it, and push 10 cm toward the object's center."
     },
     {
       "id": "s3_0094",
@@ -224,7 +239,8 @@
         "width": 640,
         "height": 440
       },
-      "instruction": "Change pose"
+      "instruction": "Change pose",
+      "instructionText": "Use your right gripper to move 10 cm upward, opposite gravity."
     }
   ]
 ]

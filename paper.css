@@ -419,6 +419,10 @@ html{scroll-padding-top:32px}
  border-radius: 8px;
  background: #e5ecf2;
 }
+@media (orientation:landscape) and (max-height:500px) {
+ #media-dialog.imageact-preview-dialog { width:min(760px,calc(100% - 24px)); }
+ #media-dialog.imageact-preview-dialog #modal-video { width:min(100%,80dvh); margin-inline:auto; }
+}
 [data-video-wall="robot"] .data-video-wall-tile {
  border-radius: 10px;
  box-shadow: 0 0 0 1px #dce5ee;
