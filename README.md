@@ -17,7 +17,7 @@ CogACT2 is a deliberately simple VLA model for generalist robot manipulation. Ou
 
 ## 🚩 News
 
-- **[2026-11-26]** 🚀 Released core codebase, fine-tuned models, and evaluation pipelines.
+- **[2026-11-26]** 🚀 We released the CogACT2 core codebase, fine-tuned models, and evaluation pipelines, along with the code for our instruction-following benchmark, [RoboTwin-Instr](benchmarks/robotwin_instr/).
 
 ### ⏳ Planned Releases
 
