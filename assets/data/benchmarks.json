@@ -158,7 +158,8 @@
         "ours": true
       },
       "source": "User-provided LIBERO comparison table · 2026-11-17",
-      "figure": "assets/charts/libero-labeled.svg"
+      "figure": "assets/charts/libero-labeled.svg",
+      "compact_figure": "assets/charts/compact/libero-labeled.svg"
     },
     {
       "id": "libero-plus",
@@ -291,7 +292,8 @@
         "source": "User-provided benchmark reference · 2026-11-24 · Snipaste_2026-11-24_17-29-56.png"
       },
       "source": "User-provided LIBERO comparison table · 2026-11-17",
-      "figure": "assets/charts/libero-plus-labeled.svg"
+      "figure": "assets/charts/libero-plus-labeled.svg",
+      "compact_figure": "assets/charts/compact/libero-plus-labeled.svg"
     },
     {
       "id": "libero-pro",
@@ -391,7 +393,8 @@
         "ours": true
       },
       "source": "User-provided LIBERO comparison table · 2026-11-17",
-      "figure": "assets/charts/libero-pro-labeled.svg"
+      "figure": "assets/charts/libero-pro-labeled.svg",
+      "compact_figure": "assets/charts/compact/libero-pro-labeled.svg"
     },
     {
       "id": "robotwin",
@@ -671,7 +674,8 @@
           "xlim": [
             0,
             9
-          ]
+          ],
+          "compact_figure": "assets/charts/compact/robotwin-clean-only-cln-labeled.svg"
         },
         {
           "id": "clean-only-rnd",
@@ -787,7 +791,8 @@
           "xlim": [
             1.5,
             9
-          ]
+          ],
+          "compact_figure": "assets/charts/compact/robotwin-labeled.svg"
         },
         {
           "id": "clean-only-avg",
@@ -937,9 +942,11 @@
           "xlim": [
             0,
             9
-          ]
+          ],
+          "compact_figure": "assets/charts/compact/robotwin-clean-only-avg-labeled.svg"
         }
-      ]
+      ],
+      "compact_figure": "assets/charts/compact/robotwin-labeled.svg"
     },
     {
       "id": "robotwin-clean-random",
@@ -1226,7 +1233,8 @@
           "xlim": [
             2,
             14
-          ]
+          ],
+          "compact_figure": "assets/charts/compact/robotwin-clean-random-cln-labeled.svg"
         },
         {
           "id": "clean-random-rnd",
@@ -1383,7 +1391,8 @@
           "xlim": [
             2,
             14
-          ]
+          ],
+          "compact_figure": "assets/charts/compact/robotwin-clean-random-rnd-labeled.svg"
         },
         {
           "id": "clean-random-avg",
@@ -1507,9 +1516,11 @@
           "xlim": [
             1.5,
             9
-          ]
+          ],
+          "compact_figure": "assets/charts/compact/robotwin-clean-random-avg-labeled.svg"
         }
-      ]
+      ],
+      "compact_figure": "assets/charts/compact/robotwin-clean-random-avg-labeled.svg"
     },
     {
       "id": "robotwin-instr",
@@ -1686,7 +1697,8 @@
         "spat": 38.3
       },
       "source": "User-provided RoboTwin-Instr LaTeX table · tab:robotwin-if-main",
-      "figure": "assets/charts/robotwin-instr-labeled.svg"
+      "figure": "assets/charts/robotwin-instr-labeled.svg",
+      "compact_figure": "assets/charts/compact/robotwin-instr-labeled.svg"
     },
     {
       "id": "robodojo",
@@ -1856,15 +1868,18 @@
             0,
             31
           ],
-          "y_tick_step": 10
+          "y_tick_step": 10,
+          "compact_figure": "assets/charts/compact/robodojo-labeled.svg"
         },
         {
           "id": "score",
           "label": "Score",
           "figure": "assets/charts/robodojo-score-labeled.svg",
-          "value_field": "value"
+          "value_field": "value",
+          "compact_figure": "assets/charts/compact/robodojo-score-labeled.svg"
         }
-      ]
+      ],
+      "compact_figure": "assets/charts/compact/robodojo-labeled.svg"
     }
   ]
 }

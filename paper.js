@@ -64,6 +64,22 @@ document.addEventListener('scroll',hideChartTooltip,true);addEventListener('resi
 let activeBenchmark=null;
 let requestedSelection=null, displayedSelection=null;
 const chartFigures=new Map();
+const chartGrid=$('#benchmark-grid');
+const shortLandscape=matchMedia('(orientation:landscape) and (max-height:520px)');
+let currentChartSelection=null;
+function useCompactFigure(){
+ const width=chartGrid.clientWidth;
+ return width>0 && width<(shortLandscape.matches?660:800);
+}
+let useCompact=useCompactFigure();
+function updateFigureLayout(){
+ const compact=useCompactFigure();
+ if(compact===useCompact)return;
+ useCompact=compact;
+ if(currentChartSelection)renderCharts(...currentChartSelection);
+}
+new ResizeObserver(updateFigureLayout).observe(chartGrid);
+shortLandscape.addEventListener('change',updateFigureLayout);
 const compactBenchmark=matchMedia('(max-width:600px)');
 let benchmarkViewOverride=null;
 function updateBenchmarkView(){
@@ -74,7 +90,7 @@ function updateBenchmarkView(){
  $$('[data-benchmark-view]').forEach(button=>button.setAttribute('aria-pressed',String((button.dataset.benchmarkView==='table')===table)));
  hideChartTooltip();
 }
-compactBenchmark.addEventListener('change',()=>{benchmarkViewOverride=null;updateBenchmarkView();});
+compactBenchmark.addEventListener('change',updateBenchmarkView);
 function renderBenchmarkTable(benchmark, figureMetric){
  const success=figureMetric ? figureMetric.value_field==='success_rate' : benchmark.metric.startsWith('Success');
  const details=benchmark.detail_columns||[];
@@ -132,12 +148,16 @@ function loadChartFigure(path){
 }
 async function renderCharts(id='libero',protocolId,metricId){
  if(!benchmarkData)return;
+ currentChartSelection=[id,protocolId,metricId];
  const suite=benchmarkData.benchmarks.find(item=>item.id===id);
  const protocol=suite.protocols?.find(item=>item.id===(protocolId??suite.default_protocol));
  const b=protocol?{...suite,...protocol}:suite;
  const figureMetric=suite.figure_metrics?.find(item=>item.id===metricId)??suite.figure_metrics?.[0];
- const figure=figureMetric?.figure||b.figure;
- const key=[id,protocol?.id,figureMetric?.id].join('/');
+ const wideFigure=figureMetric?.figure||b.figure;
+ const compactFigure=(figureMetric??b).compact_figure;
+ const compact=Boolean(useCompact && compactFigure);
+ const figure=compact?compactFigure:wideFigure;
+ const key=[id,protocol?.id,figureMetric?.id,figure].join('/');
  if(requestedSelection===key)return;
  requestedSelection=key;
  const grid=$('#benchmark-grid');
@@ -146,7 +166,7 @@ async function renderCharts(id='libero',protocolId,metricId){
  const root=await loadChartFigure(figure);
  if(requestedSelection!==key || displayedSelection===key)return;
  if(activeBenchmark!==id){buildBenchmarkPanel(suite);activeBenchmark=id;}
- renderComparison(b,figureMetric,figure,root);
+ renderComparison(b,figureMetric,root?figure:wideFigure,root,Boolean(root && compact));
  grid.removeAttribute('aria-busy');
  displayedSelection=root?key:null;
  if(!root)requestedSelection=null;
@@ -155,7 +175,7 @@ function buildBenchmarkPanel(b){
  const id=b.id;
  $$('[data-benchmark]').forEach(button=>{const active=button.dataset.benchmark===id;button.classList.toggle('active',active);button.setAttribute('aria-selected',String(active));button.tabIndex=active?0:-1;});
  $('#benchmark-grid').setAttribute('aria-labelledby','benchmark-tab-'+id);
- $('#benchmark-grid').innerHTML=`<article class="benchmark-feature"><div class="benchmark-feature-heading"><div><h3>${b.title}</h3><p class="benchmark-setting"></p></div><div class="benchmark-view-switch" role="group" aria-label="Comparison display"><button type="button" data-benchmark-view="chart" aria-controls="chart-surface">Figure</button><button type="button" data-benchmark-view="table" aria-controls="benchmark-table">Table</button></div></div>${protocolControls(b)}${metricControls(b)}<div id="benchmark-protocol-panel"><p class="chart-mobile-hint">Swipe sideways to inspect model labels. Select a name or marker to highlight it.</p><div class="chart-surface" id="chart-surface"></div><div class="benchmark-table" id="benchmark-table" tabindex="0" aria-label="Model comparison table" hidden></div></div></article>`;
+ $('#benchmark-grid').innerHTML=`<article class="benchmark-feature"><div class="benchmark-feature-heading"><div><h3>${b.title}</h3><p class="benchmark-setting"></p></div><div class="benchmark-view-switch" role="group" aria-label="Comparison display"><button type="button" data-benchmark-view="chart" aria-controls="chart-surface">Figure</button><button type="button" data-benchmark-view="table" aria-controls="benchmark-table">Table</button></div></div>${protocolControls(b)}${metricControls(b)}<div id="benchmark-protocol-panel"><p class="chart-mobile-hint">Tap a model name or point to see its result and size.</p><div class="chart-surface" id="chart-surface"></div><div class="benchmark-table" id="benchmark-table" tabindex="0" aria-label="Model comparison table" hidden></div></div></article>`;
  $$('[data-benchmark-view]').forEach(button=>button.addEventListener('click',()=>{benchmarkViewOverride=button.dataset.benchmarkView;updateBenchmarkView();}));
  $$('[data-figure-metric]').forEach(button=>button.addEventListener('click',()=>renderCharts(id,undefined,button.dataset.figureMetric)));
  if(b.protocols){
@@ -171,7 +191,7 @@ function buildBenchmarkPanel(b){
   });
  }
 }
-function renderComparison(b,figureMetric,figure,root){
+function renderComparison(b,figureMetric,figure,root,compact){
  hideChartTooltip();
  const setting=$('.benchmark-setting');setting.textContent=b.kind==='bar'?'Agent-assisted systems':(b.protocols||b.figure_metrics||b.setting==='Presentation aggregate')?'':b.setting;setting.hidden=!setting.textContent;
  const panel=$('#benchmark-protocol-panel');
@@ -185,7 +205,9 @@ function renderComparison(b,figureMetric,figure,root){
   button.setAttribute('aria-pressed',String(active));
  });
  renderBenchmarkTable(b,figureMetric);updateBenchmarkView();
- const surface=$('#chart-surface');surface.setAttribute('aria-label',`${b.title}${b.setting ? ", " + b.setting : ""}: model size comparison`);
+ const surface=$('#chart-surface');
+ surface.classList.toggle('compact-figure',compact);
+ surface.setAttribute('aria-label',`${b.title}${b.setting ? ", " + b.setting : ""}: model size comparison`);
  if(!root){
   surface.innerHTML=`<img src="${figure}" alt="${b.title} model size comparison" width="1340" height="610">`;
   notice('Interactive figure unavailable. Select the comparison again to retry.');
@@ -223,7 +245,6 @@ function renderComparison(b,figureMetric,figure,root){
   });
  }));
  surface.replaceChildren(svg);
- if(innerWidth<700&&!surface.hidden)surface.scrollLeft=(surface.scrollWidth-surface.clientWidth)/2;
 }
 whenNearViewport($('#benchmarks'), () => {
  fetch('assets/data/benchmarks.json').then(response=>{if(!response.ok)throw new Error('Chart source unavailable');return response.json();}).then(data=>{
