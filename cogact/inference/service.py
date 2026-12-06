@@ -102,6 +102,9 @@ class CogACTService(BaseCogACTService):
         *,
         fp32: bool = False,
         trim_condition_padding: bool = False,
+        backend: str = "default",
+        duort_mode: str = "sync",
+        duort_max_seq_len: Optional[int] = None,
     ) -> None:
         """Configure the shared CogACTService options and the inference preset.
 
@@ -123,6 +126,27 @@ class CogACTService(BaseCogACTService):
                 raise ValueError("Optimized inference presets require FP32 weights and SDPA")
             attn_backend = "sdpa"
             auto_cast_bf16 = inference_preset == "bf16_trim"
+        if backend not in ("default", "duort"):
+            raise ValueError(f"Unknown backend={backend!r}; expected 'default' or 'duort'")
+        if duort_mode not in ("sync", "async"):
+            raise ValueError(f"Unknown duort_mode={duort_mode!r}; expected 'sync' or 'async'")
+        if duort_max_seq_len is not None and (type(duort_max_seq_len) is not int or duort_max_seq_len <= 0):
+            raise ValueError("duort_max_seq_len must be a positive integer or None")
+        if backend == "duort":
+            if not auto_cast_bf16 and not use_bf16:
+                raise ValueError(
+                    "DuoRT backend uses bfloat16 TemporalChannel buffers and cannot be combined with --fp32 or fp32 presets"
+                )
+            if attn_backend not in (None, "sdpa"):
+                raise ValueError(
+                    f"DuoRT CUDA-Graph backend requires SDPA attention, got attn_backend={attn_backend!r}"
+                )
+            attn_backend = "sdpa"
+        self.backend = backend
+        self.duort_mode = duort_mode
+        self.duort_max_seq_len = duort_max_seq_len
+        self._duort_runner = None
+        self._orig_predict_action_batch = None
         self.inference_preset = inference_preset
         self.saved_model_path = saved_model_path
         self.unnorm_key = unnorm_key
@@ -197,6 +221,31 @@ class CogACTService(BaseCogACTService):
         print(f"*** has_left: {self.has_left} ***")
         print(f"*** has_right: {self.has_right} ***")
         print(f"*** has_progress (from config): {self.has_progress} ***")
+        if self.backend == "duort":
+            from .duort_backend import DuoRTCogACTRunner
+
+            self._duort_runner = DuoRTCogACTRunner(
+                self.vla,
+                auto_cast_bf16=self.auto_cast_bf16,
+                use_bf16=self.use_bf16,
+                mode=self.duort_mode,
+                max_seq_len=self.duort_max_seq_len,
+            )
+            self._orig_predict_action_batch = self.vla.predict_action_batch
+            self.vla.predict_action_batch = self._duort_runner.predict_action_batch
+
+    def reset(self) -> None:
+        super().reset()
+        if self._duort_runner is not None:
+            self._duort_runner.reset()
+
+    def close(self) -> None:
+        if self._duort_runner is not None:
+            if self._orig_predict_action_batch is not None:
+                self.vla.predict_action_batch = self._orig_predict_action_batch
+                self._orig_predict_action_batch = None
+            self._duort_runner.close()
+            self._duort_runner = None
 
     def _configure_dataset_params(self):
         """Resolve dataset overrides into the parameters consumed by inference."""

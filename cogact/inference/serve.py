@@ -136,10 +136,14 @@ def load_model(checkpoint, backbone_pin, options):
         config = copy.deepcopy(checkpoint.config)
         config["model"]["vl_encoders"][0]["model_name_or_path"] = str(backbone_path)
         (loading_directory / "config.yaml").write_text(yaml.safe_dump(config))
-        yield CogACTService(
+        service = CogACTService(
             saved_model_path=str(loading_directory), use_ema="weights_ema.pt" in checkpoint.hashes,
             strict=True, **options
         )
+        try:
+            yield service
+        finally:
+            service.close()
 
 
 def model_metadata(checkpoint, service, backbone_pin, options):
@@ -175,6 +179,15 @@ def model_metadata(checkpoint, service, backbone_pin, options):
         "num_ddim_steps": service.num_ddim_steps,
         "sampler": service.sampler_type,
         "backbone": backbone_pin,
+        **(
+            {
+                "backend": service.backend,
+                "duort_mode": service.duort_mode,
+                "duort_max_seq_len": service.duort_max_seq_len,
+            }
+            if service.backend != "default"
+            else {}
+        ),
     }
 
 
@@ -247,6 +260,13 @@ def create_app(service, manifest, image_types, *, queue_factory=BatchQueue):
     def get_config():
         return jsonify(manifest)
 
+    if manifest.get("duort_mode") == "async":
+        @app.post("/reset")
+        def reset_session():
+            with model_lock:
+                service.reset()
+            return jsonify(status="ok")
+
     @app.post("/infer")
     def infer():
         payload = request.get_json()
@@ -261,6 +281,9 @@ def create_app(service, manifest, image_types, *, queue_factory=BatchQueue):
             return jsonify(batcher.submit(inputs).result(timeout=600))
         # Multiple sims may decode requests concurrently; only one uses the model.
         with model_lock:
+            if (manifest.get("duort_mode") == "async"
+                    and inputs.get("observation_frame_ids") == [0]):
+                service.reset()
             results = predict(inputs)
         if not isinstance(results, list) or len(results) != 1:
             raise RuntimeError("Model must return exactly one result per request")
@@ -286,6 +309,12 @@ def server_parser(description, *, prog=None):
     parser.add_argument("--trim-condition-padding", action="store_true", default=None,
                         help="Remove the common masked condition suffix before action sampling")
     parser.add_argument("--inference-preset", choices=INFERENCE_PRESETS)
+    parser.add_argument("--backend", choices=("default", "duort"), default=None,
+                        help="Execution backend (default: eager PyTorch; duort: optional DuoRT CUDA-Graph runtime)")
+    parser.add_argument("--duort-mode", choices=("sync", "async"), default=None,
+                        help="DuoRT Slow/Fast coupling mode when --backend duort is selected (default: sync)")
+    parser.add_argument("--duort-max-seq-len", type=int, default=None,
+                        help="Static padded Qwen token capacity when --backend duort is selected (default: auto)")
     parser.add_argument("--max-batch-size", type=int, help="Maximum requests per model call")
     parser.add_argument("--batch-wait-ms", type=float, help="Maximum batch collection wait in milliseconds")
     return parser
@@ -295,13 +324,19 @@ def serving_options(args, model_options, server_options=None):
     """Apply explicit CLI overrides without modifying the caller's defaults."""
     model = dict(model_options)
     batching = dict(server_options or {})
-    for name in ("fp32", "trim_condition_padding", "inference_preset"):
-        if getattr(args, name) is not None:
+    for name in ("fp32", "trim_condition_padding", "inference_preset",
+                 "backend", "duort_mode", "duort_max_seq_len"):
+        if getattr(args, name, None) is not None:
             model[name] = getattr(args, name)
+    if model.get("backend") != "duort" and any(k in model for k in ("duort_mode", "duort_max_seq_len")):
+        raise ValueError("--duort-mode and --duort-max-seq-len require --backend duort")
     for name in ("max_batch_size", "batch_wait_ms"):
         if getattr(args, name) is not None:
             batching[name] = getattr(args, name)
-    return model, batching_metadata(**batching)
+    batch_meta = batching_metadata(**batching)
+    if model.get("backend") == "duort" and batch_meta["batching"]["max_batch_size"] > 1:
+        raise ValueError("DuoRT CUDA-Graph backend requires --max-batch-size 1")
+    return model, batch_meta
 
 
 def serve(checkpoint, backbone, options, *, image_types, port, metadata, source_dir, host="127.0.0.1"):
