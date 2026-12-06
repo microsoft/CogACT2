@@ -39,6 +39,7 @@ The server supports the `fov` and `history_state` extra encoders. FOV comes from
 | `--cfg-scale`, `--cfg-baseline` | Set the classifier-free guidance scale (default `1.0`) and baseline (`all_masked`, `visual_only` or `none`). Use the settings for your checkpoint. |
 | `--num-ddim-steps` | Set the number of sampling steps per prediction (default `10`). The checkpoint determines the number of robot actions returned. |
 | `--max-batch-size`, `--batch-wait-ms` | The server processes one request at a time by default. A larger batch size lets it combine concurrent requests, waiting up to 20 ms by default to collect them. Each client still sends one observation. |
+| `--backend`, `--duort-mode`, `--duort-max-seq-len` | Select `default` (eager PyTorch) or `duort` (optional CUDA-Graph execution with `--max-batch-size 1` and SDPA). `--duort-mode sync` (default) runs fresh VLM + DiT per request; `async` refreshes VLM features in background slices (exposing `POST /reset` for explicit episode boundaries). |
 
 Run `cogact-infer --help` for precision, attention backend and inference preset options. For optional kernels, see [Acceleration](../README.md#acceleration).
 

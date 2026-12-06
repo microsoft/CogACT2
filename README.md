@@ -67,6 +67,18 @@ pip install flash-linear-attention==0.6.0
 MAX_JOBS=8 pip install causal-conv1d==1.7.0 --no-build-isolation
 ```
 
+#### DuoRT CUDA-Graph backend
+
+To execute the Qwen3.5 / Qwen3-VL encoder in micro-sliced CUDA Graphs and capture the multi-step Flow-Matching DiT head (with hoisted condition projections and HWT RoPE) into a static CUDA Graph, install [DuoRT](https://github.com/duort-project/duort) against your PyTorch build and pass `--backend duort` to `cogact-infer`:
+
+```bash
+pip install --no-deps --no-binary duort --no-build-isolation git+https://github.com/duort-project/duort.git
+CUDA_VISIBLE_DEVICES=0 cogact-infer \
+  --checkpoint microsoft/CogACT2-LIBERO --arms right \
+  --image-types IMAGE_HISTORY_HEAD IMAGE_HISTORY_RIGHT IMAGE_HEAD IMAGE_RIGHT \
+  --cfg-scale 1.5 --cfg-baseline visual_only --backend duort
+```
+
 ---
 
 <a id="inference"></a>
